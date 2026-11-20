@@ -83,6 +83,8 @@ h2{font-size:clamp(26px,3vw,36px);font-weight:750;line-height:1.08;letter-spacin
 .fig{background:var(--sheet);border:1px solid var(--rule);padding:22px 22px 16px;display:flex;flex-direction:column;gap:14px}
 .fig-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
 .seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:2px;overflow:hidden}
+#smi-seg{flex-wrap:wrap;max-width:100%}
+#smi-seg button{flex:1 0 auto}
 .seg button{font-family:var(--display);font-weight:600;font-size:14px;padding:7px 14px;background:transparent;color:var(--ink);border:0;cursor:pointer}
 .seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
 .fig h3{font-size:clamp(19px,1.9vw,23px);font-weight:750;letter-spacing:-.015em;line-height:1.2;min-height:2.4em}
@@ -490,7 +492,7 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
               <div class="smi-detail" id="smi-detail" aria-live="polite"></div>
             </div>
           </div>
-          <figcaption><span>Full-time infant center care as a share of median income for single-mother families with children under 18. Tap a state.</span><span class="num">2022 · DOL childcare prices, Census ACS 2018–2022</span></figcaption>
+          <figcaption><span id="smi-note">Full-time infant center care as a share of median income for single-mother families with children under 18. Tap a state.</span><span class="num">2022 · DOL childcare prices, HUD Fair Market Rents, Census ACS 2018–2022</span></figcaption>
         </div>
       </figure>
 </template>
@@ -525,7 +527,7 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
   <div class="rp-head">
     <span class="kicker">Full report</span>
     <h2>The Single Mom Index: First Findings</h2>
-    <p class="rp-sub">2022 data · 43 states and the District of Columbia</p>
+    <p class="rp-sub">2022 data · 44 states and the District of Columbia</p>
   </div>
 
   <section>
@@ -533,10 +535,11 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
     <p>Full-time infant care is one of the largest costs a single mother with a baby can face. This first look at the Single Mom Index compares that cost with what single mothers actually earn, state by state, alongside their poverty rate and the minimum wage.</p>
     <div class="rp-stats">
       <div><b class="num">23% to 63%</b><span>Share of a single mother's median income that full-time infant center care costs, from Kansas to the District of Columbia</span></div>
-      <div><b class="num">31 of 44</b><span>Places where infant care takes 30% or more of that income</span></div>
-      <div><b class="num">72%</b><span>Share of single-mother families in the study who live in those 31 places</span></div>
+      <div><b class="num">31 of 45</b><span>Places where infant care takes 30% or more of that income</span></div>
+      <div><b class="num">71%</b><span>Share of single-mother families in the study who live in those 31 places</span></div>
+      <div><b class="num">70%</b><span>Share of income that infant care and a 2-bedroom rent take together in the typical state</span></div>
     </div>
-    <p>Three patterns stand out. The heaviest childcare burdens and the highest poverty rates fall in different parts of the country. States with higher minimum wages tend to have heavier childcare burdens, not lighter ones. And eight places rank above the middle on both burden and poverty, with Ohio the starkest case.</p>
+    <p>Four patterns stand out. The heaviest childcare burdens and the highest poverty rates fall in different parts of the country. States with higher minimum wages tend to have heavier childcare burdens, not lighter ones. Eight places rank above the middle on both burden and poverty, with Ohio the starkest case. And once rent is added, infant care and housing together take more than half of a single mother's income in every state with data.</p>
   </section>
 
   <section>
@@ -545,24 +548,24 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
     <figure class="rp-fig">
       <p class="rp-fig-title">Infant care costs single mothers more than half their income in two places, and at least 30% in most</p>
       <svg class="smi-rank" viewBox="0 0 640 940" role="img" aria-label="Ranked bar chart of infant care as a share of single-mother income by state"></svg>
-      <figcaption>Annual price of full-time infant center care as a share of median income for single-mother families with children under 18, 2022. Arkansas, Connecticut, Indiana, Missouri, New Mexico, Pennsylvania and Vermont are not shown because 2022 childcare prices were not available.</figcaption>
+      <figcaption>Annual price of full-time infant center care as a share of median income for single-mother families with children under 18, 2022. Arkansas, Indiana, Missouri, New Mexico, Pennsylvania and Vermont are not shown because 2022 childcare prices were not available.</figcaption>
     </figure>
   </section>
 
   <section>
     <h3>2. Childcare burden and poverty point to different places</h3>
     <p>The states where childcare takes the biggest share of income are mostly high-cost states on the coasts and in parts of the Midwest. The states with the highest single-mother poverty are mostly in the South: Louisiana and Mississippi (45%), Alabama (42%), West Virginia (41%) and Kentucky (41%). Across states, the two measures move slightly in opposite directions.</p>
-    <p>This matters for how the index is read. A low childcare burden does not mean single mothers in a state are doing well. In much of the South, care is cheaper relative to income partly because income is so low that many families are below the poverty line regardless.</p>
+    <p>This matters for how the index is read. <b>A low childcare burden does not mean single mothers in a state are doing well.</b> In much of the South, childcare costs less because wages are lower, yet many single mothers there still live below the poverty line.</p>
     <figure class="rp-fig">
       <p class="rp-fig-title">Eight places rank above the middle on both childcare burden and poverty</p>
       <svg class="smi-scatter" viewBox="0 0 640 440" role="img" aria-label="Scatter plot of childcare burden against single-mother poverty rate by state"></svg>
-      <figcaption>Each dot is a state. Dashed lines mark the median across the 44 places with data (34% burden, 31% poverty). Labeled dots fall above both medians.</figcaption>
+      <figcaption>Each dot is a state. Dashed lines mark the median across the 45 places with data (34% burden, 31% poverty). Labeled dots fall above both medians.</figcaption>
     </figure>
   </section>
 
   <section>
     <h3>3. Higher minimum wages come with heavier childcare burdens</h3>
-    <p>States with a minimum wage of $12 or more have a median childcare burden of 40%, compared with 28% in the 18 states that use the federal minimum of $7.25. At first that looks backward. The likely reason is that higher minimum wages are mostly found where living costs, including childcare, are also high, so the wage floor rises with costs rather than getting ahead of them.</p>
+    <p>States with a minimum wage of $12 or more have a median childcare burden of 41%, compared with 28% in the 18 states that use the federal minimum of $7.25. At first that looks backward. The likely reason is that higher minimum wages are mostly found where living costs, including childcare, are also high, so the wage floor rises with costs rather than getting ahead of them.</p>
     <p>The federal-minimum states show the other side of the trade: lower childcare burdens, but a median single-mother poverty rate of 34%, compared with 29% in the $12-and-above states.</p>
   </section>
 
@@ -573,7 +576,19 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
       <thead><tr><th>Place</th><th>Infant care, share of income</th><th>Single-mother poverty rate</th><th>Effective minimum wage</th></tr></thead>
       <tbody class="smi-double"></tbody>
     </table></div>
-    <p>Ohio is the clearest example. It has the third-highest childcare burden in the country at 44%, a single-mother poverty rate of 39%, and a minimum wage of $9.30. Oklahoma and North Carolina combine burdens near the national middle with high poverty and the federal minimum wage.</p>
+    <p>Ohio is the clearest example. It has the third-highest childcare burden in the country at 44%, a single-mother poverty rate of 39%, and a minimum wage of $9.30. Oklahoma and North Carolina reach this group a different way: their childcare burdens are only slightly above the national median, but they pair high single-mother poverty with the federal minimum wage of $7.25, the lowest any state can pay.</p>
+  </section>
+
+  <section>
+    <h3>5. Add rent, and the two costs take most of a single mother's income</h3>
+    <p>A single mother paying for infant care also has to pay for housing. At HUD's Fair Market Rent for a 2-bedroom home, rent alone takes 36% of single-mother income in the typical state, above the 30% line HUD uses to define a cost burden. Together with infant care, the two take 70%.</p>
+    <p>The combined cost is above half of income in every one of the 45 places with data, from 53% in Kansas to more than 100% in the District of Columbia and Massachusetts, where infant care and rent cost more than the typical single mother earns. New York, Hawaii and California are close behind at 96% to 98%.</p>
+    <p>Rent also changes the picture from finding 2. High-cost coastal states stay at the top, but the low-burden states in the South move up: rent takes 37% to 41% of single-mother income in Alabama, Mississippi, South Carolina and Louisiana. To afford a 2-bedroom home at 30% of income, a full-time worker in the typical state needs about $21 an hour, more than twice the federal minimum wage that 18 of these states use.</p>
+    <figure class="rp-fig">
+      <p class="rp-fig-title">Infant care and rent together take more than half of single-mother income everywhere, and more than all of it in two places</p>
+      <svg class="smi-stack" viewBox="0 0 640 1000" role="img" aria-label="Stacked bar chart of infant care and 2-bedroom rent as shares of single-mother income by state"></svg>
+      <figcaption>Annual price of full-time infant center care (dark) and HUD 2-bedroom Fair Market Rent (light), each as a share of median income for single-mother families with children under 18, 2022. States are sorted by the combined share. The six states without 2022 childcare prices are not shown.</figcaption>
+    </figure>
   </section>
 
   <section>
@@ -582,7 +597,8 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
       <li><b>They describe a typical situation.</b> Each figure compares a median price with a median income. Many single mothers pay less through relatives, home-based care, subsidies or informal arrangements, and some pay more.</li>
       <li><b>They focus on the most expensive care.</b> Infant center care is the highest-priced option. Care for older children and home-based care cost less, and later versions of the index include them.</li>
       <li><b>They are state summaries of county data.</b> Burden can vary widely within a state, and the county results show where.</li>
-      <li><b>Correlations across states are descriptive.</b> With 44 places, they show patterns worth explaining, not causes.</li>
+      <li><b>Fair Market Rent is not what every family pays.</b> It is HUD's estimate of what a household moving now would pay for a standard 2-bedroom unit. Families who have stayed put, share housing, live with relatives or receive housing assistance often pay less.</li>
+      <li><b>Correlations across states are descriptive.</b> With 45 places, they show patterns worth explaining, not causes.</li>
     </ul>
   </section>
 
@@ -591,9 +607,12 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
     <p><b>Childcare prices.</b> Median weekly price of full-time infant center care by county, from the US Department of Labor's National Database of Childcare Prices (2022), multiplied by 52.</p>
     <p><b>Income and poverty.</b> Median family income for single-mother families with own children under 18 (ACS table B19126) and poverty status of single-mother families with related children (B17010), from the Census Bureau's American Community Survey 2018 to 2022 five-year estimates, by county.</p>
     <p><b>Minimum wage.</b> Each state's 2022 minimum wage from the US Department of Labor via FRED, or the federal $7.25 where a state has no minimum or a lower one.</p>
-    <p><b>Reliability.</b> Counties were flagged as low reliability when the coefficient of variation of the income or poverty estimate exceeded 40%, income was missing, or fewer than 50 single-mother families with children were counted. Those counties were excluded. State figures combine the remaining 2,339 counties, weighting each county by its number of single-mother families with children.</p>
-    <p><b>Missing states.</b> Connecticut replaced its counties with planning regions in 2022, so its childcare data does not match. Six other states had no 2022 childcare prices; a later version will use each state's most recent year.</p>
+    <p><b>Reliability.</b> Counties were flagged as low reliability when the coefficient of variation of the income or poverty estimate exceeded 40% (for poverty rates under 10%, measured against 10% so that small rates are not penalized for being small), income was missing, or fewer than 50 single-mother families with children were counted. Those counties were excluded. State figures combine the remaining 2,349 counties, weighting each county by its number of single-mother families with children.</p>
+    <p><b>Housing.</b> HUD's FY2022 Fair Market Rent for a 2-bedroom unit (the 40th percentile rent a mover would pay for a standard unit), multiplied by 12. The housing wage is the hourly pay needed for that rent to take no more than 30% of full-time, full-year earnings.</p>
+    <p><b>Connecticut.</b> In 2022 Connecticut replaced its counties with nine planning regions. Childcare prices and rents, still reported for the old counties or for towns, were moved to the planning regions through each town, weighted by 2022 town population.</p>
+    <p><b>Missing states.</b> Arkansas, Indiana, Missouri, New Mexico, Pennsylvania and Vermont had no 2022 childcare prices; a later version will use each state's most recent year. Their rent figures are in the data but not in the combined measure.</p>
     <p class="rp-note">Code and full documentation are on GitHub.</p>
+    <p class="rp-note">This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau. This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.</p>
   </section>
 
   <section>
@@ -631,16 +650,36 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
 <script>
 function rng(s){return()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
 /* ---------- Single Mom Index tile map: real 2022 state results from 03_build_index.R ---------- */
-const TILES="AK,0,0,Alaska|ME,10,0,Maine|WI,5,1,Wisconsin|VT,9,1,Vermont|NH,10,1,New Hampshire|WA,0,2,Washington|ID,1,2,Idaho|MT,2,2,Montana|ND,3,2,North Dakota|MN,4,2,Minnesota|IL,5,2,Illinois|MI,6,2,Michigan|NY,8,2,New York|MA,9,2,Massachusetts|OR,0,3,Oregon|NV,1,3,Nevada|WY,2,3,Wyoming|SD,3,3,South Dakota|IA,4,3,Iowa|IN,5,3,Indiana|OH,6,3,Ohio|PA,7,3,Pennsylvania|NJ,8,3,New Jersey|CT,9,3,Connecticut|RI,10,3,Rhode Island|CA,0,4,California|UT,1,4,Utah|CO,2,4,Colorado|NE,3,4,Nebraska|MO,4,4,Missouri|KY,5,4,Kentucky|WV,6,4,West Virginia|VA,7,4,Virginia|MD,8,4,Maryland|DE,9,4,Delaware|AZ,1,5,Arizona|NM,2,5,New Mexico|KS,3,5,Kansas|AR,4,5,Arkansas|TN,5,5,Tennessee|NC,6,5,North Carolina|SC,7,5,South Carolina|DC,8,5,District of Columbia|OK,3,6,Oklahoma|LA,4,6,Louisiana|MS,5,6,Mississippi|AL,6,6,Alabama|GA,7,6,Georgia|HI,0,7,Hawaii|TX,3,7,Texas|FL,8,7,Florida"
+const TILES="AK,0,0,Alaska|ME,10,0,Maine|WI,5,1,Wisconsin|VT,9,1,Vermont|NH,10,1,New Hampshire|WA,0,2,Washington|ID,1,2,Idaho|MT,2,2,Montana|ND,3,2,North Dakota|MN,4,2,Minnesota|IL,5,2,Illinois|MI,6,2,Michigan|NY,8,2,New York|MA,9,2,Massachusetts|OR,0,3,Oregon|NV,1,3,Nevada|WY,2,3,Wyoming|SD,3,3,South Dakota|IA,4,3,Iowa|IN,5,3,Indiana|OH,6,3,Ohio|PA,7,3,Pennsylvania|NJ,8,3,New Jersey|CT,9,3,Connecticut|RI,10,3,Rhode Island|CA,0,4,California|UT,1,4,Utah|CO,2,4,Colorado|NE,3,4,Nebraska|MO,4,4,Missouri|KY,5,4,Kentucky|WV,6,4,West Virginia|VA,7,4,Virginia|MD,8,4,Maryland|DE,9,4,Delaware|AZ,1,5,Arizona|NM,2,5,New Mexico|KS,3,5,Kansas|AR,4,5,Arkansas|TN,5,5,Tennessee|NC,6,5,North Carolina|SC,7,5,South Carolina|DC,8,5,District of Columbia|OK,3,6,Oklahoma|LA,4,6,Louisiana|MS,5,6,Mississippi|AL,6,6,Alabama|GA,7,6,Georgia|HI,0,7,Hawaii|TX,3,7,Texas|FL,8,7,Florida|PR,10,7,Puerto Rico"
   .split("|").map(r=>{const[a,c,rw,n]=r.split(",");return{a,c:+c,r:+rw,n}});
-/* [childcare share, poverty rate, effective minimum wage, counties, single-mother families]; null = no data */
-const SMI_DATA={"DC":[0.6318,0.341,16.1,1,19543],"MA":[0.5363,0.2716,14.25,12,158294],"OH":[0.4449,0.3862,9.3,83,317666],"CA":[0.4403,0.2918,14.0,52,777785],"OR":[0.4259,0.3019,13.5,27,86429],"WA":[0.4244,0.2798,14.49,32,153338],"CO":[0.4215,0.2607,12.56,28,101950],"NY":[0.4068,0.3256,13.2,60,469459],"MN":[0.4013,0.2647,10.33,78,119890],"HI":[0.3948,0.2547,12.0,4,23343],"IL":[0.3941,0.3227,12.0,86,301620],"NJ":[0.3885,0.2948,13.0,21,201358],"RI":[0.3862,0.2723,12.25,5,28961],"AK":[0.3777,0.2677,10.34,16,14002],"OK":[0.3702,0.3899,7.25,67,100027],"WI":[0.369,0.297,7.25,69,133784],"MT":[0.3477,0.3244,9.2,19,16449],"NV":[0.3443,0.2935,9.5,10,77592],"NC":[0.3393,0.3526,7.25,82,267990],"AZ":[0.3388,0.3112,12.8,14,169173],"WV":[0.3386,0.4132,8.75,33,31574],"NH":[0.3382,0.2367,7.25,10,24076],"MD":[0.3359,0.2377,12.5,24,152164],"ME":[0.3295,0.3121,12.75,16,27763],"FL":[0.3193,0.3067,10.0,62,501884],"VA":[0.3153,0.2943,11.0,88,179715],"DE":[0.3112,0.2913,10.5,3,24751],"TN":[0.3094,0.3637,7.25,80,172220],"NE":[0.309,0.2843,9.0,39,40619],"SC":[0.3057,0.3741,7.25,42,138473],"KY":[0.3001,0.4076,7.25,82,98291],"LA":[0.2977,0.4508,7.25,55,143908],"UT":[0.2846,0.249,7.25,19,46975],"ND":[0.2823,0.2707,7.25,17,13408],"WY":[0.2694,0.3193,7.25,9,8801],"AL":[0.2651,0.4242,7.25,59,128425],"MS":[0.263,0.449,7.25,65,88273],"TX":[0.2611,0.3558,7.25,151,748144],"MI":[0.26,0.3551,9.87,78,241422],"IA":[0.2502,0.327,7.25,76,69013],"SD":[0.2494,0.3415,9.95,24,14218],"GA":[0.2462,0.3284,7.25,124,293665],"ID":[0.2429,0.3172,7.25,27,29324],"KS":[0.2296,0.315,7.25,50,60382],"AR":[null,0.3918,11.0,59,78532],"CT":[null,0.2858,14.0,9,89567],"IN":[null,0.3498,7.25,82,166802],"MO":[null,0.3342,11.15,89,144142],"NM":[null,0.3831,11.5,23,55799],"PA":[null,0.3417,7.25,65,306840],"PR":[null,0.7035,null,61,108693],"VT":[null,0.2758,12.55,13,12657]};
+/* [childcare share, poverty rate, effective minimum wage, counties, single-mother families,
+    2-bedroom rent share, childcare-plus-rent share, housing wage]; null = no data */
+const SMI_DATA={"DC":[0.6318,0.341,16.1,1,19543,0.5311,1.163,34.33],"MA":[0.5363,0.2716,14.25,12,158294,0.5174,1.0537,35.57],"OH":[0.4449,0.3862,9.3,83,317666,0.3371,0.782,16.99],"CT":[0.4444,0.2858,14.0,9,89567,0.416,0.8604,27.3],"CA":[0.4403,0.2918,14.0,52,777785,0.5203,0.9606,36.17],"OR":[0.4251,0.3008,13.5,28,86833,0.4348,0.8599,27.09],"WA":[0.4244,0.2798,14.49,32,153338,0.4114,0.8358,29.44],"CO":[0.4211,0.2601,12.56,30,102207,0.3975,0.8187,28.61],"NY":[0.4068,0.3256,13.2,60,469459,0.5778,0.9846,34.98],"MN":[0.4013,0.2647,10.33,78,119890,0.3292,0.7304,22.35],"HI":[0.3948,0.2547,12.0,4,23343,0.5834,0.982,39.6],"IL":[0.3941,0.3227,12.0,86,301620,0.3792,0.7761,22.42],"NJ":[0.3885,0.2948,13.0,21,201358,0.4689,0.8574,30.52],"RI":[0.3862,0.2723,12.25,5,28961,0.3827,0.769,24.1],"AK":[0.3777,0.2677,10.34,16,14002,0.3358,0.707,23.69],"OK":[0.3702,0.3899,7.25,67,100027,0.345,0.7152,16.58],"WI":[0.369,0.297,7.25,69,133784,0.306,0.675,18.43],"MT":[0.3477,0.3244,9.2,19,16449,0.3271,0.6748,17.6],"NV":[0.3443,0.2935,9.5,10,77592,0.367,0.7113,23.65],"NC":[0.3393,0.3526,7.25,83,268035,0.3566,0.6958,18.83],"AZ":[0.3388,0.3112,12.8,14,169173,0.3726,0.7115,23.37],"WV":[0.3386,0.4132,8.75,33,31574,0.3797,0.7183,15.61],"NH":[0.3382,0.2367,7.25,10,24076,0.3598,0.698,26.42],"MD":[0.3359,0.2377,12.5,24,152164,0.3647,0.7006,28.76],"ME":[0.3295,0.3121,12.75,16,27763,0.361,0.6905,21.74],"FL":[0.3193,0.3067,10.0,62,501884,0.447,0.7672,26.04],"VA":[0.3146,0.2932,11.0,91,180541,0.3565,0.6712,24.11],"DE":[0.3112,0.2913,10.5,3,24751,0.3526,0.6637,22.36],"TN":[0.3094,0.3637,7.25,80,172220,0.3473,0.6567,18.29],"NE":[0.3088,0.2832,9.0,41,40808,0.2847,0.5935,17.2],"SC":[0.3057,0.3741,7.25,42,138473,0.3768,0.6825,18.95],"LA":[0.2977,0.4508,7.25,55,143908,0.4099,0.7076,17.5],"KY":[0.295,0.4074,7.25,81,98079,0.3537,0.6487,16.39],"UT":[0.2827,0.2466,7.25,20,47601,0.328,0.6107,22.42],"ND":[0.2815,0.2697,7.25,18,13488,0.2604,0.542,16.67],"WY":[0.2664,0.3101,7.25,10,9125,0.3104,0.5768,16.59],"MS":[0.263,0.449,7.25,65,88273,0.3741,0.6371,15.77],"TX":[0.2606,0.3557,7.25,150,748022,0.3973,0.6579,22.0],"AL":[0.2601,0.4237,7.25,58,128169,0.3703,0.6304,16.28],"MI":[0.26,0.3551,9.87,78,241422,0.3578,0.6178,18.87],"IA":[0.25,0.3255,7.25,78,69379,0.2952,0.5452,16.49],"SD":[0.2494,0.3415,9.95,24,14218,0.3181,0.5675,16.61],"GA":[0.2462,0.3284,7.25,124,293665,0.3693,0.6156,20.95],"ID":[0.2429,0.3172,7.25,27,29324,0.3359,0.5788,19.1],"KS":[0.2296,0.315,7.25,50,60382,0.3018,0.5315,16.94],"AR":[null,0.3918,11.0,59,78532,0.3138,null,14.96],"IN":[null,0.3498,7.25,82,166802,0.3223,null,16.94],"MO":[null,0.3331,11.15,88,143919,0.3082,null,17.13],"NM":[null,0.3831,11.5,23,55799,0.354,null,17.49],"PA":[null,0.3417,7.25,65,306840,0.3727,null,21.02],"PR":[null,0.7007,null,58,106998,0.5717,null,9.71],"VT":[null,0.2758,12.55,13,12657,0.382,null,22.63]};
+const pctf=v=>Math.round(v*100)+"%",usd=v=>"$"+v.toFixed(2);
+const namesOver=(i,cut)=>TILES.filter(t=>t.v[i]!=null&&t.v[i]>cut).map(t=>t.a==="DC"?"DC":t.n);
+const listWords=a=>a.length<3?a.join(" and "):a.slice(0,-1).join(", ")+" and "+a.at(-1);
 const MEASURES=[
-  {key:"Childcare",i:0,label:"Infant care, share of income",fmt:v=>Math.round(v*100)+"%",lo:"Lower cost",hi:"Higher cost",rankWord:"highest burden"},
-  {key:"Poverty",i:1,label:"Single-mother poverty rate",fmt:v=>Math.round(v*100)+"%",lo:"Lower",hi:"Higher",rankWord:"highest poverty"},
-  {key:"Min. wage",i:2,label:"Effective minimum wage",fmt:v=>"$"+v.toFixed(2),lo:"Lower",hi:"Higher",rankWord:"highest wage"}
+  {key:"Childcare",i:0,label:"Infant care, share of income",fmt:pctf,rankWord:"highest burden",
+   title:()=>"In some states, infant care costs a single mother more than half her income",
+   note:"Full-time infant center care as a share of median income for single-mother families with children under 18."},
+  {key:"Rent",i:3,label:"2-bedroom rent, share of income",fmt:pctf,rankWord:"highest rent burden",
+   title:()=>`A 2-bedroom rent takes more than half of single-mother income in ${listWords(namesOver(3,.5))}`,
+   note:"HUD 2-bedroom Fair Market Rent as a share of median income for single-mother families with children under 18."},
+  {key:"Childcare + rent",i:4,label:"Infant care plus rent, share of income",fmt:pctf,rankWord:"highest combined burden",
+   title:()=>`Infant care and rent together cost more than a single mother earns in ${listWords(namesOver(4,1))}`,
+   note:"Infant center care plus 2-bedroom Fair Market Rent, as a share of single-mother median income. Above 100% means the two cost more than she earns."},
+  {key:"Housing wage",i:5,label:"Hourly wage needed for a 2-bedroom home",fmt:usd,rankWord:"highest housing wage",
+   title:()=>{const v=TILES.map(t=>t.v[5]).filter(x=>x!=null);return `Affording a 2-bedroom home takes $${Math.round(Math.min(...v))} to $${Math.round(Math.max(...v))} an hour of full-time work`},
+   note:"Hourly pay needed for 2-bedroom Fair Market Rent to take no more than 30% of full-time, full-year earnings."},
+  {key:"Poverty",i:1,label:"Single-mother poverty rate",fmt:pctf,rankWord:"highest poverty",
+   title:()=>"Single-mother poverty is highest in Puerto Rico and the Deep South",
+   note:"Share of single-mother families with related children under 18 below the poverty line."},
+  {key:"Min. wage",i:2,label:"Effective minimum wage",fmt:usd,rankWord:"highest wage",
+   title:()=>`${TILES.filter(t=>t.v[2]===7.25).length} states pay only the $7.25 federal minimum wage`,
+   note:"The state minimum wage in 2022, or the federal $7.25 where a state has none or a lower one. City and county minimums are not included."}
 ];
-TILES.forEach(t=>{const d=SMI_DATA[t.a]||[null,null,null,0,0];t.v=d.slice(0,3);t.counties=d[3];t.fams=d[4]});
+/* t.v keeps the report's order: [childcare, poverty, minimum wage, rent, childcare + rent, housing wage] */
+TILES.forEach(t=>{const d=SMI_DATA[t.a]||[null,null,null,0,0];t.v=[d[0],d[1],d[2],d[5]??null,d[6]??null,d[7]??null];t.counties=d[3];t.fams=d[4];t.rent=d[5]??null;t.ccrent=d[6]??null;t.hwage=d[7]??null});
 let smiM=0,smiSel="OH";
 const valOf=(t,m=smiM)=>t.v[MEASURES[m].i];
 /* quintile breaks from the states that have data */
@@ -648,6 +687,7 @@ function breaks(m){const v=TILES.map(t=>valOf(t,m)).filter(x=>x!=null).sort((a,b
 function qi(v,br){if(v==null)return 0;let q=1;br.forEach(b=>{if(v>b)q++});return q}
 function drawSMI(){
   const M=MEASURES[smiM],br=breaks(smiM),svg=document.getElementById("smi-map"),S=48,G=2;let h="";if(!svg)return;
+  document.getElementById("fig-title").textContent=M.title();document.getElementById("smi-note").textContent=M.note+" Tap a state.";
   TILES.forEach(t=>{const v=valOf(t),q=qi(v,br),x=t.c*(S+G)+2,y=t.r*(S+G)+2;
     const fill=q?`var(--q${q})`:"url(#nodata)";
     h+=`<g data-st="${t.a}"><rect class="tile${t.a===smiSel?" sel":""}" x="${x}" y="${y}" width="${S}" height="${S}" rx="2" style="fill:${fill}" tabindex="0" role="button" aria-label="${t.n}: ${v==null?"no data":M.fmt(v)}"/>`+
@@ -686,15 +726,29 @@ function drawSMIReport(root){
          txt(sx(r.cc)+6,y+13,pct(r.cc),{size:11.5,color:hi?"--accent":"--ink-2",weight:hi?700:400})});
     rank.innerHTML=h}
 
+  // stacked bars: infant care + rent
+  const st=root.querySelector(".smi-stack");
+  if(st){const rr=TILES.filter(t=>t.v[0]!=null&&t.rent!=null).map(t=>({n:t.n,cc:t.v[0],rent:t.rent,tot:t.v[0]+t.rent})).sort((a,b)=>b.tot-a.tot);
+    const X0=150,X1=585,max=1.2,sx=v=>X0+v/max*(X1-X0),rh=20.5,top=40;
+    let h=txt(X0,14,"Infant care",{size:11.5,color:"--accent",weight:700})+txt(X0+80,14,"Rent",{size:11.5,color:"--ink-2",weight:700});
+    h+=txt(sx(1),30,"100% of income",{anchor:"middle",size:11})+`<line x1="${sx(1)}" x2="${sx(1)}" y1="34" y2="${top+rr.length*rh}" stroke="var(--ink)" stroke-dasharray="3 3"/>`;
+    h+=`<line x1="${sx(.5)}" x2="${sx(.5)}" y1="34" y2="${top+rr.length*rh}" stroke="var(--ink-3)" stroke-dasharray="2 4"/>`+txt(sx(.5),30,"50%",{anchor:"middle",size:11});
+    rr.forEach((r,i)=>{const y=top+i*rh,over=r.tot>=1;
+      h+=txt(X0-8,y+13,r.n,{anchor:"end",size:12,color:over?"--ink":"--ink-2",weight:over?650:400})+
+         `<rect x="${X0}" y="${y+3}" width="${sx(r.cc)-X0}" height="${rh-6}" style="fill:var(--accent)"><title>${r.n}: infant care ${pct(r.cc)}</title></rect>`+
+         `<rect x="${sx(r.cc)}" y="${y+3}" width="${sx(r.tot)-sx(r.cc)}" height="${rh-6}" style="fill:var(--muted-bar)"><title>${r.n}: rent ${pct(r.rent)}</title></rect>`+
+         txt(sx(r.tot)+6,y+13,pct(r.tot),{size:11.5,color:over?"--accent":"--ink-2",weight:over?700:400})});
+    st.innerHTML=h}
+
   // scatter
   const sc=root.querySelector(".smi-scatter");
-  if(sc){const L=58,R=620,T=16,B=380,x0=.2,x1=.7,y0=.2,y1=.5,sx=v=>L+(v-x0)/(x1-x0)*(R-L),sy=v=>B-(v-y0)/(y1-y0)*(B-T);
+  if(sc){const L=58,R=620,T=40,B=380,x0=.2,x1=.7,y0=.2,y1=.5,sx=v=>L+(v-x0)/(x1-x0)*(R-L),sy=v=>B-(v-y0)/(y1-y0)*(B-T);
     let h="";
     for(let v=.2;v<=.701;v+=.1)h+=`<line x1="${sx(v)}" x2="${sx(v)}" y1="${T}" y2="${B}" stroke="var(--rule)"/>`+txt(sx(v),B+18,pct(v),{anchor:"middle",size:11.5});
     for(let v=.2;v<=.501;v+=.1)h+=`<line x1="${L}" x2="${R}" y1="${sy(v)}" y2="${sy(v)}" stroke="var(--rule)"/>`+txt(L-8,sy(v)+4,pct(v),{anchor:"end",size:11.5});
     h+=`<line x1="${sx(mc)}" x2="${sx(mc)}" y1="${T}" y2="${B}" stroke="var(--ink-3)" stroke-dasharray="4 3"/><line x1="${L}" x2="${R}" y1="${sy(mp)}" y2="${sy(mp)}" stroke="var(--ink-3)" stroke-dasharray="4 3"/>`;
     h+=txt((L+R)/2,B+40,"Infant care, share of single-mother income →",{anchor:"middle",size:12,color:"--ink"});
-    h+=`<text transform="translate(16 ${(T+B)/2}) rotate(-90)" text-anchor="middle" font-size="12" style="fill:var(--ink)">Single-mother poverty rate →</text>`;
+    h+=txt(L-48,16,"↑ Single-mother poverty rate",{size:12,color:"--ink"});
     rows.forEach(r=>{const both=r.cc>mc&&r.pv>mp;
       h+=`<circle cx="${sx(r.cc)}" cy="${sy(r.pv)}" r="${both?6:4.5}" style="fill:var(${both?"--accent":"--muted-bar"})"><title>${r.n}: ${pct(r.cc)} burden, ${pct(r.pv)} poverty</title></circle>`;
       if(both){const left=r.a==="IL";h+=txt(sx(r.cc)+(left?-9:9),sy(r.pv)+(left?14:4),r.a,{size:11.5,weight:700,color:"--ink",anchor:left?"end":"start"})}});
@@ -971,14 +1025,14 @@ const WORKS=[
    result:"Live on this site and refreshed automatically. Countries were chosen by a stated rule, explained below."},
   {t:"The Single Mom Index",y:2026,type:"Data visualization",k:"smi",stat:"3,000+ counties",client:"Self-initiated",body:"smi-map-tpl",tools:"R, Python, QGIS, Illustrator, InDesign, Figma",
    q:"Which states and counties make it easiest, and hardest, for single mothers to support a family?",
-   data:"Public data on childcare prices (US Dept. of Labor), single-mother income and poverty (Census ACS 2018–2022), and state minimum wages, joined by county. Code and methods are on GitHub.",
+   data:"Public data on childcare prices (US Dept. of Labor), rents (HUD Fair Market Rents), single-mother income, poverty and tenure (Census ACS 2018–2022), and state minimum wages, joined by county. Code and methods are on GitHub.",
    design:"A tile map so small states are as visible as large ones, one warm color ramp, and a gray hatch for missing data instead of a misleading color. County maps flag unreliable estimates rather than hiding them.",
-   result:"First results: full-time infant center care costs single mothers from 23% of median income (Kansas) to 63% (District of Columbia), and 30% or more in 31 of the 44 places with 2022 data. Housing costs and state policy are next."},
-  {t:"The Single Mom Index: First Findings",y:2026,type:"Report",k:"smireport",stat:"44 places",client:"Self-initiated",tools:"R, Census API, Claude",body:"report-smi",
+   result:"First results: full-time infant center care costs single mothers from 23% of median income (Kansas) to 63% (District of Columbia), and 30% or more in 31 of the 45 places with 2022 data. Adding a 2-bedroom rent, the two together take 70% of income in the typical state. State policy is next."},
+  {t:"The Single Mom Index: First Findings",y:2026,type:"Report",k:"smireport",stat:"45 places",client:"Self-initiated",tools:"R, Census API, Claude",body:"report-smi",
    q:"How much of a single mother's income does infant care take, and where do childcare costs and poverty pile up together?",
    data:"County-level childcare prices (US Dept. of Labor, 2022), single-mother income and poverty (Census ACS 2018–2022) and state minimum wages, summarized by state after excluding unreliable county estimates.",
    design:"Written as a short findings report: three headline numbers up front, one finding per section, a ranked chart and a scatter plot that each make a single point, and a plain section on what the numbers can and can't show.",
-   result:"Full report below. Infant care takes 30% or more of single-mother income in 31 of 44 places, and eight places rank high on both childcare burden and poverty."},
+   result:"Full report below. Infant care takes 30% or more of single-mother income in 31 of 45 places, eight places rank high on both childcare burden and poverty, and infant care plus rent takes more than half of income everywhere with data."},
   {t:"Booker and Garland on Cannabis Convictions",y:2021,type:"Video",k:"motion",yt:"UhyEr82D6zM",stat:"Video",client:"Self-initiated video piece",tools:"iMovie, GarageBand",
    q:"Senator Cory Booker and former US Attorney General Merrick Garland discuss the consequences of arrests and convictions for cannabis possession during Garland's February 2021 confirmation hearing.",
    data:"Audio from the February 2021 Attorney General confirmation hearing, paired with images available for public use.",
