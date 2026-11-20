@@ -21,3 +21,5 @@ country's **Civil Justice** score (Factor 7: whether courts are accessible, time
 screen uses it as an extra enforcement check. Download the historical data file from
 https://worldjusticeproject.org/rule-of-law-index/downloads and save it here with "wjp" in its file name.
 Without it, the screen relies on the World Bank's rule of law estimate and the Special 301 status.
+
+The file itself is not stored in this repository; download your own copy from the link above.
