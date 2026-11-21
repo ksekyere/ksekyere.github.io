@@ -3,1221 +3,804 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<!-- When your custom domain is live, replace https://ksekyere.github.io/ below (3 places) with it -->
-<title>Kofi Forkuo-Sekyere | Economic and Policy Research</title>
-<meta name="description" content="Kofi Forkuo-Sekyere is a quantitative social researcher trained in economics and public policy, researching the economic, legal and social conditions behind decisions. Includes a live Country Conditions Dashboard covering 27 countries. Projects include the Single Mom Index.">
-<meta name="author" content="Kofi Forkuo-Sekyere">
-<link rel="canonical" href="https://ksekyere.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Kofi Forkuo-Sekyere | Economic and Policy Research">
-<meta property="og:description" content="Research on the economic, legal and social conditions behind decisions, with a live dashboard of country conditions across 27 countries.">
-<meta property="og:url" content="https://ksekyere.github.io/">
-<meta name="twitter:card" content="summary">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Kofi Forkuo-Sekyere","jobTitle":"Economic and Policy Researcher","url":"https://ksekyere.github.io/",
- "knowsAbout":["Economic research","Public policy","Country risk","Governance indicators","Survey research","Data visualization","Python","R"],
- "sameAs":["https://www.linkedin.com/in/kofi-f-91442a83/","https://github.com/ksekyere","https://www.youtube.com/channel/UCS4eXmllznbCO89xyyt_BHg"]}
-</script>
-<style>[hidden]{display:none!important}img{max-width:100%}body{margin:0}</style>
+<title>USCIS Capacity Scenarios</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="USCIS applications received, completed and pending, FY2013 to FY2026, with scenarios for the caseload through FY2030.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..600;1,8..60,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500..700&family=Public+Sans:ital,wght@0,400..750;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: a 12-column report grid. Faint column guides show through the hero; one ochre accent highlights the single series that matters, everything else stays in the grey scale, like a well-made chart. */
+/* Layout: a research brief that is also an instrument. One scope bar drives every chart; sections read top to bottom
+   as findings, evidence, scenarios, notes. Rust always means pending cases; navy means completed; slate means received. */
 :root{
-  --paper:#f4f5f7; --sheet:#ffffff; --ink:#111827; --ink-2:#5b6474; --ink-3:#9aa2b1; --rule:#d9dde4; --guide:rgba(17,24,39,.045);
-  --accent:#d9620b; --accent-ink:#ffffff; --muted-bar:#c3c9d3;
-  --good:#1f7a55; --good-bg:#e3f2ea; --mixed:#8a5a00; --mixed-bg:#fbefd6; --weak:#b3261e; --weak-bg:#fbe4e2;
-  --q1:#e6e9ee; --q2:#f7d3b6; --q3:#efa66d; --q4:#df7a2c; --q5:#a94a08; --q-ink-lo:#111827; --q-ink-hi:#ffffff;
-  --display:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;
-  --body:"Source Serif 4",Georgia,"Times New Roman",serif;
+  --bg:#f4f5f7; --panel:#ffffff; --ink:#161a21; --ink-2:#545d6b; --ink-3:#9aa2ae; --rule:#dfe2e7;
+  --recv:#8796aa; --done:#1d4f7a; --pend:#b5502a; --pend-soft:#f2dccf; --on-pend:#ffffff;
+  --display:"Newsreader",Georgia,"Times New Roman",serif;
+  --ui:"Public Sans","Helvetica Neue",Arial,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --paper:#0f131a; --sheet:#161b24; --ink:#eef1f5; --ink-2:#a4adbb; --ink-3:#6b7586; --rule:#2a3140; --guide:rgba(238,241,245,.035);
-  --accent:#ff8a3d; --accent-ink:#1a0d03; --muted-bar:#3a4252; --good:#6fd4a4; --good-bg:#15332a; --mixed:#f0c06a; --mixed-bg:#3a2e14; --weak:#ff8f86; --weak-bg:#3d1c1a; --q1:#252c38; --q2:#4c3527; --q3:#7f4c25; --q4:#c06520; --q5:#ff9a52; --q-ink-lo:#eef1f5; --q-ink-hi:#1a0d03; color-scheme:dark}}
+  --bg:#11141a; --panel:#181c24; --ink:#e8ebf0; --ink-2:#a5adba; --ink-3:#6c7584; --rule:#2a303b;
+  --recv:#8a9bb3; --done:#7fb2e2; --pend:#f08a5d; --pend-soft:#4a2a1d; --on-pend:#1a0d06; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --paper:#0f131a; --sheet:#161b24; --ink:#eef1f5; --ink-2:#a4adbb; --ink-3:#6b7586; --rule:#2a3140; --guide:rgba(238,241,245,.035);
-  --accent:#ff8a3d; --accent-ink:#1a0d03; --muted-bar:#3a4252; --good:#6fd4a4; --good-bg:#15332a; --mixed:#f0c06a; --mixed-bg:#3a2e14; --weak:#ff8f86; --weak-bg:#3d1c1a; --q1:#252c38; --q2:#4c3527; --q3:#7f4c25; --q4:#c06520; --q5:#ff9a52; --q-ink-lo:#eef1f5; --q-ink-hi:#1a0d03; color-scheme:dark}
+  --bg:#11141a; --panel:#181c24; --ink:#e8ebf0; --ink-2:#a5adba; --ink-3:#6c7584; --rule:#2a303b;
+  --recv:#8a9bb3; --done:#7fb2e2; --pend:#f08a5d; --pend-soft:#4a2a1d; --on-pend:#1a0d06; color-scheme:dark}
 
 *{box-sizing:border-box}
-body{background:var(--paper);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6;
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--ui);font-size:16px;line-height:1.55;
   padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--panel)}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{max-width:1240px;margin:0 auto}
-p{margin:0}
+:focus-visible{outline:2px solid var(--done);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto}
 .num{font-variant-numeric:tabular-nums}
+p{margin:0}
+h1,h2,h3{margin:0;text-wrap:balance}
+h1{font-family:var(--display);font-weight:650;font-size:clamp(34px,5vw,54px);line-height:1.04;letter-spacing:-.01em}
+h2{font-family:var(--display);font-weight:650;font-size:clamp(26px,3vw,34px);line-height:1.1}
+h3{font-size:16px;font-weight:700;line-height:1.3}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
+.lede{font-size:18px;color:var(--ink-2);max-width:64ch}
+.small{font-size:14px;color:var(--ink-2)}
 
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border-bottom:1px solid var(--rule)}
-.bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding-block:14px}
-.logo{text-decoration:none;font-family:var(--display);font-weight:800;font-size:18px;letter-spacing:-.01em;display:flex;align-items:baseline;gap:10px}
-.logo small{font-family:var(--mono);font-weight:400;font-size:12px;color:var(--ink-2);letter-spacing:0}
-nav{display:flex;flex-wrap:wrap;gap:2px 22px}
-nav a{font-family:var(--display);font-weight:600;font-size:15px;text-decoration:none;color:var(--ink-2);padding-block:6px;border-bottom:2px solid transparent}
+/* header + scope bar */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--panel);border-bottom:1px solid var(--rule);
+  margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.top-in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding-block:12px}
+.brand{font-weight:750;font-size:15px;text-decoration:none}
+.brand small{font-family:var(--mono);font-weight:400;font-size:11.5px;color:var(--ink-2);margin-left:8px}
+nav{display:flex;flex-wrap:wrap;gap:2px 16px;padding-block:0 8px}
+nav[hidden],.scope[hidden],.view[hidden]{display:none}
+.views{display:inline-flex;border:1px solid var(--rule);border-radius:6px;overflow:hidden}
+.views a{font-size:14px;font-weight:650;text-decoration:none;color:var(--ink-2);padding:7px 12px;background:var(--bg)}
+.views a+a{border-left:1px solid var(--rule)}
+.views a[aria-current="page"]{background:var(--ink);color:var(--panel)}
+.view{display:flex;flex-direction:column;gap:inherit}
+.ctx-links{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14.5px}
+.ctx-hint{font-size:14.5px;background:var(--panel);border:1px solid var(--rule);border-left:3px solid var(--done);border-radius:4px;padding:10px 14px}
+.ctx-hint[hidden]{display:none}
+#o-panel{scroll-margin-top:140px}
+nav a{font-size:14px;color:var(--ink-2);text-decoration:none;padding-block:4px}
 nav a:hover{color:var(--ink)}
-nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
+.scope{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding-block:0 12px}
+.scope label{font-size:14px;font-weight:650}
+.scope select{font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:7px 10px;max-width:100%;min-width:0}
+.scope .asof{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
 
-main{padding-block:0 80px}
-.view[hidden]{display:none!important}
-.kicker{font-family:var(--mono);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2)}
-h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
-h1{font-size:clamp(40px,5.6vw,76px);font-weight:800;line-height:1;letter-spacing:-.035em}
-h1 em{font-style:normal;color:var(--accent)}
-h2{font-size:clamp(26px,3vw,36px);font-weight:750;line-height:1.08;letter-spacing:-.025em}
-.lede{font-size:clamp(19px,1.8vw,22px);line-height:1.5;max-width:44ch;color:var(--ink)}
+main{padding-block:36px 64px;display:flex;flex-direction:column;gap:56px}
+section{display:flex;flex-direction:column;gap:18px;scroll-margin-top:140px}
+.sec-head{display:flex;flex-direction:column;gap:8px;border-top:2px solid var(--ink);padding-top:14px}
+.sec-head p{color:var(--ink-2);max-width:72ch}
 
-/* hero with column guides */
-.hero{position:relative;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;padding-block:56px 48px}
-.hero::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;
-  background:repeating-linear-gradient(90deg,var(--guide) 0 calc((100% - 11*24px)/12),transparent calc((100% - 11*24px)/12) calc((100% - 11*24px)/12 + 24px))}
-.hero-copy{grid-column:1/span 5;display:flex;flex-direction:column;gap:24px;justify-content:center}
-.hero-fig{grid-column:7/span 6;min-width:0}
-.cta{display:flex;flex-wrap:wrap;gap:10px}
-.btn{font-family:var(--display);font-weight:650;font-size:15px;text-decoration:none;padding:11px 18px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;border-radius:2px}
-.btn.solid{background:var(--ink);color:var(--paper)}
-.btn:hover{border-color:var(--accent)}
+/* findings */
+.summary{font-family:var(--display);font-size:clamp(20px,2.2vw,25px);line-height:1.35;max-width:52ch}
+.summary b{color:var(--pend);font-weight:650}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.card .lab{font-size:14px;font-weight:650;color:var(--ink-2)}
+.card .big{font-size:32px;font-weight:750;letter-spacing:-.02em;line-height:1.05;font-variant-numeric:tabular-nums}
+.card .big.pend{color:var(--pend)}
+.card .sub{font-size:14px;color:var(--ink-2);line-height:1.4}
 
-/* figure: chart makeover */
-.fig{background:var(--sheet);border:1px solid var(--rule);padding:22px 22px 16px;display:flex;flex-direction:column;gap:14px}
-.fig-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px}
-.seg{display:inline-flex;border:1.5px solid var(--ink);border-radius:2px;overflow:hidden}
-#smi-seg{flex-wrap:wrap;max-width:100%}
-#smi-seg button{flex:1 0 auto}
-.seg button{font-family:var(--display);font-weight:600;font-size:14px;padding:7px 14px;background:transparent;color:var(--ink);border:0;cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
-.fig h3{font-size:clamp(19px,1.9vw,23px);font-weight:750;letter-spacing:-.015em;line-height:1.2;min-height:2.4em}
-.fig svg{display:block;width:100%;height:auto;overflow:visible}
-.fig figcaption{font-family:var(--mono);font-size:12px;color:var(--ink-2);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;border-top:1px solid var(--rule);padding-top:10px}
-.smi{display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:18px;align-items:start}
-.smi svg{display:block;width:100%;height:auto}
-.smi .tile{cursor:pointer;stroke:var(--sheet);stroke-width:3;transition:fill .35s}
-.smi .tile:hover,.smi .tile.sel{stroke:var(--ink);stroke-width:2.5}
-.smi .tl{font-family:var(--display);font-size:13px;font-weight:700;pointer-events:none}
-.smi-side{display:flex;flex-direction:column;gap:16px}
-.smi-legend{display:flex;flex-direction:column;gap:6px}
-.smi-legend .sw{display:flex;gap:2px}
-.smi-legend .sw i{flex:1;height:10px}
-.smi-legend .nd{display:inline-block;width:10px;height:10px;vertical-align:-1px;margin-right:4px;background:repeating-linear-gradient(45deg,var(--ink-3) 0 1.5px,var(--sheet) 1.5px 4px)}
-.smi-legend .ends{display:flex;justify-content:space-between;font-family:var(--mono);font-size:11px;color:var(--ink-2)}
-.smi-detail{display:flex;flex-direction:column;gap:8px;border-top:2px solid var(--ink);padding-top:10px}
-.smi-detail b{font-family:var(--display);font-size:19px;font-weight:750;line-height:1.1}
-.smi-detail .big{font-family:var(--display);font-size:40px;font-weight:800;line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
-.smi-detail .big small{font-size:14px;color:var(--ink-2);font-weight:600}
-.comp{display:grid;grid-template-columns:68px minmax(0,1fr) 46px;align-items:center;gap:8px;font-family:var(--display);font-size:12.5px;color:var(--ink-2)}
-.comp .track{height:7px;background:var(--paper)}
-.comp .fill{height:100%;background:var(--muted-bar)}
-.comp.on .fill{background:var(--accent)}
-.comp span:last-child{font-family:var(--mono);font-size:11.5px;text-align:right}
-@media (max-width:640px){.smi{grid-template-columns:1fr}}
-.fig .bar-r{transition:fill .5s,y .6s,height .6s}
-.fig text{font-family:var(--display);fill:var(--ink-2)}
+/* charts */
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:16px 16px 12px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.panel h3{font-size:16px}
+.panel .note{font-size:13px;color:var(--ink-2);line-height:1.45}
+.chart{display:block;width:100%;height:auto;overflow:visible}
+.chart text{font-family:var(--ui);font-size:11.5px;fill:var(--ink-2)}
+.chart .lbl{font-weight:650;font-size:12px}
+.legend{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--ink-2)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:18px;height:0;border-top:2.5px solid}
+.legend i.box{width:12px;height:12px;border:0;border-radius:2px}
+.legend i.dash{border-top-style:dashed}
 
-.section{margin-top:72px;display:flex;flex-direction:column;gap:26px}
-.section-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px;border-top:2px solid var(--ink);padding-top:14px}
-.more{font-family:var(--display);font-weight:650;text-decoration:none;font-size:15px}
-.more::after{content:" →";color:var(--accent)}
+/* table */
+.tbl-wrap{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2)}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums}
+tr.custom td{font-weight:700}
+tr.custom td:first-child{color:var(--pend)}
 
-/* method strip */
-.method{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.step{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--rule);padding-top:14px}
-.step b{font-family:var(--display);font-size:19px;font-weight:750}
-.step p{font-size:16px;color:var(--ink-2);line-height:1.5}
-.step .kicker{color:var(--accent)}
+/* scenario controls */
+.sc{display:grid;grid-template-columns:300px minmax(0,1fr);gap:14px;align-items:start}
+.controls{background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:16px;display:flex;flex-direction:column;gap:16px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field>span{font-size:14px;font-weight:650;display:flex;justify-content:space-between;gap:8px}
+.field>span output{font-family:var(--mono);font-weight:500;color:var(--pend)}
+.field select{font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:7px 10px}
+.field input[type=range]{width:100%;accent-color:var(--pend)}
+.field small{font-size:12.5px;color:var(--ink-2);line-height:1.4}
+.presets{display:flex;flex-direction:column;gap:6px}
+.presets b{font-size:14px}
+.presets button{font:inherit;font-size:14px;text-align:left;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:7px 10px;cursor:pointer}
+.presets button:hover{border-color:var(--ink-2)}
+.presets button[aria-pressed="true"]{border-color:var(--pend);box-shadow:inset 3px 0 0 var(--pend)}
+.presets button:disabled{opacity:.45;cursor:not-allowed}
+.sc-out{display:flex;flex-direction:column;gap:14px;min-width:0}
+.sc-sentence{font-family:var(--display);font-size:clamp(19px,2vw,22px);line-height:1.4}
+.sc-sentence b{color:var(--pend)}
 
-/* work grid */
-.filters{display:flex;flex-direction:column;gap:10px}
-.frow{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
-.frow .kicker{width:56px}
-.chip{font-family:var(--display);font-weight:600;font-size:14px;padding:6px 12px;border:1px solid var(--rule);background:var(--sheet);color:var(--ink-2);cursor:pointer;border-radius:2px;font-variant-numeric:tabular-nums}
-.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--paper)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:36px 24px;align-items:start}
-.piece{border:0;background:none;padding:0;text-align:left;cursor:pointer;color:inherit;font:inherit;display:flex;flex-direction:column;gap:10px;width:100%}
-.thumb{position:relative;border:1px solid var(--rule);background:var(--sheet)}
-.thumb canvas,.thumb img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-.piece:hover .thumb{border-color:var(--ink)}
-.piece .meta{display:flex;justify-content:space-between;gap:10px;font-family:var(--mono);font-size:12px;color:var(--ink-2)}
-.piece b{font-family:var(--display);font-size:21px;font-weight:750;letter-spacing:-.015em;line-height:1.15}
-.piece .q{font-size:16px;color:var(--ink-2);line-height:1.45}
-.stat{position:absolute;right:10px;top:10px;font-family:var(--mono);font-size:11.5px;background:var(--ink);color:var(--paper);padding:3px 8px}
-.play{position:absolute;left:10px;bottom:10px;display:inline-flex;align-items:center;gap:6px;font-family:var(--mono);font-size:11.5px;background:var(--accent);color:var(--accent-ink);padding:4px 9px}
-.play svg{width:10px;height:10px}
-.yearhead{grid-column:1/-1;display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--rule);padding-bottom:8px}
-.yearhead span{font-family:var(--display);font-weight:800;font-size:34px;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
-.yearhead small{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
-.empty{grid-column:1/-1;color:var(--ink-2);font-style:italic}
+/* pipeline cards */
+.pipe{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.pipe button{font:inherit;color:inherit;text-align:left;cursor:pointer;background:var(--panel);border:1px solid var(--rule);border-radius:6px;padding:14px 16px;display:flex;flex-direction:column;gap:4px;min-width:0}
+.pipe button:hover{border-color:var(--ink-2)}
+.pipe .f{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+.pipe .t{font-weight:700;font-size:15px;line-height:1.3}
+.pipe .v{font-size:24px;font-weight:750;color:var(--pend);font-variant-numeric:tabular-nums;margin-top:4px}
+.pipe .s{font-size:13px;color:var(--ink-2);line-height:1.4}
+.pipe .go{font-size:13px;color:var(--done);font-weight:650;margin-top:4px}
 
-.toolkit{background:var(--sheet);border:1px solid var(--rule);padding:22px;display:flex;flex-direction:column;gap:18px}
-.tk-group{display:flex;flex-direction:column;gap:8px}
-.tk-group b{font-family:var(--display);font-size:15px;font-weight:700}
-.tk-ed{font-size:17px;line-height:1.45}
-.toolkit .tags{padding-top:0}
-.links{display:flex;flex-wrap:wrap;gap:8px 22px}
-.rp-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-block:4px}
-.rp-stats div{background:var(--sheet);border:1px solid var(--rule);padding:14px 16px;display:flex;flex-direction:column;gap:6px}
-.rp-stats b{font-family:var(--display);font-size:clamp(24px,2.6vw,30px);font-weight:800;letter-spacing:-.02em;color:var(--accent);line-height:1.05}
-.rp-stats span{font-size:15px;line-height:1.4;color:var(--ink-2)}
-.rp-table td.num{font-variant-numeric:tabular-nums}
-/* patent viability screen */
-.db-head-r{display:flex;flex-direction:column;align-items:flex-end;gap:10px}
-.sc-go{font:inherit;font-family:var(--display);font-weight:650;font-size:14px;color:var(--ink);background:var(--sheet);border:1px solid var(--rule);border-radius:2px;padding:6px 10px;display:inline-flex;align-items:center;gap:8px;cursor:pointer}
-.sc-go:hover{border-color:var(--ink)}
-.sc-chip{display:inline-flex;align-items:center;gap:6px;font-family:var(--display);font-weight:650;font-size:13px;padding:3px 9px 3px 7px;border-radius:99px;white-space:nowrap}
-.sc-chip i{display:inline-block;width:9px;height:9px;border-radius:50%;border:1.5px solid currentColor;flex:none}
-.sc-chip.lv2 i{background:currentColor}
-.sc-chip.lv1 i{background:linear-gradient(90deg,currentColor 50%,transparent 50%)}
-.sc-chip.lv0 i{background:transparent}
-.sc-chip.lv2{color:var(--good);background:var(--good-bg)}
-.sc-chip.lv1{color:var(--mixed);background:var(--mixed-bg)}
-.sc-chip.lv0{color:var(--weak);background:var(--weak-bg)}
-.sc-chip.na{color:var(--ink-2);background:var(--paper)}
-.db-legend .sc-chip{font-size:12px}
-.sc-wrap{overflow-x:auto;background:var(--sheet);border:1px solid var(--rule)}
-.sc-table{border-collapse:collapse;width:100%;min-width:860px;font-size:15px}
-.sc-table thead th{font-family:var(--mono);font-size:11.5px;font-weight:500;letter-spacing:.03em;text-transform:uppercase;color:var(--ink-2);text-align:left;padding:12px 12px 10px;border-bottom:2px solid var(--ink);vertical-align:bottom;line-height:1.35}
-.sc-table td,.sc-table tbody th{padding:10px 12px;border-bottom:1px solid var(--rule);text-align:left;vertical-align:middle}
-.sc-table .ctx{text-align:right;color:var(--ink-2)}
-.sc-table td.ctx small{display:block;font-family:var(--mono);font-size:11px;color:var(--ink-3)}
-.sc-name{font:inherit;font-family:var(--display);font-weight:700;font-size:15px;color:var(--ink);background:none;border:0;padding:0;cursor:pointer;text-align:left;display:flex;flex-direction:column}
-.sc-name span{font-family:var(--mono);font-weight:400;font-size:11px;color:var(--ink-2)}
-.sc-name::after{content:"Show reasons";font-family:var(--mono);font-weight:400;font-size:11px;color:var(--accent)}
-.sc-name[aria-expanded="true"]::after{content:"Hide reasons"}
-.sc-row:hover{background:var(--paper)}
-.sc-table tbody th,.sc-table thead th:first-child{position:sticky;left:0;z-index:1;background:var(--sheet);box-shadow:1px 0 0 var(--rule)}
-.sc-row:hover th{background:var(--paper)}
-.sc-detail td{position:static}
-.sc-detail td{background:var(--paper);padding:16px 18px 18px}
-.sc-why{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px 26px}
-.sc-why>div b{font-family:var(--display);font-size:14px;margin-right:8px}
-.sc-why ul{margin:8px 0 0;padding-left:1.1em;display:flex;flex-direction:column;gap:4px;font-size:15px;line-height:1.45;color:var(--ink-2)}
-.sc-note{grid-column:1/-1;font-size:15px;color:var(--ink-2);border-left:2px solid var(--rule);padding-left:12px}
-.sc-profile{grid-column:1/-1;justify-self:start;font:inherit;background:none;border:0;padding:0 0 2px;cursor:pointer;color:var(--ink)}
-.sc-method{display:flex;flex-direction:column;gap:12px;max-width:900px}
-.sc-method h3{font-family:var(--display);font-size:19px;font-weight:750}
-.sc-method ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:8px}
-.sc-method li,.sc-method p{font-size:16px;line-height:1.55}
-.sc-method li b{font-family:var(--display)}
-/* country conditions dashboard */
-.hero-chart{display:block;width:100%;height:auto}
-.db-banner{font-family:var(--mono);font-size:12.5px;line-height:1.5;color:var(--ink);background:var(--sheet);border:1.5px dashed var(--accent);padding:9px 12px;margin:0}
-.db-bar{display:flex;flex-wrap:wrap;align-items:end;gap:14px 22px}
-.db-field{display:flex;flex-direction:column;gap:6px;font-family:var(--display);font-weight:650;font-size:14px;min-width:0}
-.db-field select{font:inherit;font-family:var(--body);font-weight:400;font-size:17px;color:var(--ink);background:var(--sheet);border:1px solid var(--rule);border-radius:2px;padding:9px 12px;min-width:220px;max-width:100%}
-.db-field select:focus{border-color:var(--accent);outline:none}
-#db-body{display:flex;flex-direction:column;gap:30px;margin-top:8px}
-.db-msg{font-family:var(--mono);font-size:14px;color:var(--ink-2)}
-.db-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;border-top:2px solid var(--ink);padding-top:14px}
-.db-head h2{margin-top:6px}
-.db-insight{font-size:clamp(22px,2.6vw,32px)!important;max-width:28ch}
-.db-hint{font-size:16px;color:var(--ink-2);margin-top:-18px;max-width:70ch}
-.db-legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-family:var(--mono);font-size:12px;color:var(--ink-2)}
-.db-legend span{display:inline-flex;align-items:center;gap:8px}
-.db-legend .ln{display:inline-block;width:22px;height:0;border-top:2.5px solid var(--accent)}
-.db-legend .ln.med{border-top:2px dashed var(--ink-3)}
-.db-theme{display:flex;flex-direction:column;gap:12px}
-.db-theme h3{font-family:var(--display);font-size:19px;font-weight:750;letter-spacing:-.01em}
-.db-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(232px,1fr));gap:12px}
-.db-card{font:inherit;color:inherit;text-align:left;cursor:pointer;background:var(--sheet);border:1px solid var(--rule);border-radius:2px;padding:14px 16px 12px;display:flex;flex-direction:column;gap:4px;min-width:0}
-.db-card:hover{border-color:var(--ink)}
-.db-card .nm{font-family:var(--display);font-weight:700;font-size:15px;line-height:1.25}
-.db-card .unit{font-family:var(--mono);font-size:11.5px;color:var(--ink-2)}
-.db-card .val{display:flex;align-items:baseline;gap:8px;margin-top:6px}
-.db-card .val b{font-family:var(--display);font-size:30px;font-weight:800;letter-spacing:-.02em;line-height:1}
-.db-card .val span{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
-.db-card .chg{font-family:var(--mono);font-size:12px;color:var(--ink-2);min-height:1.4em}
-.db-card svg{display:block;width:100%;height:auto;margin-block:4px}
-.db-card svg text{font-family:var(--mono)}
-.db-card .rank{font-family:var(--mono);font-size:11.5px;color:var(--ink-2);border-top:1px solid var(--rule);padding-top:8px}
-.db-chart{background:var(--sheet);border:1px solid var(--rule);padding:16px 14px;overflow-x:auto;max-width:900px}
-.db-chart svg{display:block;width:100%;min-width:560px;height:auto}
-.db-chart svg text,.hero-chart text{font-family:var(--display)}
-.db-row .hit{fill:transparent}
-#db-svg .db-row{cursor:pointer;outline:none}
-#db-svg .db-row:hover .hit,#db-svg .db-row:focus .hit{fill:var(--paper)}
-.db-cap,.db-foot{font-family:var(--mono);font-size:12px;line-height:1.55;color:var(--ink-2);max-width:900px}
-.db-cap{margin-top:-18px}
-.db-foot{margin-top:28px;border-top:1px solid var(--rule);padding-top:14px}
-.fig figcaption #hero-cap{display:block}
-/* long-form report inside a case study */
-.report{border-top:2px solid var(--ink);padding-top:28px;display:flex;flex-direction:column;gap:36px;max-width:780px}
-.rp-head{display:flex;flex-direction:column;gap:8px}
-.rp-head h2{font-size:clamp(28px,3.4vw,42px)}
-.rp-sub{font-family:var(--mono);font-size:13px;color:var(--ink-2)}
-.report section{display:flex;flex-direction:column;gap:14px}
-.report h3{font-family:var(--display);font-size:24px;font-weight:750;letter-spacing:-.015em;line-height:1.15}
-.report p,.report li{font-size:18px;line-height:1.6;max-width:68ch}
-.report ul,.report ol{margin:0;padding-left:1.3em;display:flex;flex-direction:column;gap:8px}
-.report b{font-family:var(--display);font-weight:700}
-.rp-table{overflow-x:auto;border-top:2px solid var(--ink)}
-.rp-table table{border-collapse:collapse;width:100%;min-width:560px;font-size:15.5px;line-height:1.45}
-.rp-table th{font-family:var(--mono);font-size:12px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-2);text-align:left;padding:10px 12px 8px 0;border-bottom:1px solid var(--rule)}
-.rp-table td{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);vertical-align:top}
-.rp-table td:first-child{font-family:var(--display);font-weight:650;width:30%}
-.rp-fig{margin:0;background:var(--sheet);border:1px solid var(--rule);padding:18px;display:flex;flex-direction:column;gap:10px}
-.rp-fig-title{font-family:var(--display);font-weight:750;font-size:18px;line-height:1.25}
-.rp-fig svg{display:block;width:100%;height:auto}
-.rp-fig svg text{font-family:var(--display)}
-.rp-fig figcaption{font-family:var(--mono);font-size:12px;color:var(--ink-2);line-height:1.5}
-.rp-note{font-family:var(--mono);font-size:13px!important;color:var(--ink-2)}
-/* about / contact */
-.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
-.prose{display:flex;flex-direction:column;gap:18px;max-width:64ch}
-.skillchart{background:var(--sheet);border:1px solid var(--rule);padding:20px;display:flex;flex-direction:column;gap:12px}
-.skill{display:grid;grid-template-columns:120px minmax(0,1fr) 40px;align-items:center;gap:12px;font-family:var(--display);font-size:14px}
-.skill .track{height:10px;background:var(--paper)}
-.skill .fill{height:100%;background:var(--muted-bar)}
-.skill.hi .fill{background:var(--accent)}
-.skill span:last-child{font-family:var(--mono);font-size:12px;color:var(--ink-2);text-align:right}
-.cvgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:48px 56px}
-.cvblock{display:flex;flex-direction:column}
-.cvblock h3{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);padding-bottom:10px;border-bottom:2px solid var(--ink)}
-.row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:2px 20px;padding-block:14px;border-bottom:1px solid var(--rule)}
-.row .yr{font-family:var(--mono);font-size:13px;color:var(--ink-2);font-variant-numeric:tabular-nums;padding-top:3px}
-.row .t{font-family:var(--display);font-weight:700}
-.row .w{grid-column:2;font-size:16px;color:var(--ink-2)}
-.tags{display:flex;flex-wrap:wrap;gap:6px;padding-top:14px}
-.tags span{font-family:var(--display);font-size:14px;font-weight:600;padding:4px 10px;border:1px solid var(--rule);background:var(--sheet)}
+/* notes */
+.notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.notes ul{margin:0;padding-left:1.2em;display:flex;flex-direction:column;gap:8px;font-size:15px}
+.notes li b{font-weight:700}
+.notes li{overflow-wrap:anywhere}
+.ph{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px}
+.seg{display:inline-flex;border:1px solid var(--rule);border-radius:4px;overflow:hidden}
+.seg button{font:inherit;font-size:13px;font-weight:650;color:var(--ink-2);background:var(--bg);border:0;padding:5px 10px;cursor:pointer}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--panel)}
+.hbars{display:flex;flex-direction:column;gap:6px;font-size:14px}
+.hb{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 4.8em;align-items:center;gap:10px}
+.hb .n{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hb .n small{font-family:var(--mono);color:var(--ink-3);margin-right:6px}
+.hb .bar{height:12px;background:var(--bg);border-radius:2px;overflow:hidden}
+.hb .bar i{display:block;height:100%;background:var(--recv)}
+.hb .v{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink-2)}
+.hb.us .n,.hb.us .v{font-weight:750;color:var(--ink)}
+.hb.us .bar i{background:var(--done)}
+.hb.gap{grid-template-columns:1fr;color:var(--ink-3);font-size:12px;padding-left:2px}
+.otbl td{white-space:nowrap}.otbl th{white-space:normal;vertical-align:bottom;min-width:7.5em;line-height:1.35}.otbl th:first-child{min-width:0}.otbl small.yr{display:block;font-size:10.5px;color:var(--ink-3);font-family:var(--mono)}
+.wbmsg{border:1.5px dashed var(--rule);border-radius:6px;padding:16px 18px;font-size:15px;color:var(--ink-2);display:flex;flex-direction:column;gap:6px}
+.wbmsg code{font-family:var(--mono);font-size:13px;background:var(--bg);padding:1px 5px;border-radius:3px}
+footer{border-top:1px solid var(--rule);padding-block:18px 32px;font-size:13px;color:var(--ink-2);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.msg{font-family:var(--mono);font-size:14px;color:var(--ink-2);padding:24px 0}
 
-.mailopts{display:flex;flex-direction:column;gap:14px}
-#mailopts{display:flex;flex-direction:column;border-top:2px solid var(--ink)}
-.mo{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 20px;padding-block:16px;border-bottom:1px solid var(--rule);text-decoration:none;color:inherit}
-.mo b{font-family:var(--display);font-size:20px;font-weight:750;letter-spacing:-.015em}
-.mo p{grid-column:1;font-size:16px;color:var(--ink-2);line-height:1.45}
-.mo .subj{grid-column:1;font-family:var(--mono);font-size:12px;color:var(--ink-3)}
-.mo .go{grid-column:2;grid-row:1/span 3;font-family:var(--display);font-weight:650;font-size:15px;padding:9px 16px;border:1.5px solid var(--ink);border-radius:2px;white-space:nowrap}
-.mo:hover .go{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.mo:hover b{color:var(--accent)}
-@media (max-width:520px){.mo{grid-template-columns:1fr}.mo .go{grid-column:1;grid-row:auto;justify-self:start;margin-top:6px}}
-form{display:flex;flex-direction:column;gap:16px}
-label.f{display:flex;flex-direction:column;gap:6px;font-family:var(--display);font-weight:650;font-size:14px}
-input,textarea,select{font:inherit;font-family:var(--body);font-weight:400;font-size:17px;color:var(--ink);background:var(--sheet);border:1px solid var(--rule);border-radius:2px;padding:10px 12px;width:100%}
-input:focus,textarea:focus,select:focus{border-color:var(--accent);outline:none}
-textarea{min-height:140px;resize:vertical}
-.copyline{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
-.addr{font-family:var(--display);font-weight:750;font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;user-select:all;overflow-wrap:anywhere}
-.status{font-family:var(--display);font-weight:600;color:var(--accent);min-height:1.4em}
-.note{font-family:var(--mono);font-size:12px;color:var(--ink-2);border:1px dashed var(--rule);padding:8px 12px;display:inline-block}
-
-footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-family:var(--mono);font-size:12px;color:var(--ink-2)}
-
-/* case study viewer */
-.lb{position:fixed;inset:0;z-index:20;background:var(--paper);overflow:auto;
-  padding:calc(env(safe-area-inset-top,0px) + 70px) max(16px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 40px) max(16px,env(safe-area-inset-left,0px))}
-.lb .ctrl{position:fixed;top:calc(env(safe-area-inset-top,0px) + 14px);right:max(16px,env(safe-area-inset-right,0px));display:flex;gap:6px;z-index:2}
-.lb .ctrl .btn{background:var(--paper);padding:8px 14px}
-.lb .ctrl .btn.solid{background:var(--ink)}
-.case{max-width:1100px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
-.case-head{display:flex;flex-direction:column;gap:12px}
-.case-media{border:1px solid var(--rule);background:var(--sheet)}
-.case-media canvas{display:block;width:100%;height:auto}
-.case-media video{display:block;width:100%;background:#000}
-.embed{width:100%;aspect-ratio:16/9;background:#000}
-.embed iframe{display:block;width:100%;height:100%;border:0}
-.vbar{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:12px;border-top:1px solid var(--rule)}
-.case-body{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:48px}
-.case-steps{display:flex;flex-direction:column;gap:22px}
-.case-steps div{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;border-top:1px solid var(--rule);padding-top:14px}
-.case-steps .kicker{color:var(--accent);padding-top:4px}
-.case dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 16px;margin:0;font-size:16px;align-content:start;border-top:2px solid var(--ink);padding-top:14px}
-.case dt{font-family:var(--mono);font-size:12px;color:var(--ink-2);padding-top:3px}
-.case dd{margin:0}
-
-@media (max-width:900px){
-  .hero-copy,.hero-fig{grid-column:1/-1}
-  .method{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .two,.case-body{grid-template-columns:1fr}
+@media (max-width:860px){
+  .grid2,.sc,.notes{grid-template-columns:minmax(0,1fr)}
+  html{scroll-padding-top:160px}
 }
-@media (max-width:520px){
-  .method{grid-template-columns:1fr}
-  .case-steps div,.row{grid-template-columns:1fr}
-  .row .w{grid-column:1}
-  .skill{grid-template-columns:96px minmax(0,1fr) 36px}
-}
-@media (prefers-reduced-motion:reduce){.fig .bar-r{transition:none}}
+@media (prefers-reduced-motion:no-preference){.chart path,.chart rect{transition:opacity .2s}}
 </style>
-
 </head>
 <body>
-<header>
-  <div class="wrap bar">
-    <a class="logo" href="#home">Kofi Forkuo-Sekyere <small>Economic and policy research</small></a>
-    <nav aria-label="Main">
-      <a href="#home">Home</a>
-      <a href="#dashboard">Dashboard</a>
-      <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
+
+<header class="top">
+  <div class="wrap">
+    <div class="top-in">
+      <a class="brand" href="#findings">USCIS Capacity Scenarios<small>FY2013–FY2030</small></a>
+      <div class="views" aria-label="Views">
+        <a href="#findings" data-view-link="uscis">USCIS caseload</a><a href="#context" data-view-link="global">Asylum &amp; global context</a>
+      </div>
+    </div>
+    <nav aria-label="Sections in this view" data-nav="uscis">
+      <a href="#findings">Findings</a><a href="#caseload">Caseload</a><a href="#capacity">Capacity</a>
+      <a href="#scenarios">Scenarios</a><a href="#citizenship">Citizenship</a><a href="#notes">Data notes</a>
     </nav>
+    <nav aria-label="Sections in this view" data-nav="global" hidden>
+      <a href="#context">Overview</a><a href="#asylum">Asylum demand</a><a href="#o-panel">Countries of origin</a><a href="#global">Displacement and population</a><a href="#notes">Data notes</a>
+    </nav>
+    <div class="scope" id="scope-row">
+      <label for="scope">Showing</label>
+      <select id="scope" aria-describedby="asof"></select>
+      <span class="asof" id="asof">Loading data…</span>
+    </div>
   </div>
 </header>
 
-<main class="wrap">
+<main class="wrap" id="main">
+<div class="view" id="view-uscis">
+  <section id="findings" aria-labelledby="h-find">
+    <span class="kicker">U.S. Citizenship and Immigration Services caseload</span>
+    <h1 id="h-find">Is US immigration processing keeping pace with demand?</h1>
+    <p class="lede">Applications received, completed and still pending at USCIS each fiscal year since 2013, with scenarios for the caseload through FY2030. Choose all forms, a category or a single form above; every chart and scenario follows your choice.</p>
+    <p class="summary" id="summary" aria-live="polite"></p>
+    <div class="cards" id="cards"></div>
+    <p class="ctx-hint" id="ctx-hint" hidden>For asylum demand worldwide, the countries people are leaving and displacement data, see <a href="#context">Asylum &amp; global context</a>.</p>
+  </section>
 
-  <!-- HOME -->
-  <section class="view" id="v-home">
-    <div class="hero">
-      <div class="hero-copy">
-        <span class="kicker">Economic and policy research</span>
-        <h1>Know the conditions <em>before you commit.</em></h1>
-        <p class="lede">I research the economic, legal and social conditions behind a decision: a market to enter, a country to invest in, a case or a policy to argue. I work from primary data and official sources, and I build tools that keep the picture current.</p>
-        <div class="cta"><a class="btn solid" href="#dashboard">Open the dashboard</a><a class="btn" href="#work">See the work</a></div>
-      </div>
-      <figure class="hero-fig" style="margin:0">
-        <div class="fig">
-          <div class="fig-top">
-            <span class="kicker">Country conditions · <span class="num" id="hero-src">World Bank</span></span>
-            <div class="seg" role="group" aria-label="Indicator shown" id="hero-seg"></div>
-          </div>
-          <h3 id="hero-title">Loading country data…</h3>
-          <p class="db-banner" id="hero-sample" hidden>Sample data for layout preview. These values are simulated, not real.</p>
-          <svg id="hero-chart" class="hero-chart" viewBox="0 0 560 400" role="img" aria-labelledby="hero-title"></svg>
-          <figcaption><span id="hero-cap"></span></figcaption>
-          <div class="cta"><a class="btn solid" href="#dashboard">Open the dashboard</a></div>
-        </div>
-      </figure>
+  <section id="caseload" aria-labelledby="h-case">
+    <div class="sec-head"><span class="kicker">Evidence</span><h2 id="h-case">Caseload</h2>
+      <p>What arrives each year, what gets finished, and what is left waiting. FY2026 covers October 2025 through June 2026; its received and completed counts are shown at their annual pace (dashed), and its pending count is a June snapshot.</p></div>
+    <div class="grid2">
+      <div class="panel"><h3 id="t-flow">Received and completed each year</h3><svg class="chart" id="c-flow" role="img" aria-labelledby="t-flow"></svg>
+        <div class="legend"><span><i style="border-color:var(--recv)"></i>Received</span><span><i style="border-color:var(--done)"></i>Completed</span><span><i class="dash" style="border-color:var(--ink-3)"></i>FY2026 annual pace</span></div></div>
+      <div class="panel"><h3 id="t-pend">Pending at the end of each year</h3><svg class="chart" id="c-pend" role="img" aria-labelledby="t-pend"></svg>
+        <p class="note">Each bar is the number of applications waiting for a decision at the end of September; FY2026 shows June 30.</p></div>
     </div>
+  </section>
 
-    <div class="section" style="margin-top:24px">
-      <div class="section-head"><h2>How I work</h2></div>
-      <div class="method">
-        <div class="step"><span class="kicker">Question</span><b>Start with the decision</b><p>What are you deciding, and what evidence would change your mind?</p></div>
-        <div class="step"><span class="kicker">Sources</span><b>Go to the primary record</b><p>Official statistics, filings, statutes and court records, each checked against its source.</p></div>
-        <div class="step"><span class="kicker">Analysis</span><b>Show the uncertainty</b><p>Trends, comparisons and margins of error, so you know how much weight a number can bear.</p></div>
-        <div class="step"><span class="kicker">Delivery</span><b>Keep it current</b><p>A brief, a dashboard or a data file you can act on and update, not a slide that goes stale.</p></div>
+  <section id="capacity" aria-labelledby="h-cap">
+    <div class="sec-head"><span class="kicker">Evidence</span><h2 id="h-cap">Capacity</h2>
+      <p>Two measures of whether processing keeps up. When fewer than 100 applications are completed for every 100 received, the backlog grows. Months of work is how long it would take to finish everything pending at that year's completion pace, if no new applications arrived. It holds that pace fixed, so it cannot show whether staffing, technology or policy will speed decisions up or slow them down: it measures the backlog against current output, not how long an applicant waits. USCIS publishes measured processing times separately.</p></div>
+    <div class="grid2">
+      <div class="panel"><h3 id="t-ratio">Completed for every 100 received</h3><svg class="chart" id="c-ratio" role="img" aria-labelledby="t-ratio"></svg>
+        <p class="note">Bars below the 100 line are years when the backlog grew.</p></div>
+      <div class="panel"><h3 id="t-months">Backlog in months of work at each year's pace</h3><svg class="chart" id="c-months" role="img" aria-labelledby="t-months"></svg>
+        <p class="note">Pending applications divided by that year's monthly completions. Changes in capacity show up only after they change completions.</p></div>
+    </div>
+    <div class="panel"><h3>Changes in pending cases not explained by receipts and completions</h3>
+      <p class="note">In most years, pending at year end equals last year's pending plus receipts minus completions, within a few percent. Larger gaps usually mean cases were closed or moved without a decision, reclassified, or corrected in reporting. They are worth checking before drawing conclusions.</p>
+      <div class="tbl-wrap"><table><thead><tr><th>Fiscal year</th><th class="r">Expected pending</th><th class="r">Reported pending</th><th class="r">Difference</th></tr></thead><tbody id="gaps"></tbody></table></div></div>
+  </section>
+
+  <section id="scenarios" aria-labelledby="h-sc">
+    <div class="sec-head"><span class="kicker">Scenarios</span><h2 id="h-sc">Where the caseload could go by FY2030</h2>
+      <p>Each scenario starts from the applications pending on June 30, 2026, finishes FY2026 at the chosen starting rates, then adds each year's receipts and subtracts its completions. Choose a starting rate, then how fast demand and processing capacity change each year. These are arithmetic projections of stated assumptions, not forecasts.</p></div>
+    <div class="sc">
+      <div class="controls">
+        <label class="field"><span>Starting rates</span>
+          <select id="base"><option value="fy26">FY2026 pace (annualized)</option><option value="fy25">FY2025</option><option value="avg">FY2023–FY2025 average</option></select>
+          <small id="base-note"></small></label>
+        <label class="field"><span>Receipts change per year <output id="o-r" for="g-r">0%</output></span>
+          <input type="range" id="g-r" min="-20" max="30" step="1" value="0"><small>Demand: applications filed</small></label>
+        <label class="field"><span>Completions change per year <output id="o-c" for="g-c">0%</output></span>
+          <input type="range" id="g-c" min="-20" max="30" step="1" value="0"><small>Capacity: applications decided</small></label>
+        <div class="presets" role="group" aria-label="Preset scenarios"><b>Presets</b><div id="presets" style="display:flex;flex-direction:column;gap:6px"></div></div>
+      </div>
+      <div class="sc-out">
+        <p class="sc-sentence" id="sc-sentence" aria-live="polite"></p>
+        <div class="panel"><h3 id="t-proj">Pending applications, history and scenarios</h3><svg class="chart" id="c-proj" role="img" aria-labelledby="t-proj"></svg>
+          <div class="legend"><span><i class="box" style="background:var(--pend-soft)"></i>Pending (FY2016 to June 2026)</span><span><i style="border-color:var(--pend)"></i>Your scenario</span><span><i style="border-color:var(--ink-3)"></i>Presets</span></div></div>
+        <div class="panel"><div class="tbl-wrap"><table><thead><tr><th>Scenario</th><th class="r">Receipts / yr</th><th class="r">Completions / yr</th><th class="r">Pending, FY2030</th><th class="r">Months of work, FY2030</th><th class="r">Change from June 2026</th></tr></thead><tbody id="sc-table"></tbody></table></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="citizenship" aria-labelledby="h-cit">
+    <div class="sec-head"><span class="kicker">Demand for citizenship</span><h2 id="h-cit">The path to citizenship, form by form</h2>
+      <p>Naturalization applications (N-400) measure demand for citizenship directly. Future demand depends on the earlier steps: family petitions, permanent residence and removing conditions on it. Most permanent residents can apply to naturalize after three to five years. Select a card to load that form above.</p></div>
+    <div class="panel"><h3 id="t-n400">Naturalization (N-400): received and completed each year</h3><svg class="chart" id="c-n400" role="img" aria-labelledby="t-n400"></svg>
+      <div class="legend"><span><i style="border-color:var(--recv)"></i>Received</span><span><i style="border-color:var(--done)"></i>Completed</span><span><i class="dash" style="border-color:var(--ink-3)"></i>FY2026 annual pace</span></div>
+      <p class="note" id="n400-note"></p></div>
+    <div class="pipe" id="pipe"></div>
+  </section>
+
 </div>
-      </div>
-    </div>
 
-    <div class="section">
-      <div class="section-head"><h2>Selected projects</h2><a class="more" href="#work">All work</a></div>
-      <div class="grid" id="featured"></div>
-    </div>
+<div class="view" id="view-global" hidden>
+  <section id="context" aria-labelledby="h-ctx">
+    <span class="kicker">Asylum and global context</span>
+    <h1 id="h-ctx">Who is seeking protection, and where?</h1>
+    <p class="lede">The USCIS caseload is one part of a wider picture. This view sets affirmative asylum against new asylum claims worldwide, the countries people are leaving, how many people are displaced and where they are hosted, and how populations in high-income countries are changing. It uses UN, World Bank and conflict data and does not change with the form selector.</p>
+    <p class="ctx-links"><a href="#caseload" data-scope="form:I-589">Affirmative asylum (I-589) in the USCIS caseload view</a><a href="#caseload" data-scope="cat:Humanitarian">All humanitarian forms</a></p>
   </section>
 
-  <!-- DASHBOARD -->
-  <section class="view" id="v-dashboard" hidden>
-    <div class="section" style="margin-top:48px">
-      <span class="kicker">Country conditions · <span class="num" id="db-years">2000 to latest</span></span>
-      <h1>Country Conditions</h1>
-      <p class="lede">Governance, trade, innovation, people, health and the environment across 27 countries, from World Bank data, with a screen for whether patent-protected operations are viable.</p>
-      <p class="db-banner" id="db-banner" hidden>Sample data for layout preview. These values are simulated, not real. Run the pipeline to load World Bank data.</p>
-      <div class="db-bar">
-        <div class="seg" role="group" aria-label="View" id="db-mode"><button type="button" data-mode="profile" aria-pressed="true">Country profile</button><button type="button" data-mode="compare" aria-pressed="false">Compare countries</button><button type="button" data-mode="screen" aria-pressed="false">Patent viability</button></div>
-        <label class="db-field"><span id="db-country-l">Country</span><select id="db-country"></select></label>
-        <label class="db-field" id="db-ind-f" hidden><span>Indicator</span><select id="db-ind"></select></label>
-      </div>
-      <div id="db-body" aria-live="polite"><p class="db-msg">Loading country data…</p></div>
-      <p class="db-foot" id="db-foot"></p>
+  <section id="asylum" aria-labelledby="h-asy">
+    <div class="sec-head"><span class="kicker">Modeled demand</span><h2 id="h-asy">Asylum demand: what global claims imply for USCIS</h2>
+      <p>Applications received measure what people were able to file, not how many people seek protection. This section estimates demand for affirmative asylum (form I-589) from UNHCR's count of new asylum claims worldwide: <b>world claims × US share of those claims × I-589 forms per 100 US claims</b>. It covers asylum only; most other USCIS forms are limited by visa caps or eligibility rules, so global pressure shows up in waiting lists rather than filings. The estimate is speculative, and each assumption is a control you can change.</p></div>
+    <div class="grid2">
+      <div class="panel"><h3 id="a-t-claims">New asylum claims worldwide and in the United States</h3><svg class="chart" id="a-claims" role="img" aria-labelledby="a-t-claims"></svg>
+        <p class="note" id="a-n-claims"></p></div>
+      <div class="panel"><h3 id="a-t-top">Where new asylum claims were filed</h3><div class="hbars" id="a-top"></div><p class="note" id="a-n-top"></p></div>
     </div>
-  </section>
-
-  <!-- WORK -->
-  <section class="view" id="v-work" hidden>
-    <div class="section" style="margin-top:48px">
-      <span class="kicker">Selected projects</span>
-      <h1>Work</h1>
-      <div class="filters">
-        <div class="frow" role="group" aria-label="Filter by year" id="f-year"><span class="kicker">Year</span></div>
-        <div class="frow" role="group" aria-label="Filter by type" id="f-type"><span class="kicker">Type</span></div>
+    <div class="panel" id="o-panel"><div class="ph"><h3 id="o-t-us">Where new US asylum claims came from</h3>
+      <div class="seg" role="group" aria-label="Year shown" id="o-seg"></div></div><div class="hbars" id="o-us"></div><p class="note" id="o-n-us"></p></div>
+    <div class="panel" id="o-cond"><h3>Conditions in the main countries of origin</h3>
+      <div class="tbl-wrap"><table class="otbl"><thead id="o-head"></thead><tbody id="o-body"></tbody></table></div><p class="note" id="o-n-cond"></p></div>
+    <div class="panel"><h3 id="a-t-ratio">The two ratios behind the estimate</h3><svg class="chart" id="a-ratio" role="img" aria-labelledby="a-t-ratio"></svg>
+      <p class="note" id="a-n-ratio"></p></div>
+    <div class="sc">
+      <div class="controls">
+        <label class="field"><span>World claims, starting level</span>
+          <select id="a-base"><option value="full">Latest full year</option><option value="avg">Average of the last three years</option></select><small id="a-base-note"></small></label>
+        <label class="field"><span>World claims change per year <output id="ao-w" for="a-w">0%</output></span>
+          <input type="range" id="a-w" min="-20" max="20" step="1" value="0"><small>New asylum claims filed anywhere in the world</small></label>
+        <label class="field"><span>Displacement from main origins, change per year <output id="ao-o" for="a-o">0%</output></span>
+          <input type="range" id="a-o" min="-20" max="20" step="1" value="0"><small id="a-o-note"></small></label>
+        <label class="field"><span>US share of world claims <output id="ao-s" for="a-s">30%</output></span>
+          <input type="range" id="a-s" min="5" max="45" step="1" value="30"><small id="a-s-note"></small></label>
+        <label class="field"><span>I-589 forms per 100 US claims <output id="ao-f" for="a-f">42</output></span>
+          <input type="range" id="a-f" min="10" max="80" step="1" value="42"><small id="a-f-note"></small></label>
+        <label class="field"><span>I-589 completions change per year <output id="ao-c" for="a-c">0%</output></span>
+          <input type="range" id="a-c" min="-20" max="30" step="1" value="0"><small id="a-c-note"></small></label>
+        <div class="presets" role="group" aria-label="Preset assumptions"><b>Presets</b><div id="a-presets" style="display:flex;flex-direction:column;gap:6px"></div></div>
       </div>
-      <div class="grid" id="worklist"></div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="view" id="v-about" hidden>
-    <div class="section" style="margin-top:48px">
-      <span class="kicker">About</span>
-      <h1>Economics, policy <em>and the evidence between them.</em></h1>
-      <div class="two">
-        <div class="toolkit">
-          <span class="kicker">Toolkit</span>
-          <div class="tk-group"><b>Research and data</b><div class="tags"><span>R</span><span>tidyverse</span><span>sf and tidycensus</span><span>Python</span><span>pandas</span><span>GeoPandas</span><span>Survey data</span></div></div>
-          <div class="tk-group"><b>Data visualization</b><div class="tags"><span>Plotly</span><span>Dash</span><span>Folium</span></div></div>
-          <div class="tk-group"><b>Design</b><div class="tags"><span>Figma</span><span>Illustrator</span><span>InDesign</span><span>QGIS</span></div></div>
-          <div class="tk-group"><b>Video and sound</b><div class="tags"><span>After Effects</span><span>iMovie</span><span>GarageBand</span><span>Original music</span></div></div>
-          <div class="tk-group"><b>Education</b><p class="tk-ed">Quantitative economics (Business Administration) and public policy (Master of Public Policy)</p></div>
-        </div>
-        <div class="prose">
-          <p class="lede">I'm Kofi Forkuo-Sekyere, a quantitative social researcher trained in economics and public policy.</p>
-          <p>I research the conditions behind decisions: how a country's institutions, trade, health and environment are changing, what the law and the data actually say, and where the risks and openings are. My work is built for people who need that clarity, including founders, investors, attorneys, researchers and economists.</p>
-          <p>A finding only matters if it reaches people, and what reaches them is often an image, a voice or a sound, not just a number. That's why I also make video and sound pieces, for work meant to outlast a news cycle.</p>
-          <div class="cta"><a class="btn solid" href="#work">See the work</a><a class="btn" href="#contact">Get in touch</a></div>
-        </div>
+      <div class="sc-out">
+        <p class="sc-sentence" id="a-sentence" aria-live="polite"></p>
+        <div class="panel"><h3 id="a-t-dem">Affirmative asylum applications (I-589) a year</h3><svg class="chart" id="a-dem" role="img" aria-labelledby="a-t-dem"></svg>
+          <div class="legend"><span><i style="border-color:var(--recv)"></i>Filed (FY2026 pace held after)</span><span><i style="border-color:var(--pend)"></i>Modeled demand</span><span><i style="border-color:var(--done)"></i>Completed</span><span><i class="dash" style="border-color:var(--ink-3)"></i>Annualized or projected</span></div></div>
+        <div class="panel"><h3 id="a-t-pend">I-589 cases pending if each path is filed</h3><svg class="chart" id="a-pend" role="img" aria-labelledby="a-t-pend"></svg>
+          <div class="legend"><span><i class="box" style="background:var(--pend-soft)"></i>Pending (FY2016 to June 2026)</span><span><i style="border-color:var(--pend)"></i>Modeled demand is filed</span><span><i style="border-color:var(--ink-3)"></i>Filings stay at FY2026 pace</span></div></div>
+        <div class="panel"><div class="tbl-wrap"><table><thead><tr><th>Assumptions</th><th class="r">Modeled I-589s, FY2030</th><th class="r">Above FY2026 filing pace</th><th class="r">Pending, FY2030</th><th class="r">Months of work, FY2030</th></tr></thead><tbody id="a-table"></tbody></table></div>
+          <p class="note" id="a-n-table"></p></div>
       </div>
     </div>
   </section>
 
-  <!-- CONTACT -->
-  <section class="view" id="v-contact" hidden>
-    <div class="section" style="margin-top:48px">
-      <span class="kicker">Contact</span>
-      <h1>Have a decision <em>that needs evidence?</em></h1>
-      <div class="two">
-        <div class="prose">
-          <p class="lede">Market and country research, background for a case or policy, data work, or a collaboration. Pick a topic and your email app opens with the subject ready.</p>
-          <div class="copyline"><span class="addr" id="addr">workwithkofi@icloud.com</span><button class="btn" id="copy" type="button">Copy</button></div>
-          <p class="links"><a class="more" href="https://www.linkedin.com/in/kofi-f-91442a83/" rel="me">LinkedIn</a><a class="more" href="https://github.com/ksekyere" rel="me">GitHub</a><a class="more" href="https://www.youtube.com/channel/UCS4eXmllznbCO89xyyt_BHg" rel="me">YouTube</a></p>
-        </div>
-        <div class="mailopts">
-          <span class="kicker">What's it about? Pick one to start an email</span>
-          <div id="mailopts"></div>
-          <span class="note">Each link opens your email app with the subject filled in. If nothing opens, copy the address and paste the subject shown.</span>
-          <span class="note">I provide research and analysis, not legal, tax or investment advice.</span>
-        </div>
-      </div>
+  <section id="global" aria-labelledby="h-glob">
+    <div class="sec-head"><span class="kicker">Global context</span><h2 id="h-glob">Displacement, hosting and aging worldwide</h2>
+      <p>This section sets the USCIS numbers against UN and World Bank data: how many people are forcibly displaced, which countries host them, and how populations in high-income countries are changing. Some of these trends support the argument that high-income countries will need to take in more people; others complicate it. Both are shown as the data falls.</p></div>
+    <div class="panel"><h3 id="g-t-disp">Forcibly displaced people worldwide</h3><svg class="chart" id="g-disp" role="img" aria-labelledby="g-t-disp"></svg>
+      <div class="legend"><span><i style="border-color:var(--ink)"></i>All forcibly displaced</span><span><i style="border-color:var(--recv)"></i>Displaced inside their own country</span><span><i style="border-color:var(--done)"></i>Crossed a border (refugees, asylum seekers and others)</span></div>
+      <p class="note" id="g-n-disp"></p></div>
+    <div class="grid2">
+      <div class="panel"><div class="ph"><h3 id="g-t-host">Where displaced people are hosted</h3>
+        <div class="seg" role="group" aria-label="Group shown" id="g-host-seg"><button type="button" data-host="refugees" aria-pressed="true">Refugees</button><button type="button" data-host="asylum" aria-pressed="false">Asylum seekers</button></div></div>
+        <div class="hbars" id="g-host"></div><p class="note" id="g-n-host"></p></div>
+      <div class="panel"><h3 id="g-t-us">People seeking protection in the United States</h3><svg class="chart" id="g-us" role="img" aria-labelledby="g-t-us"></svg>
+        <div class="legend"><span><i style="border-color:var(--ink-3)"></i>Asylum seekers (claims pending)</span><span><i style="border-color:var(--done)"></i>Refugees</span></div>
+        <p class="note" id="g-n-us"></p></div>
     </div>
+    <div id="g-wb"></div>
+    <p class="small" id="g-src"></p>
   </section>
 
-  <footer>
-    <span>© 2026 Kofi Forkuo-Sekyere</span>
-    <span>Made with Claude</span>
-  </footer>
+</div>
+
+  <section id="notes" aria-labelledby="h-notes">
+    <div class="sec-head"><span class="kicker">Method</span><h2 id="h-notes">Data notes</h2></div>
+    <div class="notes">
+      <div class="panel"><h3>What this data can show</h3><ul>
+        <li><b>Workload and throughput</b> at USCIS: how many applications arrive, how many are decided, and how many wait, by form and year.</li>
+        <li><b>Whether processing keeps pace,</b> through completions per 100 received and months of work in the backlog.</li>
+        <li><b>Demand for citizenship and its pipeline,</b> through naturalization, permanent residence and family petitions.</li>
+      </ul></div>
+      <div class="panel"><h3>What it can't show</h3><ul>
+        <li><b>Every application counts the same.</b> A green card renewal and an asylum case each count as one, though they take very different effort.</li>
+        <li><b>Causes.</b> The data shows changes in receipts and completions, not why they changed (policy, staffing, fees, court rulings or demand).</li>
+        <li><b>The rest of the system.</b> The USCIS data does not cover immigration courts (EOIR), visas issued abroad by the State Department, refugee admissions or border encounters. The Global context section adds UN and World Bank data on displacement and population, but not those US systems.</li>
+        <li><b>Demand that was never filed.</b> Receipts count applications people were able to file. The Asylum demand section estimates asylum demand from UNHCR data; it is a modeled range, not a measurement.</li>
+        <li><b>People.</b> One person may file several forms, so counts are applications, not individuals.</li>
+        <li><b>Completions changed definition.</b> Through FY2019, completed means approved plus denied. From FY2020, USCIS reports total completions, which for some forms (asylum, credible and reasonable fear screenings, TPS) also include referrals to immigration court and administrative closures. Completions for those forms are not fully comparable before and after FY2020.</li>
+      </ul></div>
+      <div class="panel"><h3>Compiling the quarterly reports (R)</h3><ul>
+        <li>USCIS changed the layout of its "All Forms" reports over time. Each layout is read with its own function: Excel reports from FY2024 on (rows 5–80), and three older CSV layouts (the 2014, 2018 and 2019–2020 formats), skipping their header rows.</li>
+        <li>Columns were renamed to the same names in every year: form, description, forms received, approved, denied, total completed and pending.</li>
+        <li>Thousands separators were removed, and dashes, which USCIS uses for "none", were set to 0.</li>
+        <li>In the older layouts, denials are spread over several columns. They were added together, and total completed was calculated as approved plus denied. Through FY2019, every completed count is approved plus denied; from FY2020 most forms use USCIS's reported total, which also counts cases closed in other ways. See "Completions changed definition" below.</li>
+        <li>Footnote numbers attached to form codes were removed (for example "I-58913" became I-589 and "N-40021" became N-400), and other variants were matched by pattern.</li>
+        <li>Each form was assigned to one of seven categories: citizenship, permanent residence, family-based, employment-based, humanitarian, other, and supplemental processing.</li>
+        <li>Rows without a description (section headings, totals and notes) were dropped.</li>
+      </ul></div>
+      <div class="panel"><h3>Preparing the data for this dashboard (Python)</h3><ul>
+        <li>Read the file as Latin-1 and repaired garbled characters (for example "FiancÃ©e").</li>
+        <li>Merged codes for the same workload: N-600/600K into N-600, I-600/600A into I-600, I-800/800A into I-800, I-924/924A and I-924A into I-924, I-889 into I-899 (a typo; the two never overlap), and I-867 into I-870 (credible fear referral, replaced by the worksheet in FY2020).</li>
+        <li>FY2026 covers 9 months. Received and completed are annualized (multiplied by 12/9) where a full-year rate is needed; pending is never annualized.</li>
+        <li>Forms that never reached 1,000 receipts or pending cases are included in totals but not listed in the selector.</li>
+      </ul></div>
+      <div class="panel"><h3>Source and files</h3><ul>
+        <li id="src-line"></li>
+        <li>The raw file was compiled from USCIS's quarterly reports in R, following the steps under "Compiling the quarterly reports". The compiling script will be added to the repository in a later update.</li>
+        <li>Cleaned data, the original file and the Python scripts that build this page are in the <a href="https://github.com/ksekyere/uscis-capacity-scenarios">project repository</a>.</li>
+        <li>USCIS data is a work of the U.S. federal government and generally in the public domain in the United States.</li>
+      </ul></div>
+    </div>
+  </section>
 </main>
-
-
-<template id="smi-map-tpl">
-      <figure style="margin:0">
-        <div class="fig">
-          <div class="fig-top">
-            <span class="kicker">Explore the map</span>
-            <div class="seg" role="group" aria-label="Measure shown on map" id="smi-seg"></div>
-          </div>
-          <h3 id="fig-title">In some states, infant care costs a single mother more than half her income</h3>
-          <div class="smi">
-            <svg id="smi-map" viewBox="0 0 552 404" role="img" aria-labelledby="fig-title"></svg>
-            <div class="smi-side">
-              <div class="smi-legend" id="smi-legend"></div>
-              <div class="smi-detail" id="smi-detail" aria-live="polite"></div>
-            </div>
-          </div>
-          <figcaption><span id="smi-note">Full-time infant center care as a share of median income for single-mother families with children under 18. Tap a state.</span><span class="num">2022 · DOL childcare prices, HUD Fair Market Rents, Census ACS 2018–2022</span></figcaption>
-        </div>
-      </figure>
-</template>
-
-<template id="dash-tpl">
-  <div class="rp-head"><span class="kicker">Live</span><h2>Open the dashboard</h2></div>
-  <section><p>Pick a country to see its profile, or compare all 27 countries on one indicator.</p><div class="cta"><a class="btn solid" href="#dashboard">Open the dashboard</a></div></section>
-  <section>
-    <h3>How the countries were chosen</h3>
-    <p>Each focus region contributes its largest economies by GDP, which matter most to businesses and investors and have the most complete data. Countries with large data gaps, such as Venezuela, Sudan, Iran and Russia after 2022, were left out. The United States, United Kingdom and Germany are included for comparison.</p>
-    <div class="rp-table"><table><thead><tr><th>Region</th><th>Countries</th></tr></thead><tbody>
-      <tr><td>East Africa</td><td>Kenya, Ethiopia, Tanzania, Uganda</td></tr>
-      <tr><td>West Africa</td><td>Nigeria, Ghana, Côte d'Ivoire, Senegal</td></tr>
-      <tr><td>Eastern Europe</td><td>Poland, Romania, Ukraine, Hungary</td></tr>
-      <tr><td>Latin America</td><td>Brazil, Mexico, Argentina, Colombia</td></tr>
-      <tr><td>Central America</td><td>Guatemala, Costa Rica, Honduras, El Salvador</td></tr>
-      <tr><td>West Asia</td><td>Türkiye, Saudi Arabia, United Arab Emirates, Jordan</td></tr>
-      <tr><td>Comparison</td><td>United States, United Kingdom, Germany</td></tr>
-    </tbody></table></div>
-  </section>
-  <section>
-    <h3>Patent viability screen</h3>
-    <p>A third view rates each country on three necessary conditions for patent-protected operations: whether a patent can be obtained, whether it can be enforced, and whether the environment is stable enough to operate. It combines treaty membership, the US Special 301 Report and World Bank governance estimates, with every threshold published. It is a first filter for investors and lenders, not legal advice.</p>
-  </section>
-  <section>
-    <h3>Indicators</h3>
-    <p>Twenty-four annual indicators in six themes: governance and rule of law, trade and investment, innovation and intellectual property, people and inequality, health, and environment and climate. Governance scores come from the Worldwide Governance Indicators; everything else from the World Development Indicators, including patent and trademark filings reported by WIPO.</p>
-  </section>
-</template>
-
-<template id="report-smi">
-  <div class="rp-head">
-    <span class="kicker">Full report</span>
-    <h2>The Single Mom Index: First Findings</h2>
-    <p class="rp-sub">2022 data · 44 states and the District of Columbia</p>
-  </div>
-
-  <section>
-    <h3>Summary</h3>
-    <p>Full-time infant care is one of the largest costs a single mother with a baby can face. This first look at the Single Mom Index compares that cost with what single mothers actually earn, state by state, alongside their poverty rate and the minimum wage.</p>
-    <div class="rp-stats">
-      <div><b class="num">23% to 63%</b><span>Share of a single mother's median income that full-time infant center care costs, from Kansas to the District of Columbia</span></div>
-      <div><b class="num">31 of 45</b><span>Places where infant care takes 30% or more of that income</span></div>
-      <div><b class="num">71%</b><span>Share of single-mother families in the study who live in those 31 places</span></div>
-      <div><b class="num">70%</b><span>Share of income that infant care and a 2-bedroom rent take together in the typical state</span></div>
-    </div>
-    <p>Four patterns stand out. The heaviest childcare burdens and the highest poverty rates fall in different parts of the country. States with higher minimum wages tend to have heavier childcare burdens, not lighter ones. Eight places rank above the middle on both burden and poverty, with Ohio the starkest case. And once rent is added, infant care and housing together take more than half of a single mother's income in every state with data.</p>
-  </section>
-
-  <section>
-    <h3>1. Infant care takes a large share of income almost everywhere</h3>
-    <p>In the typical state, full-time infant center care costs about a third of a single mother's median income. Even in Kansas, the lowest, it takes nearly a quarter. In the District of Columbia and Massachusetts it takes more than half.</p>
-    <figure class="rp-fig">
-      <p class="rp-fig-title">Infant care costs single mothers more than half their income in two places, and at least 30% in most</p>
-      <svg class="smi-rank" viewBox="0 0 640 940" role="img" aria-label="Ranked bar chart of infant care as a share of single-mother income by state"></svg>
-      <figcaption>Annual price of full-time infant center care as a share of median income for single-mother families with children under 18, 2022. Arkansas, Indiana, Missouri, New Mexico, Pennsylvania and Vermont are not shown because 2022 childcare prices were not available.</figcaption>
-    </figure>
-  </section>
-
-  <section>
-    <h3>2. Childcare burden and poverty point to different places</h3>
-    <p>The states where childcare takes the biggest share of income are mostly high-cost states on the coasts and in parts of the Midwest. The states with the highest single-mother poverty are mostly in the South: Louisiana and Mississippi (45%), Alabama (42%), West Virginia (41%) and Kentucky (41%). Across states, the two measures move slightly in opposite directions.</p>
-    <p>This matters for how the index is read. <b>A low childcare burden does not mean single mothers in a state are doing well.</b> In much of the South, childcare costs less because wages are lower, yet many single mothers there still live below the poverty line.</p>
-    <figure class="rp-fig">
-      <p class="rp-fig-title">Eight places rank above the middle on both childcare burden and poverty</p>
-      <svg class="smi-scatter" viewBox="0 0 640 440" role="img" aria-label="Scatter plot of childcare burden against single-mother poverty rate by state"></svg>
-      <figcaption>Each dot is a state. Dashed lines mark the median across the 45 places with data (34% burden, 31% poverty). Labeled dots fall above both medians.</figcaption>
-    </figure>
-  </section>
-
-  <section>
-    <h3>3. Higher minimum wages come with heavier childcare burdens</h3>
-    <p>States with a minimum wage of $12 or more have a median childcare burden of 41%, compared with 28% in the 18 states that use the federal minimum of $7.25. At first that looks backward. The likely reason is that higher minimum wages are mostly found where living costs, including childcare, are also high, so the wage floor rises with costs rather than getting ahead of them.</p>
-    <p>The federal-minimum states show the other side of the trade: lower childcare burdens, but a median single-mother poverty rate of 34%, compared with 29% in the $12-and-above states.</p>
-  </section>
-
-  <section>
-    <h3>4. Where both pressures meet</h3>
-    <p>Eight places sit above the median on both childcare burden and poverty: the District of Columbia, Ohio, New York, Illinois, Oklahoma, Montana, North Carolina and West Virginia.</p>
-    <div class="rp-table"><table>
-      <thead><tr><th>Place</th><th>Infant care, share of income</th><th>Single-mother poverty rate</th><th>Effective minimum wage</th></tr></thead>
-      <tbody class="smi-double"></tbody>
-    </table></div>
-    <p>Ohio is the clearest example. It has the third-highest childcare burden in the country at 44%, a single-mother poverty rate of 39%, and a minimum wage of $9.30. Oklahoma and North Carolina reach this group a different way: their childcare burdens are only slightly above the national median, but they pair high single-mother poverty with the federal minimum wage of $7.25, the lowest any state can pay.</p>
-  </section>
-
-  <section>
-    <h3>5. Add rent, and the two costs take most of a single mother's income</h3>
-    <p>A single mother paying for infant care also has to pay for housing. At HUD's Fair Market Rent for a 2-bedroom home, rent alone takes 36% of single-mother income in the typical state, above the 30% line HUD uses to define a cost burden. Together with infant care, the two take 70%.</p>
-    <p>The combined cost is above half of income in every one of the 45 places with data, from 53% in Kansas to more than 100% in the District of Columbia and Massachusetts, where infant care and rent cost more than the typical single mother earns. New York, Hawaii and California are close behind at 96% to 98%.</p>
-    <p>Rent also changes the picture from finding 2. High-cost coastal states stay at the top, but the low-burden states in the South move up: rent takes 37% to 41% of single-mother income in Alabama, Mississippi, South Carolina and Louisiana. To afford a 2-bedroom home at 30% of income, a full-time worker in the typical state needs about $21 an hour, more than twice the federal minimum wage that 18 of these states use.</p>
-    <figure class="rp-fig">
-      <p class="rp-fig-title">Infant care and rent together take more than half of single-mother income everywhere, and more than all of it in two places</p>
-      <svg class="smi-stack" viewBox="0 0 640 1000" role="img" aria-label="Stacked bar chart of infant care and 2-bedroom rent as shares of single-mother income by state"></svg>
-      <figcaption>Annual price of full-time infant center care (dark) and HUD 2-bedroom Fair Market Rent (light), each as a share of median income for single-mother families with children under 18, 2022. States are sorted by the combined share. The six states without 2022 childcare prices are not shown.</figcaption>
-    </figure>
-  </section>
-
-  <section>
-    <h3>What these numbers do and don't show</h3>
-    <ul>
-      <li><b>They describe a typical situation.</b> Each figure compares a median price with a median income. Many single mothers pay less through relatives, home-based care, subsidies or informal arrangements, and some pay more.</li>
-      <li><b>They focus on the most expensive care.</b> Infant center care is the highest-priced option. Care for older children and home-based care cost less, and later versions of the index include them.</li>
-      <li><b>They are state summaries of county data.</b> Burden can vary widely within a state, and the county results show where.</li>
-      <li><b>Fair Market Rent is not what every family pays.</b> It is HUD's estimate of what a household moving now would pay for a standard 2-bedroom unit. Families who have stayed put, share housing, live with relatives or receive housing assistance often pay less.</li>
-      <li><b>Correlations across states are descriptive.</b> With 45 places, they show patterns worth explaining, not causes.</li>
-    </ul>
-  </section>
-
-  <section>
-    <h3>Methods</h3>
-    <p><b>Childcare prices.</b> Median weekly price of full-time infant center care by county, from the US Department of Labor's National Database of Childcare Prices (2022), multiplied by 52.</p>
-    <p><b>Income and poverty.</b> Median family income for single-mother families with own children under 18 (ACS table B19126) and poverty status of single-mother families with related children (B17010), from the Census Bureau's American Community Survey 2018 to 2022 five-year estimates, by county.</p>
-    <p><b>Minimum wage.</b> Each state's 2022 minimum wage from the US Department of Labor via FRED, or the federal $7.25 where a state has no minimum or a lower one.</p>
-    <p><b>Reliability.</b> Counties were flagged as low reliability when the coefficient of variation of the income or poverty estimate exceeded 40% (for poverty rates under 10%, measured against 10% so that small rates are not penalized for being small), income was missing, or fewer than 50 single-mother families with children were counted. Those counties were excluded. State figures combine the remaining 2,349 counties, weighting each county by its number of single-mother families with children.</p>
-    <p><b>Housing.</b> HUD's FY2022 Fair Market Rent for a 2-bedroom unit (the 40th percentile rent a mover would pay for a standard unit), multiplied by 12. The housing wage is the hourly pay needed for that rent to take no more than 30% of full-time, full-year earnings.</p>
-    <p><b>Connecticut.</b> In 2022 Connecticut replaced its counties with nine planning regions. Childcare prices and rents, still reported for the old counties or for towns, were moved to the planning regions through each town, weighted by 2022 town population.</p>
-    <p><b>Missing states.</b> Arkansas, Indiana, Missouri, New Mexico, Pennsylvania and Vermont had no 2022 childcare prices; a later version will use each state's most recent year. Their rent figures are in the data but not in the combined measure.</p>
-    <p class="rp-note">Code and full documentation are on GitHub.</p>
-    <p class="rp-note">This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau. This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.</p>
-  </section>
-
-  <section>
-    <h3>What's next</h3>
-    <p>The next versions of the index add housing costs (HUD Fair Market Rents relative to single-mother income), a full cost-of-living measure, and state policies such as paid family leave and state tax credits, then combine them into a single score with published weights.</p>
-  </section>
-</template>
-
-<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="c-title">
-  <div class="ctrl">
-    <button class="btn" id="prev" type="button" aria-label="Previous project">←</button>
-    <button class="btn" id="next" type="button" aria-label="Next project">→</button>
-    <button class="btn solid" id="close" type="button">Close</button>
-  </div>
-  <article class="case">
-    <div class="case-head">
-      <span class="kicker" id="c-kick"></span>
-      <h1 id="c-title" style="font-size:clamp(34px,4.6vw,60px)"></h1>
-      <p class="lede" id="c-sum"></p>
-    </div>
-    <div class="case-media">
-      <canvas id="c-canvas"></canvas>
-      <video id="c-video" controls playsinline preload="metadata" hidden></video>
-      <div class="embed" id="c-embed" hidden></div>
-      <div class="vbar" id="c-vbar" hidden></div>
-    </div>
-    <div class="case-body">
-      <div class="case-steps" id="c-steps"></div>
-      <dl id="c-meta"></dl>
-    </div>
-    <div class="report" id="c-report" hidden></div>
-  </article>
-</div>
+<footer class="wrap"><span id="foot-src">Source: USCIS.</span><span>Maintained by Kofi Forkuo-Sekyere · Made with Claude</span></footer>
 
 <script>
-function rng(s){return()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
-/* ---------- Single Mom Index tile map: real 2022 state results from 03_build_index.R ---------- */
-const TILES="AK,0,0,Alaska|ME,10,0,Maine|WI,5,1,Wisconsin|VT,9,1,Vermont|NH,10,1,New Hampshire|WA,0,2,Washington|ID,1,2,Idaho|MT,2,2,Montana|ND,3,2,North Dakota|MN,4,2,Minnesota|IL,5,2,Illinois|MI,6,2,Michigan|NY,8,2,New York|MA,9,2,Massachusetts|OR,0,3,Oregon|NV,1,3,Nevada|WY,2,3,Wyoming|SD,3,3,South Dakota|IA,4,3,Iowa|IN,5,3,Indiana|OH,6,3,Ohio|PA,7,3,Pennsylvania|NJ,8,3,New Jersey|CT,9,3,Connecticut|RI,10,3,Rhode Island|CA,0,4,California|UT,1,4,Utah|CO,2,4,Colorado|NE,3,4,Nebraska|MO,4,4,Missouri|KY,5,4,Kentucky|WV,6,4,West Virginia|VA,7,4,Virginia|MD,8,4,Maryland|DE,9,4,Delaware|AZ,1,5,Arizona|NM,2,5,New Mexico|KS,3,5,Kansas|AR,4,5,Arkansas|TN,5,5,Tennessee|NC,6,5,North Carolina|SC,7,5,South Carolina|DC,8,5,District of Columbia|OK,3,6,Oklahoma|LA,4,6,Louisiana|MS,5,6,Mississippi|AL,6,6,Alabama|GA,7,6,Georgia|HI,0,7,Hawaii|TX,3,7,Texas|FL,8,7,Florida|PR,10,7,Puerto Rico"
-  .split("|").map(r=>{const[a,c,rw,n]=r.split(",");return{a,c:+c,r:+rw,n}});
-/* [childcare share, poverty rate, effective minimum wage, counties, single-mother families,
-    2-bedroom rent share, childcare-plus-rent share, housing wage]; null = no data */
-const SMI_DATA={"DC":[0.6318,0.341,16.1,1,19543,0.5311,1.163,34.33],"MA":[0.5363,0.2716,14.25,12,158294,0.5174,1.0537,35.57],"OH":[0.4449,0.3862,9.3,83,317666,0.3371,0.782,16.99],"CT":[0.4444,0.2858,14.0,9,89567,0.416,0.8604,27.3],"CA":[0.4403,0.2918,14.0,52,777785,0.5203,0.9606,36.17],"OR":[0.4251,0.3008,13.5,28,86833,0.4348,0.8599,27.09],"WA":[0.4244,0.2798,14.49,32,153338,0.4114,0.8358,29.44],"CO":[0.4211,0.2601,12.56,30,102207,0.3975,0.8187,28.61],"NY":[0.4068,0.3256,13.2,60,469459,0.5778,0.9846,34.98],"MN":[0.4013,0.2647,10.33,78,119890,0.3292,0.7304,22.35],"HI":[0.3948,0.2547,12.0,4,23343,0.5834,0.982,39.6],"IL":[0.3941,0.3227,12.0,86,301620,0.3792,0.7761,22.42],"NJ":[0.3885,0.2948,13.0,21,201358,0.4689,0.8574,30.52],"RI":[0.3862,0.2723,12.25,5,28961,0.3827,0.769,24.1],"AK":[0.3777,0.2677,10.34,16,14002,0.3358,0.707,23.69],"OK":[0.3702,0.3899,7.25,67,100027,0.345,0.7152,16.58],"WI":[0.369,0.297,7.25,69,133784,0.306,0.675,18.43],"MT":[0.3477,0.3244,9.2,19,16449,0.3271,0.6748,17.6],"NV":[0.3443,0.2935,9.5,10,77592,0.367,0.7113,23.65],"NC":[0.3393,0.3526,7.25,83,268035,0.3566,0.6958,18.83],"AZ":[0.3388,0.3112,12.8,14,169173,0.3726,0.7115,23.37],"WV":[0.3386,0.4132,8.75,33,31574,0.3797,0.7183,15.61],"NH":[0.3382,0.2367,7.25,10,24076,0.3598,0.698,26.42],"MD":[0.3359,0.2377,12.5,24,152164,0.3647,0.7006,28.76],"ME":[0.3295,0.3121,12.75,16,27763,0.361,0.6905,21.74],"FL":[0.3193,0.3067,10.0,62,501884,0.447,0.7672,26.04],"VA":[0.3146,0.2932,11.0,91,180541,0.3565,0.6712,24.11],"DE":[0.3112,0.2913,10.5,3,24751,0.3526,0.6637,22.36],"TN":[0.3094,0.3637,7.25,80,172220,0.3473,0.6567,18.29],"NE":[0.3088,0.2832,9.0,41,40808,0.2847,0.5935,17.2],"SC":[0.3057,0.3741,7.25,42,138473,0.3768,0.6825,18.95],"LA":[0.2977,0.4508,7.25,55,143908,0.4099,0.7076,17.5],"KY":[0.295,0.4074,7.25,81,98079,0.3537,0.6487,16.39],"UT":[0.2827,0.2466,7.25,20,47601,0.328,0.6107,22.42],"ND":[0.2815,0.2697,7.25,18,13488,0.2604,0.542,16.67],"WY":[0.2664,0.3101,7.25,10,9125,0.3104,0.5768,16.59],"MS":[0.263,0.449,7.25,65,88273,0.3741,0.6371,15.77],"TX":[0.2606,0.3557,7.25,150,748022,0.3973,0.6579,22.0],"AL":[0.2601,0.4237,7.25,58,128169,0.3703,0.6304,16.28],"MI":[0.26,0.3551,9.87,78,241422,0.3578,0.6178,18.87],"IA":[0.25,0.3255,7.25,78,69379,0.2952,0.5452,16.49],"SD":[0.2494,0.3415,9.95,24,14218,0.3181,0.5675,16.61],"GA":[0.2462,0.3284,7.25,124,293665,0.3693,0.6156,20.95],"ID":[0.2429,0.3172,7.25,27,29324,0.3359,0.5788,19.1],"KS":[0.2296,0.315,7.25,50,60382,0.3018,0.5315,16.94],"AR":[null,0.3918,11.0,59,78532,0.3138,null,14.96],"IN":[null,0.3498,7.25,82,166802,0.3223,null,16.94],"MO":[null,0.3331,11.15,88,143919,0.3082,null,17.13],"NM":[null,0.3831,11.5,23,55799,0.354,null,17.49],"PA":[null,0.3417,7.25,65,306840,0.3727,null,21.02],"PR":[null,0.7007,null,58,106998,0.5717,null,9.71],"VT":[null,0.2758,12.55,13,12657,0.382,null,22.63]};
-const pctf=v=>Math.round(v*100)+"%",usd=v=>"$"+v.toFixed(2);
-const namesOver=(i,cut)=>TILES.filter(t=>t.v[i]!=null&&t.v[i]>cut).map(t=>t.a==="DC"?"DC":t.n);
-const listWords=a=>a.length<3?a.join(" and "):a.slice(0,-1).join(", ")+" and "+a.at(-1);
-const MEASURES=[
-  {key:"Childcare",i:0,label:"Infant care, share of income",fmt:pctf,rankWord:"highest burden",
-   title:()=>"In some states, infant care costs a single mother more than half her income",
-   note:"Full-time infant center care as a share of median income for single-mother families with children under 18."},
-  {key:"Rent",i:3,label:"2-bedroom rent, share of income",fmt:pctf,rankWord:"highest rent burden",
-   title:()=>`A 2-bedroom rent takes more than half of single-mother income in ${listWords(namesOver(3,.5))}`,
-   note:"HUD 2-bedroom Fair Market Rent as a share of median income for single-mother families with children under 18."},
-  {key:"Childcare + rent",i:4,label:"Infant care plus rent, share of income",fmt:pctf,rankWord:"highest combined burden",
-   title:()=>`Infant care and rent together cost more than a single mother earns in ${listWords(namesOver(4,1))}`,
-   note:"Infant center care plus 2-bedroom Fair Market Rent, as a share of single-mother median income. Above 100% means the two cost more than she earns."},
-  {key:"Housing wage",i:5,label:"Hourly wage needed for a 2-bedroom home",fmt:usd,rankWord:"highest housing wage",
-   title:()=>{const v=TILES.map(t=>t.v[5]).filter(x=>x!=null);return `Affording a 2-bedroom home takes $${Math.round(Math.min(...v))} to $${Math.round(Math.max(...v))} an hour of full-time work`},
-   note:"Hourly pay needed for 2-bedroom Fair Market Rent to take no more than 30% of full-time, full-year earnings."},
-  {key:"Poverty",i:1,label:"Single-mother poverty rate",fmt:pctf,rankWord:"highest poverty",
-   title:()=>"Single-mother poverty is highest in Puerto Rico and the Deep South",
-   note:"Share of single-mother families with related children under 18 below the poverty line."},
-  {key:"Min. wage",i:2,label:"Effective minimum wage",fmt:usd,rankWord:"highest wage",
-   title:()=>`${TILES.filter(t=>t.v[2]===7.25).length} states pay only the $7.25 federal minimum wage`,
-   note:"The state minimum wage in 2022, or the federal $7.25 where a state has none or a lower one. City and county minimums are not included."}
-];
-/* t.v keeps the report's order: [childcare, poverty, minimum wage, rent, childcare + rent, housing wage] */
-TILES.forEach(t=>{const d=SMI_DATA[t.a]||[null,null,null,0,0];t.v=[d[0],d[1],d[2],d[5]??null,d[6]??null,d[7]??null];t.counties=d[3];t.fams=d[4];t.rent=d[5]??null;t.ccrent=d[6]??null;t.hwage=d[7]??null});
-let smiM=0,smiSel="OH";
-const valOf=(t,m=smiM)=>t.v[MEASURES[m].i];
-/* quintile breaks from the states that have data */
-function breaks(m){const v=TILES.map(t=>valOf(t,m)).filter(x=>x!=null).sort((a,b)=>a-b);return[.2,.4,.6,.8].map(q=>v[Math.floor(q*(v.length-1))])}
-function qi(v,br){if(v==null)return 0;let q=1;br.forEach(b=>{if(v>b)q++});return q}
-function drawSMI(){
-  const M=MEASURES[smiM],br=breaks(smiM),svg=document.getElementById("smi-map"),S=48,G=2;let h="";if(!svg)return;
-  document.getElementById("fig-title").textContent=M.title();document.getElementById("smi-note").textContent=M.note+" Tap a state.";
-  TILES.forEach(t=>{const v=valOf(t),q=qi(v,br),x=t.c*(S+G)+2,y=t.r*(S+G)+2;
-    const fill=q?`var(--q${q})`:"url(#nodata)";
-    h+=`<g data-st="${t.a}"><rect class="tile${t.a===smiSel?" sel":""}" x="${x}" y="${y}" width="${S}" height="${S}" rx="2" style="fill:${fill}" tabindex="0" role="button" aria-label="${t.n}: ${v==null?"no data":M.fmt(v)}"/>`+
-       `<text class="tl" x="${x+S/2}" y="${y+S/2+5}" text-anchor="middle" style="fill:var(${q>=4?"--q-ink-hi":"--q-ink-lo"})">${t.a}</text></g>`});
-  svg.innerHTML=`<defs><pattern id="nodata" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" style="fill:var(--sheet)"/><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--ink-3)" stroke-width="1.5"/></pattern></defs>`+h;
-  document.getElementById("smi-seg").innerHTML=MEASURES.map((m,i)=>`<button type="button" aria-pressed="${i===smiM}" data-m="${i}">${m.key}</button>`).join("");
-  const vals=TILES.map(t=>valOf(t)).filter(x=>x!=null);
-  document.getElementById("smi-legend").innerHTML=`<span class="kicker">${M.label}</span><div class="sw">${[1,2,3,4,5].map(q=>`<i style="background:var(--q${q})"></i>`).join("")}</div>`+
-    `<div class="ends"><span>${M.fmt(Math.min(...vals))}</span><span>${M.fmt(Math.max(...vals))}</span></div>`+
-    `<div class="ends"><span><i class="nd"></i> No data</span></div>`;
-  const t=TILES.find(x=>x.a===smiSel),v=valOf(t),ranked=TILES.filter(x=>valOf(x)!=null).sort((a,b)=>valOf(b)-valOf(a)),rank=ranked.indexOf(t)+1;
-  const ord=n=>n+(["th","st","nd","rd"][(n%100-20)%10]||["th","st","nd","rd"][n%100]||"th");
-  document.getElementById("smi-detail").innerHTML=`<b>${t.n}</b><span class="big">${v==null?"–":M.fmt(v)}</span>`+
-    `<span class="kicker num">${v==null?"No 2022 data":ord(rank)+" "+M.rankWord+" of "+ranked.length}</span>`+
-    MEASURES.map((m,i)=>{const mv=valOf(t,i),mx=Math.max(...TILES.map(x=>valOf(x,i)).filter(x=>x!=null));
-      return `<div class="comp${i===smiM?" on":""}"><span>${m.key}</span><div class="track"><div class="fill" style="width:${mv==null?0:mv/mx*100}%"></div></div><span class="num">${mv==null?"–":m.fmt(mv)}</span></div>`}).join("")+
-    `<span class="kicker num" style="text-transform:none">${t.fams?t.fams.toLocaleString("en-US")+" single-mother families":""}</span>`;
-}
-document.addEventListener("click",e=>{const g=e.target.closest("#smi-map [data-st]");if(g){smiSel=g.dataset.st;drawSMI();return}const b=e.target.closest("#smi-seg [data-m]");if(b){smiM=+b.dataset.m;drawSMI()}});
-document.addEventListener("keydown",e=>{if(e.key!=="Enter"&&e.key!==" ")return;const g=e.target.closest("#smi-map [data-st]");if(g){e.preventDefault();smiSel=g.dataset.st;drawSMI();document.querySelector(`#smi-map [data-st="${smiSel}"] rect`).focus()}});
-
-/* Charts and table for the Single Mom Index findings report, built from SMI_DATA */
-function drawSMIReport(root){
-  const rows=TILES.filter(t=>t.v[0]!=null).map(t=>({a:t.a,n:t.n,cc:t.v[0],pv:t.v[1],mw:t.v[2]}));
-  const med=k=>{const v=rows.map(r=>r[k]).sort((a,b)=>a-b),m=v.length/2;return v.length%2?v[Math.floor(m)]:(v[m-1]+v[m])/2};
-  const mc=med("cc"),mp=med("pv"),pct=v=>Math.round(v*100)+"%";
-  const txt=(x,y,t,o={})=>`<text x="${x}" y="${y}" text-anchor="${o.anchor||"start"}" font-size="${o.size||12}" font-weight="${o.weight||400}" style="fill:var(${o.color||"--ink-2"})">${t}</text>`;
-
-  // ranked bars
-  const rank=root.querySelector(".smi-rank");
-  if(rank){const sorted=[...rows].sort((a,b)=>b.cc-a.cc),X0=150,X1=585,max=.7,sx=v=>X0+v/max*(X1-X0),rh=20.5,top=28;
-    let h=txt(sx(.3),14,"30% of income",{anchor:"middle",size:11})+`<line x1="${sx(.3)}" x2="${sx(.3)}" y1="20" y2="${top+sorted.length*rh}" stroke="var(--ink-3)" stroke-dasharray="3 3"/>`;
-    sorted.forEach((r,i)=>{const y=top+i*rh,hi=r.cc>=.5;
-      h+=txt(X0-8,y+13,r.n,{anchor:"end",size:12,color:hi?"--ink":"--ink-2",weight:hi?650:400})+
-         `<rect x="${X0}" y="${y+3}" width="${sx(r.cc)-X0}" height="${rh-6}" style="fill:var(${hi?"--accent":"--muted-bar"})"><title>${r.n}: ${pct(r.cc)}</title></rect>`+
-         txt(sx(r.cc)+6,y+13,pct(r.cc),{size:11.5,color:hi?"--accent":"--ink-2",weight:hi?700:400})});
-    rank.innerHTML=h}
-
-  // stacked bars: infant care + rent
-  const st=root.querySelector(".smi-stack");
-  if(st){const rr=TILES.filter(t=>t.v[0]!=null&&t.rent!=null).map(t=>({n:t.n,cc:t.v[0],rent:t.rent,tot:t.v[0]+t.rent})).sort((a,b)=>b.tot-a.tot);
-    const X0=150,X1=585,max=1.2,sx=v=>X0+v/max*(X1-X0),rh=20.5,top=40;
-    let h=txt(X0,14,"Infant care",{size:11.5,color:"--accent",weight:700})+txt(X0+80,14,"Rent",{size:11.5,color:"--ink-2",weight:700});
-    h+=txt(sx(1),30,"100% of income",{anchor:"middle",size:11})+`<line x1="${sx(1)}" x2="${sx(1)}" y1="34" y2="${top+rr.length*rh}" stroke="var(--ink)" stroke-dasharray="3 3"/>`;
-    h+=`<line x1="${sx(.5)}" x2="${sx(.5)}" y1="34" y2="${top+rr.length*rh}" stroke="var(--ink-3)" stroke-dasharray="2 4"/>`+txt(sx(.5),30,"50%",{anchor:"middle",size:11});
-    rr.forEach((r,i)=>{const y=top+i*rh,over=r.tot>=1;
-      h+=txt(X0-8,y+13,r.n,{anchor:"end",size:12,color:over?"--ink":"--ink-2",weight:over?650:400})+
-         `<rect x="${X0}" y="${y+3}" width="${sx(r.cc)-X0}" height="${rh-6}" style="fill:var(--accent)"><title>${r.n}: infant care ${pct(r.cc)}</title></rect>`+
-         `<rect x="${sx(r.cc)}" y="${y+3}" width="${sx(r.tot)-sx(r.cc)}" height="${rh-6}" style="fill:var(--muted-bar)"><title>${r.n}: rent ${pct(r.rent)}</title></rect>`+
-         txt(sx(r.tot)+6,y+13,pct(r.tot),{size:11.5,color:over?"--accent":"--ink-2",weight:over?700:400})});
-    st.innerHTML=h}
-
-  // scatter
-  const sc=root.querySelector(".smi-scatter");
-  if(sc){const L=58,R=620,T=40,B=380,x0=.2,x1=.7,y0=.2,y1=.5,sx=v=>L+(v-x0)/(x1-x0)*(R-L),sy=v=>B-(v-y0)/(y1-y0)*(B-T);
-    let h="";
-    for(let v=.2;v<=.701;v+=.1)h+=`<line x1="${sx(v)}" x2="${sx(v)}" y1="${T}" y2="${B}" stroke="var(--rule)"/>`+txt(sx(v),B+18,pct(v),{anchor:"middle",size:11.5});
-    for(let v=.2;v<=.501;v+=.1)h+=`<line x1="${L}" x2="${R}" y1="${sy(v)}" y2="${sy(v)}" stroke="var(--rule)"/>`+txt(L-8,sy(v)+4,pct(v),{anchor:"end",size:11.5});
-    h+=`<line x1="${sx(mc)}" x2="${sx(mc)}" y1="${T}" y2="${B}" stroke="var(--ink-3)" stroke-dasharray="4 3"/><line x1="${L}" x2="${R}" y1="${sy(mp)}" y2="${sy(mp)}" stroke="var(--ink-3)" stroke-dasharray="4 3"/>`;
-    h+=txt((L+R)/2,B+40,"Infant care, share of single-mother income →",{anchor:"middle",size:12,color:"--ink"});
-    h+=txt(L-48,16,"↑ Single-mother poverty rate",{size:12,color:"--ink"});
-    rows.forEach(r=>{const both=r.cc>mc&&r.pv>mp;
-      h+=`<circle cx="${sx(r.cc)}" cy="${sy(r.pv)}" r="${both?6:4.5}" style="fill:var(${both?"--accent":"--muted-bar"})"><title>${r.n}: ${pct(r.cc)} burden, ${pct(r.pv)} poverty</title></circle>`;
-      if(both){const left=r.a==="IL";h+=txt(sx(r.cc)+(left?-9:9),sy(r.pv)+(left?14:4),r.a,{size:11.5,weight:700,color:"--ink",anchor:left?"end":"start"})}});
-    sc.innerHTML=h}
-
-  // double-burden table
-  const tb=root.querySelector(".smi-double");
-  if(tb)tb.innerHTML=rows.filter(r=>r.cc>mc&&r.pv>mp).sort((a,b)=>b.cc-a.cc)
-    .map(r=>`<tr><td>${r.n}</td><td class="num">${pct(r.cc)}</td><td class="num">${pct(r.pv)}</td><td class="num">$${r.mw.toFixed(2)}</td></tr>`).join("");
-}
-/* ---------- Country Conditions dashboard: reads data/country_conditions.json (built by pipeline/build_country_conditions.py) ---------- */
-let DB=null,DB_ERR=null;
-const dbState={mode:"profile",country:"KEN",ind:"rule_of_law",hero:"rule_of_law"};
-const HERO_INDS=["rule_of_law","life_exp","renewables"];
-const ordinal=n=>n+(["th","st","nd","rd"][(n%100-20)%10]||["th","st","nd","rd"][n%100]||"th");
-const lc=s=>/^[A-Z][a-z]/.test(s)?s[0].toLowerCase()+s.slice(1):s;
+"use strict";
+let D=null;
+const st={scope:"all",base:"fy26",gr:0,gc:0,preset:"current"};
+const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function fmtV(ind,v){const d=DB.indicators[ind].decimals;if(Math.abs(v)<Math.pow(10,-d)/2)v=0;return v.toLocaleString("en-US",{minimumFractionDigits:d,maximumFractionDigits:d}).replace("-","−")}
-function fmtD(ind,d){const I=DB.indicators[ind];if(I.unit==="US$ billions")return (d>0?"+":d<0?"−":"")+"$"+Math.abs(d).toLocaleString("en-US",{minimumFractionDigits:I.decimals,maximumFractionDigits:I.decimals})+"B";const u=I.unit.startsWith("%")?" pts":(I.unit==="score"||I.unit==="index"?"":" "+I.unit);
-  return (d>0?"+":d<0?"−":"")+Math.abs(d).toLocaleString("en-US",{minimumFractionDigits:I.decimals,maximumFractionDigits:I.decimals})+u}
+const fmtFull=v=>v==null?"–":Math.round(v).toLocaleString("en-US");
+function fmtShort(v){if(v==null||!isFinite(v))return"–";const a=Math.abs(v),s=v<0?"−":"";
+  if(a>=999500)return s+(a/1e6).toFixed(a>=1e7?1:2).replace(/\.?0+$/,"")+"M";
+  if(a>=1e3)return s+Math.round(a/1e3)+"K";return s+Math.round(a)}
+function fmtWords(v){if(v==null)return"–";const a=Math.abs(v);
+  if(a>=1e6)return (a/1e6).toFixed(1)+" million";if(a>=1e4)return Math.round(a/1e3).toLocaleString("en-US")+",000";return Math.round(a).toLocaleString("en-US")}
+const pct=(v,d=0)=>{if(v==null||!isFinite(v))return"–";const t=Math.abs(v*100).toFixed(d);return(+t===0?"":v>0?"+":"−")+t+"%"};
+const fy=y=>"FY"+String(y).slice(2);
 
-/* counts and dollar values change by percent; scores and shares change by points */
-const isPct=ind=>["applications","US$ billions"].includes(DB.indicators[ind].unit);
-const chgVal=(ind,v,b)=>isPct(ind)?(b>0?(v-b)/b:null):v-b;
-function fmtChg(ind,v,b){const c=chgVal(ind,v,b);if(c==null)return null;
-  return isPct(ind)?(c>0?"+":c<0?"−":"")+Math.abs(c*100).toLocaleString("en-US",{maximumFractionDigits:0})+"%":fmtD(ind,c)}
-function loadDB(){
-  return fetch("data/country_conditions.json",{cache:"no-cache"})
-    .then(r=>{if(!r.ok)throw new Error("HTTP "+r.status);return r.json()})
-    .then(d=>{DB=d;CACHE.clear();if(!DB.countries[dbState.country])dbState.country=Object.keys(DB.countries)[0]})
-    .catch(e=>{DB_ERR=e})
-    .finally(()=>{drawHero();drawDashboard()});
-}
+/* ---------- derived measures ---------- */
+function S(){return D.series[st.scope]}
+function annual(arr,i){const v=arr[i];if(v==null)return null;return i===D.years.length-1?v*12/D.meta.latest_fy_months:v}
+function monthsOfWork(s,i){const c=annual(s.completed,i),p=s.pending[i];return c>0&&p!=null?p/(c/12):null}
+function ratio(s,i){const r=s.received[i],c=s.completed[i];return r>0&&c!=null?c/r*100:null}
+function gaps(s){const out=[];for(let i=1;i<D.years.length;i++){const p0=s.pending[i-1],p=s.pending[i],r=s.received[i],c=s.completed[i];
+    if([p0,p,r,c].some(v=>v==null))continue;const exp=p0+r-c,g=p-exp;if(Math.abs(g)>=Math.max(1000,.05*Math.max(p,1)))out.push({y:D.years[i],exp,p,g})}
+  return out.sort((a,b)=>Math.abs(b.g)-Math.abs(a.g)).slice(0,6).sort((a,b)=>a.y-b.y)}
 
-/* reference years: y1 = the most common latest year, y0 = ten years earlier */
-const CACHE=new Map();
-function rowsFor(ind){
-  if(CACHE.has("rows|"+ind))return CACHE.get("rows|"+ind);
-  const D=DB.data[ind]||{},lasts=Object.values(D).map(s=>s[s.length-1][0]),count={};
-  lasts.forEach(y=>count[y]=(count[y]||0)+1);
-  const y1=+Object.keys(count).sort((a,b)=>count[b]-count[a]||b-a)[0],y0=y1-10,rows=[],stale=[];
-  Object.keys(DB.countries).forEach(iso=>{
-    const s=D[iso];let lp=null,bp=null;
-    if(s){s.forEach(p=>{if(p[0]<=y1)lp=p;if(Math.abs(p[0]-y0)<=2&&(!bp||Math.abs(p[0]-y0)<Math.abs(bp[0]-y0)))bp=p})}
-    if(!lp||lp[0]<y1-3){stale.push(iso);return}
-    rows.push({iso,name:DB.countries[iso].name,region:DB.countries[iso].region,v:lp[1],y:lp[0],b:bp?bp[1]:null,by:bp?bp[0]:null});
+/* ---------- generic SVG chart ---------- */
+function niceMax(m){if(m<=0)return 4;const raw=m/4,p=Math.pow(10,Math.floor(Math.log10(raw))),st=[1,1.5,2,2.5,3,4,5,6,8,10].find(k=>k*p>=raw)*p;return st*4}
+function chart(svg,o){
+  const W=o.width||560,H=o.height||270,L=52,R=o.right??64,T=14,B=28,years=o.years,n=years.length;
+  const vals=o.series.flatMap(s=>s.values.filter(v=>v!=null));if(o.ref!=null)vals.push(o.ref);
+  const ymin=o.ymin||0,ymax=o.ymax||niceMax(Math.max(...vals,0)*1.05),step=(W-L-R)/n,x=i=>L+step*(i+.5),y=v=>T+(H-T-B)*(1-(v-ymin)/(ymax-ymin));
+  let h="";for(let k=0;k<=4;k++){const v=ymin+(ymax-ymin)*k/4;h+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--rule)"/><text x="${L-8}" y="${y(v)+4}" text-anchor="end">${(o.yfmt||fmtShort)(v)}</text>`}
+  const every=o.every||Math.max(1,Math.ceil(36/step));years.forEach((yr,i)=>{if((i%every===0&&n-1-i>=every)||i===n-1)h+=`<text x="${x(i)}" y="${H-8}" text-anchor="middle">${o.xfmt?o.xfmt(yr,i):fy(yr)}</text>`});
+  if(o.ref!=null)h+=`<line x1="${L}" x2="${W-R}" y1="${y(o.ref)}" y2="${y(o.ref)}" stroke="var(--ink)" stroke-width="1.5"/>${o.refLabel?`<text x="${L+6}" y="${y(o.ref)-6}" class="lbl" style="fill:var(--ink);font-weight:500">${esc(o.refLabel)}</text>`:`<text x="${W-R+6}" y="${y(o.ref)+4}" class="lbl" style="fill:var(--ink)">${o.ref}</text>`}`;
+  const labels=[];
+  o.series.forEach(s=>{
+    if(s.type==="bar"){const bw=Math.min(28,step*.68);s.values.forEach((v,i)=>{if(v==null)return;const c=typeof s.color==="function"?s.color(v,i):s.color,y0=o.barBase!=null?y(o.barBase):y(ymin),yy=y(v);
+      h+=`<rect x="${x(i)-bw/2}" y="${Math.min(yy,y0)}" width="${bw}" height="${Math.max(1,Math.abs(y0-yy))}" rx="1.5" style="fill:var(${c})${s.partial&&i===n-1?";opacity:.55":""}"><title>${esc(s.tip?s.tip(v,i):fy(years[i])+": "+fmtFull(v))}</title></rect>`});return}
+    const pts=s.values.map((v,i)=>v==null?null:[x(i),y(v),v,i]);let d="",dd="";
+    let lastPt=null;
+    pts.forEach((p,i)=>{if(!p)return;const prev=o.connect?lastPt:pts[i-1];lastPt=p;const dashed=s.dashFrom!=null&&i>=s.dashFrom;
+      if(dashed&&prev){dd+=`M${prev[0]} ${prev[1]}L${p[0]} ${p[1]}`}else d+=(prev&&!(s.dashFrom!=null&&prev[3]>=s.dashFrom)?"L":"M")+p[0]+" "+p[1]});
+    h+=`<path d="${d}" fill="none" style="stroke:var(${s.color})" stroke-width="${s.width||2.25}" stroke-linejoin="round"${s.opacity?` opacity="${s.opacity}"`:""}/>`;
+    if(dd)h+=`<path d="${dd}" fill="none" style="stroke:var(${s.color})" stroke-width="${s.width||2.25}" stroke-dasharray="4 4"${s.opacity?` opacity="${s.opacity}"`:""}/>`;
+    if(s.dots!==false)pts.forEach(p=>{if(!p)return;const hollow=s.dashFrom!=null&&p[3]>=s.dashFrom;
+      h+=`<circle cx="${p[0]}" cy="${p[1]}" r="${hollow?3.4:2.6}" style="fill:var(${hollow?"--panel":s.color});stroke:var(${s.color})" stroke-width="1.6"><title>${esc(s.tip?s.tip(p[2],p[3]):fy(years[p[3]])+": "+fmtFull(p[2]))}</title></circle>`});
+    const last=pts.filter(Boolean).pop();if(last&&s.label)labels.push({y:last[1],x:last[0],t:s.label,c:s.color,w:s.labelWeight||650});
   });
-  rows.sort((a,b)=>b.v-a.v);
-  const movers=rows.filter(r=>r.b!=null&&chgVal(ind,r.v,r.b)!=null).sort((a,b)=>Math.abs(chgVal(ind,b.v,b.b))-Math.abs(chgVal(ind,a.v,a.b)));
-  const res={rows,stale,y0,y1,mover:movers[0]||null};CACHE.set("rows|"+ind,res);return res;
-}
-function regionMedian(ind,region){
-  const key="med|"+ind+"|"+region;if(CACHE.has(key))return CACHE.get(key);
-  const isos=DB.regions.find(r=>r.id===region).countries,byYear={};
-  isos.forEach(iso=>(DB.data[ind]?.[iso]||[]).forEach(([y,v])=>(byYear[y]=byYear[y]||[]).push(v)));
-  const out=Object.keys(byYear).map(Number).sort((a,b)=>a-b).filter(y=>byYear[y].length>=2).map(y=>{
-    const v=byYear[y].sort((a,b)=>a-b),m=v.length/2;return[y,v.length%2?v[Math.floor(m)]:(v[m-1]+v[m])/2]});
-  CACHE.set(key,out);return out;
-}
-function niceTicks(lo,hi,n=5){let step=Math.pow(10,Math.floor(Math.log10((hi-lo)/n)));const e=(hi-lo)/n/step;
-  if(e>=7.5)step*=10;else if(e>=3.5)step*=5;else if(e>=1.5)step*=2;
-  const t=[];for(let v=Math.ceil(lo/step)*step;v<=hi+1e-9;v+=step)t.push(+v.toFixed(10));return{t,step}}
-function insight(ind,res){
-  const I=DB.indicators[ind],m=res.mover;if(!m)return `${I.short}, ${res.y1}`;
-  const d=m.v-m.b;return `Since ${m.by}, the biggest ${isPct(ind)?"percentage ":""}${d>0?"rise":"fall"} in ${lc(I.short)} was in ${m.name} (${fmtChg(ind,m.v,m.b)})`;
+  labels.sort((a,b)=>a.y-b.y);for(let i=1;i<labels.length;i++)if(labels[i].y-labels[i-1].y<14)labels[i].y=labels[i-1].y+14;
+  labels.forEach(l=>h+=`<text x="${l.x+8}" y="${l.y+4}" class="lbl" style="fill:var(${l.c});font-weight:${l.w}">${esc(l.t)}</text>`);
+  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=h;
 }
 
-/* dumbbell chart: open circle = value about ten years earlier, filled circle = latest */
-function drawDumbbell(svg,ind,opt){
-  const res=rowsFor(ind),{rows}=res,compact=!!opt.compact;
-  const W=compact?560:760,L=compact?134:180,R=W-(compact?52:64),top=30,rh=compact?13.4:22;
-  let lo=Infinity,hi=-Infinity;rows.forEach(r=>[r.v,r.b].forEach(v=>{if(v!=null){lo=Math.min(lo,v);hi=Math.max(hi,v)}}));
-  if(lo>0&&lo<(hi-lo)*.35)lo=0;const pad=(hi-lo)*.05||1;lo-=lo===0?0:pad;hi+=pad;
-  const sx=v=>L+(v-lo)/(hi-lo)*(R-L),H=top+rows.length*rh+6,{t,step}=niceTicks(lo,hi,compact?4:5);
-  const dec=Math.max(0,-Math.floor(Math.log10(step)+1e-9));
-  let h=t.map(v=>`<line x1="${sx(v)}" x2="${sx(v)}" y1="${top-6}" y2="${H}" stroke="var(--rule)"/><text x="${sx(v)}" y="${top-12}" text-anchor="middle" font-size="${compact?10.5:11.5}" style="fill:var(--ink-2)">${v.toLocaleString("en-US",{minimumFractionDigits:dec,maximumFractionDigits:dec}).replace("-","−")}</text>`).join("");
-  if(lo<0&&hi>0)h+=`<line x1="${sx(0)}" x2="${sx(0)}" y1="${top-6}" y2="${H}" stroke="var(--ink-3)" stroke-width="1.2"/>`;
-  rows.forEach((r,i)=>{const y=top+i*rh+rh/2,hl=r.iso===opt.hl,col=hl?"--accent":"--ink-3",fs=compact?10.5:12.5;
-    h+=`<g class="db-row${hl?" hl":""}" data-iso="${r.iso}"${compact?"":` tabindex="0" role="button" aria-label="${esc(r.name)}: ${fmtV(ind,r.v)} in ${r.y}. Open profile"`}>`+
-      `<rect x="0" y="${y-rh/2}" width="${W}" height="${rh}" class="hit"/>`+
-      `<text x="${L-10}" y="${y+fs*.35}" text-anchor="end" font-size="${fs}" font-weight="${hl?700:400}" style="fill:var(${hl?"--ink":"--ink-2"})">${esc(r.name)}</text>`+
-      (r.b!=null?`<line x1="${sx(r.b)}" x2="${sx(r.v)}" y1="${y}" y2="${y}" style="stroke:var(${col})" stroke-width="${hl?2.5:1.5}"/><circle cx="${sx(r.b)}" cy="${y}" r="${compact?2.6:3.6}" style="fill:var(--sheet);stroke:var(${col})" stroke-width="1.5"/>`:"")+
-      `<circle cx="${sx(r.v)}" cy="${y}" r="${compact?3.2:4.6}" style="fill:var(${hl?"--accent":"--ink-2"})"/>`+
-      `<text x="${R+10}" y="${y+fs*.35}" font-size="${fs}" font-weight="${hl?700:400}" style="fill:var(${hl?"--accent":"--ink-2"})">${fmtV(ind,r.v)}${r.y<res.y1?"*":""}</text>`+
-      `<title>${esc(r.name)}: ${fmtV(ind,r.v)} (${r.y})${r.b!=null?`, ${fmtV(ind,r.b)} in ${r.by}`:""}</title></g>`});
-  svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.innerHTML=h;return res;
+/* ---------- scope selector ---------- */
+function buildScope(){
+  const g=D.groups,opt=x=>`<option value="${x.id}">${esc(x.label)}</option>`;
+  const key=D.meta.key_forms.map(f=>g.find(x=>x.id==="form:"+f)).filter(Boolean);
+  const cats=g.filter(x=>x.kind==="category");
+  let h=`<optgroup label="Overview">${g.filter(x=>x.kind!=="form").map(opt).join("")}</optgroup><optgroup label="Key forms">${key.map(opt).join("")}</optgroup>`;
+  cats.forEach(c=>{const fs=g.filter(x=>x.kind==="form"&&x.category===c.label&&!x.key);if(fs.length)h+=`<optgroup label="${esc(c.label)}">${fs.map(opt).join("")}</optgroup>`});
+  $("scope").innerHTML=h;$("scope").value=st.scope;
 }
-function dumbbellCaption(ind,res){
-  const I=DB.indicators[ind],stale=res.stale.map(i=>DB.countries[i].name);
-  return `${esc(I.note)} Open circles show about ${res.y0}, filled circles the latest year.`+
-    (res.rows.some(r=>r.y<res.y1)?` * Latest data is from before ${res.y1}.`:"")+
-    (stale.length?` No recent data: ${esc(stale.join(", "))}.`:"");
+const scopeLabel=()=>D.groups.find(x=>x.id===st.scope).label;
+
+/* ---------- findings ---------- */
+function drawFindings(){
+  const s=S(),n=D.years.length,L=n-1,first=s.pending.findIndex(v=>v!=null&&v>0);
+  const p0=first>=0?s.pending[first]:null,p1=s.pending[L],m0=first>=0?monthsOfWork(s,first):null,m1=monthsOfWork(s,L);
+  const c25=s.completed[L-1],c26=annual(s.completed,L),r25=s.received[L-1],r26=annual(s.received,L);
+  const below=[...Array(5)].map((_,k)=>ratio(s,L-k)).filter(v=>v!=null&&v<100).length;
+  const scope=st.scope==="all"?"Pending applications":`Pending ${esc(scopeLabel().replace(/^[A-Z0-9-]+ · /,""))} applications`;
+  let sum=p0!=null&&p1!=null?`${scope} went from ${fmtWords(p0)} in ${fy(D.years[first]).replace("FY","FY20")} to <b>${fmtWords(p1)}</b> in June 2026`:"";
+  if(m1!=null)sum+=`. That is about <b>${Math.round(m1)} months of work</b> at the FY2026 pace of decisions${m0!=null?`, compared with ${Math.round(m0)} months in FY20${String(D.years[first]).slice(2)}`:""}. The measure holds that pace fixed and assumes no new applications, so it compares the backlog with current output; it is not how long an applicant waits.`;
+  else if(sum)sum+=".";
+  $("summary").innerHTML=sum;
+  const card=(lab,big,sub,cls="")=>`<div class="card"><span class="lab">${lab}</span><span class="big ${cls}">${big}</span><span class="sub">${sub}</span></div>`;
+  {const g=D.groups.find(z=>z.id===st.scope);$("ctx-hint").hidden=!(st.scope==="cat:Humanitarian"||(g&&g.category==="Humanitarian"))}
+  $("cards").innerHTML=
+    card("Pending, June 2026",fmtShort(p1),p0?`${(p1/p0).toFixed(1)}× the FY${D.years[first]} level of ${fmtShort(p0)}`:"","pend")+
+    card("Months of work at current pace",m1!=null?Math.round(m1)+" mo":"–",m0!=null?`${Math.round(m0)} months in FY${D.years[first]}`:"At the FY2026 completion pace","pend")+
+    card("Completed per 100 received",ratio(s,L)!=null?Math.round(ratio(s,L)):"–",`FY2026 to date; below 100 in ${below===5?"each":below} of the last 5 years`)+
+    card("Completions, FY2026 pace",pct(c25>0?c26/c25-1:null),`vs. FY2025 (${(c26/1e6).toFixed(1)}M a year vs. ${(c25/1e6).toFixed(1)}M). Receipts: ${pct(r25>0?r26/r25-1:null)}`);
 }
 
-/* sparkline for a profile card: country (accent) against its regional median (dashed) */
-function spark(ind,iso,region){
-  const s=DB.data[ind]?.[iso]||[],med=regionMedian(ind,region),W=240,H=66,T=6,B=50,x0=DB.meta.first_year,x1=DB.meta.last_year;
-  const all=[...s,...med].map(p=>p[1]);if(!all.length)return"";
-  let lo=Math.min(...all),hi=Math.max(...all);if(hi-lo<1e-9){lo-=1;hi+=1}
-  const sx=y=>2+(y-x0)/(x1-x0)*(W-10),sy=v=>B-(v-lo)/(hi-lo)*(B-T);
-  const path=pts=>pts.map((p,i)=>(i&&p[0]-pts[i-1][0]<=5?"L":"M")+sx(p[0]).toFixed(1)+" "+sy(p[1]).toFixed(1)).join("");
-  let h=`<path d="${path(med)}" fill="none" style="stroke:var(--ink-3)" stroke-width="1.5" stroke-dasharray="3 3"/>`;
-  if(s.length){h+=`<path d="${path(s)}" fill="none" style="stroke:var(--accent)" stroke-width="2"/>`;
-    if(s.length<=8)h+=s.map(p=>`<circle cx="${sx(p[0])}" cy="${sy(p[1])}" r="2" style="fill:var(--accent)"/>`).join("");
-    const l=s[s.length-1];h+=`<circle cx="${sx(l[0])}" cy="${sy(l[1])}" r="3.5" style="fill:var(--accent)"/>`}
-  h+=`<text x="2" y="${H-2}" font-size="10" style="fill:var(--ink-3)">${x0}</text><text x="${W-8}" y="${H-2}" font-size="10" text-anchor="end" style="fill:var(--ink-3)">${x1}</text>`;
-  return `<svg viewBox="0 0 ${W} ${H}" aria-hidden="true">${h}</svg>`;
-}
-function dbCard(ind,iso,region){
-  const I=DB.indicators[ind],res=rowsFor(ind),r=res.rows.find(x=>x.iso===iso),s=DB.data[ind]?.[iso]||[];
-  let val,chg="",rank="";
-  if(r){val=`<b class="num">${fmtV(ind,r.v)}</b><span class="num">${r.y}</span>`;
-    if(r.b!=null){const d=r.v-r.b,flat=Math.abs(d)<Math.pow(10,-I.decimals)/2;
-      const word=flat||!I.direction?"":((d>0)===(I.direction==="up")?" · improving":" · worsening");
-      const ct=fmtChg(ind,r.v,r.b);chg=flat?`No change since ${r.by}`:(ct?`${d>0?"▲":"▼"} ${ct} since ${r.by}${word}`:"")}
-    const pos=res.rows.indexOf(r)+1,mr=regionMedian(ind,region).find(p=>p[0]===r.y);
-    rank=`${ordinal(pos)} highest of ${res.rows.length}`+(mr?` · region median ${fmtV(ind,mr[1])}`:"");
-  }else if(s.length){const l=s[s.length-1];val=`<b class="num">${fmtV(ind,l[1])}</b><span class="num">${l[0]}</span>`;rank="No recent data; not ranked"}
-  else{val=`<b>–</b>`;rank="No data"}
-  return `<button type="button" class="db-card" data-ind="${ind}" aria-label="${esc(I.short)}: compare all countries">
-    <span class="nm">${esc(I.short)}</span><span class="unit">${esc(I.unit)}</span>
-    <span class="val">${val}</span><span class="chg">${chg||"&nbsp;"}</span>${spark(ind,iso,region)}<span class="rank">${rank}</span></button>`;
+/* ---------- caseload and capacity ---------- */
+function drawEvidence(){
+  const s=S(),n=D.years.length,L=n-1,yrs=D.years;
+  const ann=a=>a.map((v,i)=>i===L&&v!=null?v*12/D.meta.latest_fy_months:v);
+  const tipA=(name,arr)=>(v,i)=>i===L?`FY2026 ${name}: ${fmtFull(v)} a year at the current pace (${fmtFull(arr[i])} from October through June)`:`${fy(yrs[i])} ${name}: ${fmtFull(v)}`;
+  chart($("c-flow"),{years:yrs,series:[
+    {values:ann(s.received),color:"--recv",dashFrom:L,label:"Received",tip:tipA("received",s.received)},
+    {values:ann(s.completed),color:"--done",dashFrom:L,label:"Completed",tip:tipA("completed",s.completed)}]});
+  chart($("c-pend"),{years:yrs,right:20,xfmt:(y,i)=>i===L?"Jun ’26":fy(y),series:[{type:"bar",values:s.pending,color:"--pend",
+    tip:(v,i)=>`${i===L?"June 30, 2026":"End of "+fy(yrs[i])}: ${fmtFull(v)} pending`}]});
+  const r=yrs.map((_,i)=>ratio(s,i));
+  const rv=r.filter(v=>v!=null),dev=Math.max(20,Math.ceil(Math.max(...rv.map(v=>Math.abs(v-100)))/10)*10+10);
+  chart($("c-ratio"),{years:yrs,ref:100,barBase:100,ymin:100-dev,ymax:100+dev,yfmt:v=>Math.round(v),right:36,
+    series:[{type:"bar",values:r,color:v=>v<100?"--pend":"--done",tip:(v,i)=>`${fy(yrs[i])}: ${Math.round(v)} completed per 100 received`}]});
+  const m=yrs.map((_,i)=>monthsOfWork(s,i));
+  chart($("c-months"),{years:yrs,yfmt:v=>Math.round(v)+" mo",right:30,series:[{values:m,color:"--pend",tip:(v,i)=>`${fy(yrs[i])}: ${v.toFixed(1)} months of work`}]});
+  const g=gaps(s);
+  $("gaps").innerHTML=g.length?g.map(x=>`<tr><td>${fy(x.y).replace("FY","FY20")}${x.y===D.meta.latest_fy?" (to June)":""}</td><td class="r">${fmtFull(x.exp)}</td><td class="r">${fmtFull(x.p)}</td><td class="r">${x.g>0?"+":"−"}${fmtFull(Math.abs(x.g))}</td></tr>`).join("")
+    :`<tr><td colspan="4">No year differs from the expected count by more than 5%.</td></tr>`;
 }
 
-function dbMessage(){
-  if(DB_ERR)return `<p class="db-msg">The data file couldn't be loaded. If you opened this page straight from your computer, view it on the live site instead, where it loads normally.</p>`;
-  if(!DB)return `<p class="db-msg">Loading country data…</p>`;return"";
+/* ---------- scenarios ---------- */
+const PROJ_YEARS=[2026,2027,2028,2029,2030];
+function baseRates(s,base){const L=D.years.length-1;
+  if(base==="fy26")return{r:annual(s.received,L),c:annual(s.completed,L)};
+  if(base==="fy25")return{r:s.received[L-1],c:s.completed[L-1]};
+  const idx=[L-3,L-2,L-1],avg=a=>{const v=idx.map(i=>a[i]).filter(x=>x!=null);return v.length?v.reduce((p,q)=>p+q,0)/v.length:null};
+  return{r:avg(s.received),c:avg(s.completed)}}
+function project(s,base,gr,gc){
+  const L=D.years.length-1,b=baseRates(s,base),p0=s.pending[L];if(b.r==null||b.c==null||p0==null)return null;
+  const left=(12-D.meta.latest_fy_months)/12;let p=Math.max(0,p0+(b.r-b.c)*left);const out=[{y:2026,p,r:b.r,c:b.c}];
+  for(let t=1;t<PROJ_YEARS.length;t++){const r=b.r*Math.pow(1+gr,t),c=b.c*Math.pow(1+gc,t);p=Math.max(0,p+r-c);out.push({y:PROJ_YEARS[t],p,r,c})}
+  return out}
+function presets(s){const L=D.years.length-1,b=baseRates(s,"fy26"),c24=s.completed[L-2],r25=s.received[L-1];
+  const toLevel=(target,from)=>target>0&&from>0?Math.pow(target/from,1/4)-1:null;
+  const gC=toLevel(c24,b.c),gR=toLevel(r25,b.r);
+  return[
+    {id:"current",name:"Current pace continues",gr:0,gc:0},
+    {id:"capacity",name:"Capacity returns to FY2024 level",gr:0,gc:gC},
+    {id:"demand",name:"Demand returns to FY2025 level",gr:gR,gc:0},
+    {id:"both",name:"Both return",gr:gR,gc:gC},
+    {id:"cut",name:"Capacity falls 10% a year",gr:0,gc:-.10}]}
+function drawScenarios(){
+  const s=S(),L=D.years.length-1,ps=presets(s),b=baseRates(s,st.base);
+  $("o-r").textContent=(st.gr>0?"+":"")+st.gr+"%";$("o-c").textContent=(st.gc>0?"+":"")+st.gc+"%";
+  $("base-note").textContent=b.r!=null?`${fmtShort(b.r)} received and ${fmtShort(b.c)} completed a year`:"No data for this selection";
+  $("presets").innerHTML=ps.map(p=>`<button type="button" data-preset="${p.id}" aria-pressed="${st.preset===p.id}"${p.gr==null||p.gc==null?" disabled":""}>${esc(p.name)}</button>`).join("");
+  const mine=project(s,st.base,st.gr/100,st.gc/100);
+  const runs=ps.filter(p=>p.gr!=null&&p.gc!=null).map(p=>({...p,run:project(s,"fy26",p.gr,p.gc)}));
+  const hist=D.years.filter(y=>y>=2016),yrs=[...hist,...PROJ_YEARS.slice(1)];
+  const hv=yrs.map(y=>{const i=D.years.indexOf(y);return i>=0?s.pending[i]:null});
+  const line=run=>yrs.map(y=>{if(y<2026)return null;if(y===2026)return s.pending[L];const r=run.find(z=>z.y===y);return r?r.p:null});
+  const ser=[{type:"bar",values:hv,color:"--pend-soft",tip:(v,i)=>`${yrs[i]===2026?"June 30, 2026":"End of "+fy(yrs[i])}: ${fmtFull(v)} pending`}];
+  runs.forEach(r=>ser.push({values:line(r.run),color:"--ink-3",width:1.5,dots:false,opacity:.9,label:r.name.replace(/ (continues|returns? to .*|falls .*)$/,m=>m.includes("10%")?" −10%/yr":"")}));
+  if(mine)ser.push({values:line(mine),color:"--pend",width:3,label:"Your scenario",labelWeight:750,tip:(v,i)=>`${fy(yrs[i])}: ${fmtFull(v)} pending`});
+  chart($("c-proj"),{years:yrs,series:ser,right:120,width:620,height:300,xfmt:(y)=>y===2026?"Jun ’26":fy(y)});
+  if(!mine){$("sc-sentence").textContent="This selection doesn't have enough data for a projection.";$("sc-table").innerHTML="";return}
+  const end=mine[mine.length-1],mEnd=end.c>0?end.p/(end.c/12):null,p0=s.pending[L];
+  $("sc-sentence").innerHTML=`Under your assumptions, pending ${st.scope==="all"?"applications":"cases"} would ${end.p>=p0?"grow":"fall"} from ${fmtWords(p0)} to <b>${fmtWords(end.p)}</b> by the end of FY2030${mEnd!=null?`, about <b>${Math.round(mEnd)} months of work</b> at that year's completion pace`:""}.`;
+  const row=(name,run,cls="")=>{const e=run[run.length-1],m=e.c>0?e.p/(e.c/12):null;
+    return `<tr class="${cls}"><td>${esc(name)}</td><td class="r">${fmtShort(e.r)}</td><td class="r">${fmtShort(e.c)}</td><td class="r">${fmtShort(e.p)}</td><td class="r">${m!=null?Math.round(m):"–"}</td><td class="r">${pct(p0>0?e.p/p0-1:null)}</td></tr>`};
+  $("sc-table").innerHTML=row("Your scenario",mine,"custom")+runs.map(r=>row(r.name,r.run)).join("");
 }
-function drawDashboard(){
-  const body=document.getElementById("db-body");if(!body)return;
-  const msg=dbMessage();if(msg){body.innerHTML=msg;return}
-  document.getElementById("db-banner").hidden=!DB.meta.sample;
-  document.getElementById("db-years").textContent=`${DB.meta.first_year}–${DB.meta.last_year}`;
-  const csel=document.getElementById("db-country"),isel=document.getElementById("db-ind");
-  if(!csel.options.length){
-    csel.innerHTML=DB.regions.map(r=>`<optgroup label="${esc(r.name)}">${r.countries.map(i=>`<option value="${i}">${esc(DB.countries[i].name)}</option>`).join("")}</optgroup>`).join("");
-    isel.innerHTML=DB.themes.map(t=>`<optgroup label="${esc(t.name)}">${t.indicators.map(i=>`<option value="${i}">${esc(DB.indicators[i].short)}</option>`).join("")}</optgroup>`).join("");
-  }
-  if(!DB.indicators[dbState.ind])dbState.ind=DB.themes[0].indicators[0];
-  csel.value=dbState.country;isel.value=dbState.ind;
-  document.querySelectorAll("#db-mode button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.mode===dbState.mode));
-  document.getElementById("db-ind-f").hidden=dbState.mode!=="compare";
-  document.getElementById("db-country").parentElement.hidden=dbState.mode==="screen";
-  document.getElementById("db-country-l").textContent=dbState.mode==="compare"?"Highlight":"Country";
-  const iso=dbState.country,c=DB.countries[iso],reg=DB.regions.find(r=>r.id===c.region);
-  if(dbState.mode==="profile"){
-    body.innerHTML=`<div class="db-head"><div><span class="kicker">${esc(reg.name)}</span><h2>${esc(c.name)}</h2></div>
-      <div class="db-head-r"><button type="button" class="sc-go" data-go-screen>Patent viability ${chip(screenFor(iso).overall)}</button><div class="db-legend"><span><i class="ln acc"></i>${esc(c.name)}</span><span><i class="ln med"></i>${esc(reg.name)} median</span></div></div></div>
-      <p class="db-hint">Each card shows the latest value, the change over about ten years, and the trend since ${DB.meta.first_year}. Select a card to compare all ${Object.keys(DB.countries).length} countries.</p>`+
-      DB.themes.map(t=>`<section class="db-theme"><h3>${esc(t.name)}</h3><div class="db-cards">${t.indicators.map(i=>dbCard(i,iso,c.region)).join("")}</div></section>`).join("");
-  }else if(dbState.mode==="compare"){
-    const ind=dbState.ind,I=DB.indicators[ind],res=rowsFor(ind),top=res.rows[0],bot=res.rows[res.rows.length-1];
-    body.innerHTML=`<div class="db-head"><div><span class="kicker">${esc(DB.themes.find(t=>t.indicators.includes(ind)).name)} · ${esc(I.unit)}</span><h2 class="db-insight">${esc(insight(ind,res))}</h2></div></div>
-      <p class="db-hint">${esc(top.name)} is highest and ${esc(bot.name)} lowest in ${res.y1}. Select a country to see its profile.</p>
-      <div class="db-chart"><svg id="db-svg" role="img" aria-label="${esc(I.short)} by country, ${res.y0} and latest"></svg></div>
-      <p class="db-cap">${dumbbellCaption(ind,res)}</p>`;
-    drawDumbbell(document.getElementById("db-svg"),ind,{hl:iso});
-  }else{drawScreen(body)}
-  document.getElementById("db-foot").innerHTML=`Source: ${esc(DB.meta.source)}. Data file built ${esc(DB.meta.generated)} by a <a href="https://github.com/ksekyere/ksekyere.github.io/tree/main/pipeline">Python pipeline</a> that refreshes monthly. For research and discussion; not investment, legal or tax advice.`;
+
+/* ---------- global context: UN (UNHCR) and World Bank data ---------- */
+let G=null,hostView="refugees";
+const lastOf=(years,arr)=>{for(let i=arr.length-1;i>=0;i--)if(arr[i]!=null)return{y:years[i],v:arr[i],i};return null};
+const atYear=(years,arr,y)=>{const i=years.indexOf(y);return i>=0?arr[i]:null};
+const yr=y=>String(y);
+function hbars(rows,fmtv,max){
+  let h="",prev=0;rows.forEach(r=>{if(r.rank>prev+1&&prev)h+=`<div class="hb gap">…</div>`;prev=r.rank;
+    h+=`<div class="hb${r.iso==="USA"?" us":""}"><span class="n" title="${esc(r.name)}"><small>${r.rank}</small>${esc(r.name)}</span><span class="bar"><i style="width:${Math.max(.5,r.val/max*100)}%"></i></span><span class="v">${fmtv(r.val)}</span></div>`});
+  return h}
+function drawHosts(){
+  const t=hostView==="refugees"?G.top_refugee_hosts:G.top_asylum_hosts,rows=t.rows.map(r=>({...r,val:r.value})),max=Math.max(...rows.map(r=>r.val));
+  document.querySelectorAll("#g-host-seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.host===hostView));
+  $("g-host").innerHTML=hbars(rows,fmtShort,max);
+  const us=rows.find(r=>r.iso==="USA");
+  $("g-t-host").textContent=hostView==="refugees"?`Where refugees live, ${ylab(t.year)}`:`Where asylum seekers wait for a decision, ${ylab(t.year)}`;
+  $("g-n-host").textContent=hostView==="refugees"
+    ?`Refugees and other people in need of international protection, by host country. The United States ranks ${us?us.rank:"–"}. Palestine refugees under UNRWA's mandate (about ${fmtWords(G.displacement.unrwa.at(-1))}) are not included.`
+    :`People whose asylum claims were still pending, by the country where they applied. The United States ranks ${us?us.rank:"–"}.`;
 }
-function dbScrollTop(){const el=document.getElementById("db-body");if(el)window.scrollTo({top:el.getBoundingClientRect().top+window.scrollY-90})}
-function drawHero(){
-  const svg=document.getElementById("hero-chart");if(!svg)return;
-  const title=document.getElementById("hero-title"),msg=dbMessage();
-  if(msg){title.textContent=DB_ERR?"Country data unavailable":"Loading country data…";svg.innerHTML="";return}
-  document.getElementById("hero-sample").hidden=!DB.meta.sample;
-  const inds=HERO_INDS.filter(i=>DB.indicators[i]);if(!inds.includes(dbState.hero))dbState.hero=inds[0];
-  document.getElementById("hero-seg").innerHTML=inds.map(i=>`<button type="button" aria-pressed="${i===dbState.hero}" data-hi="${i}">${esc(DB.indicators[i].short)}</button>`).join("");
-  const res=rowsFor(dbState.hero),res2=drawDumbbell(svg,dbState.hero,{compact:true,hl:res.mover&&res.mover.iso});
-  title.textContent=insight(dbState.hero,res2);
-  document.getElementById("hero-cap").innerHTML=dumbbellCaption(dbState.hero,res2);
-  document.getElementById("hero-src").textContent=`${Object.keys(DB.countries).length} countries · World Bank`;
+function drawGlobal(){
+  const d=G.displacement,ys=d.years,L=ys.length-1;
+  const crossed=ys.map((_,i)=>d.refugees[i]+d.unrwa[i]+d.oip[i]+d.asylum_seekers[i]);
+  $("g-t-disp").textContent=`Forcibly displaced people worldwide rose from ${fmtWords(d.total[0])} in ${ys[0]} to ${fmtWords(d.total[L])} ${PU()&&ys[L]===PU().year?"by":"in"} ${ylab(ys[L])}`;
+  chart($("g-disp"),{years:ys,width:760,height:270,right:30,xfmt:xlab,series:[
+    {values:d.total,color:"--ink",dots:false,tip:(v,i)=>`${ys[i]}: ${fmtFull(v)} forcibly displaced`},
+    {values:d.idps,color:"--recv",dots:false,tip:(v,i)=>`${ys[i]}: ${fmtFull(v)} internally displaced`},
+    {values:crossed,color:"--done",dots:false,tip:(v,i)=>`${ys[i]}: ${fmtFull(v)} displaced across a border`}]});
+  const sharedIn=d.idps[L]/d.total[L];
+  $("g-n-disp").textContent=`${PU()&&ys[L]===PU().year?"By "+ylab(ys[L]):"In "+ys[L]}: ${fmtWords(d.idps[L])} internally displaced (${Math.round(sharedIn*100)}% of the total), ${fmtWords(d.refugees[L])} refugees under UNHCR's mandate, ${fmtWords(d.unrwa[L])} Palestine refugees under UNRWA, ${fmtWords(d.asylum_seekers[L])} asylum seekers and ${fmtWords(d.oip[L])} others in need of international protection. These components add up to the line shown; UNHCR's own headline total is slightly lower (117.8 million at the end of 2025). Internally displaced figures come from the Internal Displacement Monitoring Centre${PU()?`, which publishes once a year, so the ${PU().label} figure repeats the end-of-year count`:""}.`;
+  drawHosts();
+  const u=G.us_hosting,uy=u.years,ui=uy.indexOf(2013)>=0?uy.indexOf(2013):0,sl=a=>a.slice(ui),uys=uy.slice(ui);
+  chart($("g-us"),{years:uys,xfmt:xlab,right:24,series:[
+    {values:sl(u.asylum_seekers),color:"--ink-3",tip:(v,i)=>`${uys[i]}: ${fmtFull(v)} asylum seekers`},
+    {values:sl(u.refugees_oip),color:"--done",tip:(v,i)=>`${uys[i]}: ${fmtFull(v)} refugees`}]});
+  const ul=uy.length-1,a0=u.asylum_seekers[ui],a1=u.asylum_seekers[ul],i589=D&&D.series["form:I-589"]?D.series["form:I-589"].pending.at(-1):null;
+  $("g-t-us").textContent=`Asylum seekers in the United States: ${fmtWords(a0)} in ${uy[ui]}, ${fmtWords(a1)} in ${ylab(uy[ul])}`;
+  $("g-n-us").textContent=`UNHCR counts every pending asylum claim, including cases in immigration court.${i589!=null?` USCIS's own affirmative asylum caseload (form I-589) was ${fmtWords(i589)} pending on June 30, 2026.`:""} Refugees here are people already granted protection and resettled or recognized in the United States. The chart starts in 2013, the first year of the USCIS data; UNHCR\'s earlier US figures include breaks in how cases were counted (for example, 6,276 asylum seekers in 2010).`;
+  drawWB();
+  const m=G.meta;$("g-src").innerHTML=`Sources: ${esc(m.unhcr.source)} (version ${esc(m.unhcr.version)}), with internally displaced figures from the Internal Displacement Monitoring Centre and Palestine refugees from UNRWA${m.world_bank.included?`; ${esc(m.world_bank.source)}`:""}. Data built ${esc(m.generated)}.`;
 }
+function drawWB(){
+  const box=$("g-wb");
+  if(!G.meta.world_bank.included){box.innerHTML=`<div class="wbmsg"><b>World Bank data not loaded yet.</b><span>Run <code>python3 pipeline/build_global.py</code> on a computer with internet access to add: the share of refugees hosted by high-income countries, refugees per 1,000 residents, aging and fertility in high-income countries with projections to 2050, net migration, and the share of residents born abroad. Nothing is shown until the real data is in.</span></div>`;return}
+  const pan=(id,extra="")=>`<div class="panel"><h3 id="${id}-t"></h3>${extra}<svg class="chart" id="${id}" role="img" aria-labelledby="${id}-t"></svg><p class="note" id="${id}-n"></p></div>`;
+  box.innerHTML=`<div class="grid2">${pan("g-share")}<div class="panel"><h3 id="g-pc-t"></h3><div class="hbars" id="g-pc"></div><p class="note" id="g-pc-n"></p></div>${pan("g-age")}${pan("g-fert")}${pan("g-net")}${pan("g-stock")}</div>`;
+  const NAMES={WLD:"World",HIC:"High income",LMY:"Low & middle income",USA:"United States"},COL={WLD:"--recv",HIC:"--ink",LMY:"--ink-3",USA:"--done"};
+  const pctf=v=>Math.round(v)+"%";
+  // share hosted by high-income countries
+  const s=G.income_share;if(s){const ys=s.years.filter(y=>y>=2000),off=s.years.indexOf(ys[0]),r=s.refugees_oip.slice(off).map(v=>v==null?null:v*100),a=s.asylum_seekers.slice(off).map(v=>v==null?null:v*100);
+    const lr=lastOf(ys,r),la=lastOf(ys,a);
+    $("g-share-t").textContent=`High-income countries hosted ${pctf(lr.v)} of refugees and ${pctf(la.v)} of asylum seekers in ${ylab(lr.y)}`;
+    chart($("g-share"),{years:ys,xfmt:yr,ymax:100,yfmt:pctf,right:96,series:[{values:a,color:"--ink-3",label:"Asylum seekers",dots:false},{values:r,color:"--done",label:"Refugees",dots:false}]});
+    $("g-share-n").textContent="Share of each group living in countries the World Bank classifies as high income. The current classification is applied to every year, so changes reflect movements of people, not reclassification."}
+  // per capita
+  const pc=G.per_capita;if(pc){const rows=pc.rows.map(r=>({...r,val:r.per1000})),us=rows.find(r=>r.iso==="USA"),top=rows[0];
+    $("g-pc-t").textContent=`Refugees per 1,000 residents, ${ylab(pc.year)}`;
+    $("g-pc").innerHTML=hbars(rows,v=>v.toFixed(1),Math.max(...rows.map(r=>r.val)));
+    $("g-pc-n").textContent=`${top.name} hosted the most refugees relative to its population.${us?` The United States ranked ${us.rank} of ${pc.ranked} countries with at least 1 million residents (${us.per1000.toFixed(1)} per 1,000).`:""}`}
+  // demography
+  const dm=G.demography;
+  const demoChart=(key,id,o)=>{const raw=dm&&dm.series[key];if(!raw)return null;
+    const ys=[];for(let y=raw.years[0];y<=raw.years.at(-1);y++)ys.push(y);
+    const x={years:ys};Object.keys(NAMES).forEach(k=>{if(raw[k])x[k]=ys.map(y=>{const i=raw.years.indexOf(y);return i>=0?raw[k][i]:null})});
+    const pf=ys.findIndex(y=>y>=dm.projection_from);
+    chart($(id),{years:ys,xfmt:yr,width:560,right:140,connect:true,...o,series:["LMY","WLD","USA","HIC"].filter(k=>x[k]&&x[k].some(v=>v!=null)).map(k=>({values:x[k],color:COL[k],label:NAMES[k],dots:false,dashFrom:pf>0?pf:null,width:k==="HIC"||k==="USA"?2.5:1.75,
+      tip:(v,i)=>`${NAMES[k]}, ${ys[i]}: ${v.toFixed(o.dec??1)}${pf>0&&i>=pf?" (projected)":""}`}))});return x};
+  const ag=demoChart("old_age_dependency","g-age",{yfmt:v=>Math.round(v)});
+  if(ag){const ys=ag.years,end=ys.at(-1),h0=ag.HIC&&ag.HIC[0],h1=ag.HIC&&ag.HIC.at(-1),u0=ag.USA[0],u1=ag.USA.at(-1);
+    $("g-age-t").textContent=h0!=null&&h1!=null?`People aged 65 and over for every 100 aged 15–64: high-income countries ${Math.round(h0)} in ${ys[0]}, ${Math.round(h1)} by ${end}`:"People aged 65 and over for every 100 aged 15–64 (high-income average not available)";
+    $("g-age-n").textContent=`United States: ${Math.round(u0)} in ${ys[0]}, ${Math.round(u1)} by ${end}. Dashed lines are projections${dm.sources.old_age_dependency.source.includes("projections")?" from the World Bank's Population estimates and projections":""}. A higher ratio means fewer working-age people per older person.`}
+  const fe=demoChart("fertility","g-fert",{ref:2.1,refLabel:"Replacement level, about 2.1",dec:2,yfmt:v=>v.toFixed(1),ymax:4});
+  if(fe){const obs=a=>lastOf(fe.years,fe.years.map((y,i)=>y<dm.projection_from?a[i]:null)),lh=obs(fe.HIC||[]),lu=obs(fe.USA||[]);
+    const lw=obs(fe.WLD||[]),lead=lh?["high-income countries",lh]:lu?["the United States",lu]:null;
+    $("g-fert-t").textContent=lead?`Births per woman in ${lead[0]}: ${lead[1].v.toFixed(2)} in ${lead[1].y}, ${lead[1].v<2.1?"below":"at or above"} the replacement level of about 2.1${lw?` (world: ${lw.v.toFixed(2)})`:""}`:"Births per woman";
+    $("g-fert-n").textContent=`${lu&&lh?`United States: ${lu.v.toFixed(2)} in ${lu.y}. `:""}Replacement level is the average number of births per woman that keeps a population stable without migration. Dashed lines are projections.`}
+  // migration
+  const mg=G.migration||{};
+  if(mg.net_migration){const x=mg.net_migration,ys=x.years.filter(y=>y>=2000),off=x.years.indexOf(ys[0]),sl=a=>a.slice(off);
+    chart($("g-net"),{years:ys,xfmt:yr,right:110,series:["HIC","USA"].filter(k=>x[k]&&x[k].some(v=>v!=null)).map(k=>({values:sl(x[k]),color:COL[k],label:NAMES[k],dots:false,tip:(v,i)=>`${NAMES[k]}, ${ys[i]}: ${fmtFull(v)}`}))});
+    const lh=lastOf(ys,sl(x.HIC||[])),lu=lastOf(ys,sl(x.USA||[]));
+    const us=sl(x.USA||[]),pk=us.reduce((b,v,i)=>v!=null&&(b<0||v>us[b])?i:b,-1),lo=us.reduce((b,v,i)=>v!=null&&(b<0||v<us[b])?i:b,-1),sw=v=>`${v<0?"−":""}${fmtWords(Math.abs(v))}`;
+    $("g-net-t").textContent=lh?`Net migration ${lh.v>=0?"added":"removed"} ${fmtWords(Math.abs(lh.v))} people to high-income countries in ${lh.y}`
+      :lu?`Net migration added ${sw(lu.v)} people to the United States in ${lu.y}, after a peak of ${sw(us[pk])} in ${ys[pk]} and a low of ${sw(us[lo])} in ${ys[lo]}`:"Net migration";
+    $("g-net-n").textContent=`${lu&&lh?`United States: ${lu.v>=0?"+":"−"}${fmtWords(Math.abs(lu.v))} in ${lu.y}. `:""}Immigrants minus emigrants, from the UN World Population Prospects as published by the World Bank. Recent years are estimates.`}
+  if(mg.migrant_stock_pct){const x=mg.migrant_stock_pct,ys=x.years;
+    chart($("g-stock"),{years:ys,xfmt:yr,every:1,right:110,yfmt:v=>Math.round(v)+"%",series:["WLD","HIC","USA"].filter(k=>x[k]&&x[k].some(v=>v!=null)).map(k=>({values:x[k],color:COL[k],label:NAMES[k],tip:(v,i)=>`${NAMES[k]}, ${ys[i]}: ${v.toFixed(1)}%`}))});
+    const lu=lastOf(ys,x.USA||[]),lh=lastOf(ys,x.HIC||[]);
+    const u0=(x.USA||[]).find(v=>v!=null),lw=lastOf(ys,x.WLD||[]);
+    $("g-stock-t").textContent=lu?`International migrants were ${lu.v.toFixed(1)}% of US residents in ${lu.y}, up from ${u0.toFixed(1)}% in ${ys[0]}`+(lh?`; ${lh.v.toFixed(1)}% across high-income countries`:"")+(lw?`; ${lw.v.toFixed(1)}% worldwide`:""):"International migrants as a share of residents";
+    $("g-stock-n").textContent="People living in a country other than the one they were born in (or, where birthplace isn't recorded, whose citizenship is foreign), whatever their legal status, from UN DESA's International Migrant Stock, published every five years."}
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-host]");if(b&&G){hostView=b.dataset.host;drawHosts()}});
+
+function loadGlobal(){
+  fetch("data/global_context.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(g=>{G=g;drawGlobal();initAsylum()})
+    .catch(()=>{$("asylum").querySelectorAll(".grid2,.panel,.sc").forEach(el=>el.remove());$("asylum").insertAdjacentHTML("beforeend",`<div class="wbmsg"><b>Global data not loaded.</b><span>Run <code>python3 pipeline/build_global.py</code> to build <code>data/global_context.json</code>.</span></div>`);const sec=$("global");[...sec.children].slice(1).forEach(el=>el.remove());sec.insertAdjacentHTML("beforeend",`<div class="wbmsg"><b>Global data not loaded.</b><span>Run <code>python3 pipeline/build_global.py</code> to build <code>data/global_context.json</code>.</span></div>`)});
+}
+/* ---------- asylum demand: UNHCR claims x US share x I-589 forms per claim ---------- */
+const A={base:"full",gw:0,go:0,share:30,ratio:42,gc:0,preset:"recent"};let originYear=null;
+const PU=()=>G&&G.meta.unhcr.partial;
+const ylab=y=>{const p=PU();return p&&y===p.year?p.label:String(y)};
+const xlab=y=>{const p=PU();return p&&y===p.year?"Jun ’"+String(y).slice(2):String(y)};
+function asyData(){
+  const a=G.asylum_applications,s=D.series["form:I-589"],o=G.origins;if(!a||!s)return null;
+  const L=D.years.length-1,full=G.meta.unhcr.latest_full_year||a.years.at(-1),p=PU(),pIdx=-1;
+  const yrs=a.years.filter(y=>y>=2013&&y<=full),at=(arr,y)=>arr[a.years.indexOf(y)];
+  const share=yrs.map(y=>at(a.us,y)/at(a.world,y)*100);
+  // FY receipts (Oct-Sep) against calendar-year claims: an approximation, noted on the page
+  const ratio=yrs.map(y=>{const i=D.years.indexOf(y);return i>=0&&i<L&&y<=full&&at(a.us,y)>0?s.received[i]/at(a.us,y)*100:null});
+  const avg=(arr,y0,y1)=>{const v=yrs.map((y,i)=>y>=y0&&y<=y1?arr[i]:null).filter(x=>x!=null);return v.reduce((q,r)=>q+r,0)/v.length};
+  const fi=a.years.indexOf(full),wAvg=(a.world[fi]+a.world[fi-1]+a.world[fi-2])/3;
+  // main origin countries: their share of US claims with a known origin, and displacement trend
+  let org=null;
+  if(o&&o.countries.length){const oy=o.years,oi=y=>oy.indexOf(y),sum=(k,y)=>o.countries.reduce((q,c)=>q+(c[k][oi(y)]||0),0);
+    const sh=[];for(let y=2022;y<=full;y++){const known=o.us_total[oi(y)]-o.us_unknown[oi(y)];if(known>0)sh.push(sum("us_claims",y)/known)}
+    const d0=sum("displaced_abroad",2019),d1=sum("displaced_abroad",full);
+    org={topShare:sh.reduce((q,r)=>q+r,0)/sh.length,cagr:d0>0?Math.pow(d1/d0,1/(full-2019))-1:null,n:o.countries.length}}
+  return{a,s,L,yrs,share,ratio,avg,full,fi,p,pIdx,org,world:{full:a.world[fi],avg:wAvg},
+    recent:{share:avg(share,2022,full),ratio:avg(ratio,2022,full)},early:{share:avg(share,2013,2019),ratio:avg(ratio,2013,2019)},
+    r26:annual(s.received,L),c26:annual(s.completed,L)}}
+function asyPresets(x){const r=x.recent,e=x.early,R=v=>Math.round(v);
+  const ps=[{id:"recent",name:`2022–${x.full} pattern, world claims flat`,gw:0,go:0,share:R(r.share),ratio:R(r.ratio)},
+    {id:"early",name:"2013–2019 pattern, world claims flat",gw:0,go:0,share:R(e.share),ratio:R(e.ratio)},
+    {id:"up",name:`2022–${x.full} pattern, world claims +5% a year`,gw:5,go:5,share:R(r.share),ratio:R(r.ratio)},
+    {id:"down",name:`2022–${x.full} pattern, world claims −5% a year`,gw:-5,go:-5,share:R(r.share),ratio:R(r.ratio)}];
+  if(x.org&&x.org.cagr!=null){const g=Math.max(-20,Math.min(20,R(x.org.cagr*100)));
+    ps.push({id:"origin",name:`2022–${x.full} pattern, main-origin displacement keeps its 2019–${x.full} trend`,gw:0,go:g,share:R(r.share),ratio:R(r.ratio)})}
+  return ps}
+function asyRun(x,o){
+  const w0=x.world[o.base||"full"],p0=x.s.pending[x.L],left=(12-D.meta.latest_fy_months)/12,ts=x.org?x.org.topShare:0;
+  let pm=Math.max(0,p0+(x.r26-x.c26)*left),po=pm;const out=[{y:2026,dem:x.r26,c:x.c26,pm,po}];
+  for(let y=2027;y<=2030;y++){const t=y-x.full,us=w0*o.share/100*((1-ts)*Math.pow(1+o.gw/100,t)+ts*Math.pow(1+(o.go??o.gw)/100,t));
+    const dem=us*o.ratio/100,c=x.c26*Math.pow(1+o.gc/100,y-2026);
+    pm=Math.max(0,pm+dem-c);po=Math.max(0,po+x.r26-c);out.push({y,dem,c,pm,po})}
+  return out}
+const AMERICAS=new Set(["ARG","BOL","BRA","CHL","COL","CRI","CUB","DOM","ECU","SLV","GTM","GUY","HTI","HND","JAM","MEX","NIC","PAN","PRY","PER","SUR","URY","VEN","BLZ","TTO","CAN","USA"]);
+function americas(cs){const n=cs.filter(c=>AMERICAS.has(c.iso)).length,big=["SDN","SYR","UKR","AFG"].filter(i=>!cs.some(c=>c.iso===i));
+  return `${n} of the ${cs.length} are in the Americas.${big.length===4?" None of the largest displacement crises elsewhere (Sudan, Syria, Ukraine, Afghanistan) is among them.":""}`}
+function drawOrigins(x){
+  const o=G.origins;if(!o||!o.countries.length){["o-panel","o-cond"].forEach(id=>{const e=$(id);if(e)e.remove()});return}
+  const oy=o.years,full=x.full,p=x.p,choices=[2019,2023,full,...(p?[p.year]:[])].filter((y,i,a)=>oy.includes(y)&&a.indexOf(y)===i);
+  if(!choices.includes(originYear))originYear=full;
+  $("o-seg").innerHTML=choices.map(y=>`<button type="button" data-oyear="${y}" aria-pressed="${y===originYear}">${y===(p&&p.year)?"Jan–Jun "+y:y}</button>`).join("");
+  const i=oy.indexOf(originYear),tot=o.us_total[i],unk=o.us_unknown[i];
+  const main=o.countries.map(c=>({iso:c.iso,name:c.name,val:c.us_claims[i]})).sort((q,r)=>r.val-q.val).map((r,k)=>({...r,rank:k+1}));
+  const other=tot-unk-main.reduce((q,r)=>q+r.val,0);
+  const rows=[...main,{iso:"",name:"All other countries",val:other,rank:""},{iso:"",name:"Origin not recorded",val:unk,rank:""}];
+  $("o-t-us").textContent=`Where new US asylum claims came from, ${originYear===(p&&p.year)?"January–June "+originYear:originYear}`;
+  $("o-us").innerHTML=hbars(rows,fmtShort,Math.max(...rows.map(r=>r.val)));
+  $("o-n-us").textContent=`The ${o.countries.length} countries shown had the most new US claims from 2022 to ${full}. Together they made up ${Math.round(x.org.topShare*100)}% of US claims with a recorded origin in those years.${unk/tot>.05?` In ${ylab(originYear)}, ${Math.round(unk/tot*100)}% of US claims (${fmtWords(unk)}) have no recorded origin, mostly claims filed with USCIS, so the figures for each country that year are too low.`:""} ${americas(o.countries)}`;
+  // conditions table
+  const cd=o.conditions,wb=o.sources.world_bank,uc=o.sources.ucdp,fi=oy.indexOf(full),i19=oy.indexOf(2019),li=oy.length-1;
+  const latest=arr=>{if(!arr)return null;for(let k=arr.length-1;k>=0;k--)if(arr[k]!=null)return{v:arr[k],y:oy[k]};return null};
+  const cell=(l,f)=>l?`${f(l.v)}<small class="yr">${l.y}</small>`:"–";
+  const head=`<tr><th>Country</th><th class="r">US claims, ${full}</th><th class="r">US share of its claims worldwide, ${full}</th><th class="r">Displaced abroad, ${ylab(oy[li])}</th><th class="r">Change since 2019</th><th class="r">Deaths in organized violence</th><th class="r">Homicides per 100,000</th><th class="r">GDP per person, change since 2019</th><th class="r">Political stability (−2.5 to 2.5)</th></tr>`;
+  $("o-head").innerHTML=head;
+  $("o-body").innerHTML=o.countries.map(c=>{const z=cd[c.iso]||{},g=z.gdp_pc,g19=g&&g[i19],gl=latest(g);
+    const ab0=c.displaced_abroad[i19],ab1=c.displaced_abroad[li];
+    return `<tr><td>${esc(c.name)}</td><td class="r">${fmtShort(c.us_claims[fi])}</td><td class="r">${c.world_claims[fi]>0?Math.round(c.us_claims[fi]/c.world_claims[fi]*100)+"%":"–"}</td>
+      <td class="r">${fmtShort(ab1)}</td><td class="r">${ab0>0?pct(ab1/ab0-1):"–"}</td>
+      <td class="r">${cell(latest(z.conflict_deaths),fmtFull)}</td><td class="r">${cell(latest(z.homicide),v=>v.toFixed(1))}</td>
+      <td class="r">${g19&&gl?`${pct(gl.v/g19-1)}<small class="yr">${gl.y}</small>`:"–"}</td><td class="r">${cell(latest(z.stability),v=>v.toFixed(2))}</td></tr>`}).join("");
+  const miss=[!uc&&"deaths in organized violence (UCDP)",!wb&&"homicides, GDP per person and political stability (World Bank)"].filter(Boolean);
+  $("o-n-cond").innerHTML=`${miss.length?`<b>Not loaded yet:</b> ${miss.join(" and ")}. Run <code>python3 pipeline/build_global.py</code> with internet access to fill these columns. `:""}Displaced abroad counts refugees, asylum seekers and others in need of international protection from each country, wherever they are. Deaths in organized violence are UCDP best estimates for state-based conflict, non-state conflict (including fighting between armed groups such as cartels) and one-sided violence against civilians${uc?` (version ${esc(uc)})`:""}; they leave out most ordinary crime, which the homicide rate covers. Political stability is the World Bank's Worldwide Governance Indicator; higher is more stable. Small numbers show the year of each value. These are conditions people leave, not causes the data can prove: US policy, distance, family ties and other countries' policies also shape where people file.`;
+}
+function drawAsylum(){
+  const x=asyData();if(!x){$("asylum").querySelectorAll(".grid2,.panel,.sc").forEach(e=>e.remove());return}
+  const {a,s,L,yrs,full,fi,p,pIdx}=x,ix=yrs.map(y=>a.years.indexOf(y)),sl=arr=>ix.map(i=>arr[i]);
+  const ann=arr=>arr.map((v,i)=>i===pIdx&&v!=null?v*12/p.months:v),dash=pIdx>=0?pIdx:null;
+  const tip=(what)=>(v,i)=>`${i===pIdx?`${yrs[i]} (January–June, annual pace)`:yrs[i]}: ${fmtFull(v)} ${what}`;
+  const sf=yrs.indexOf(full);
+  $("a-t-claims").textContent=`The United States received ${Math.round(x.share[sf])}% of the world's new asylum claims in ${full}, up from ${Math.round(x.share[0])}% in ${yrs[0]}`+(p&&a.years.includes(p.year)?`; ${Math.round(a.us[a.years.indexOf(p.year)]/a.world[a.years.indexOf(p.year)]*100)}% of claims reported so far for January–June ${p.year}`:"");
+  chart($("a-claims"),{years:yrs,xfmt:xlab,right:96,series:[
+    {values:ann(sl(a.world)),color:"--ink",dashFrom:dash,label:"World",tip:tip("new claims worldwide")},
+    {values:ann(sl(a.us)),color:"--pend",dashFrom:dash,label:"United States",tip:tip("new claims in the US")},
+    {values:ann(sl(a.us_uscis)),color:"--recv",dashFrom:dash,width:1.6,label:"US: at USCIS",tip:tip("filed with USCIS")},
+    {values:ann(sl(a.us_court)),color:"--done",dashFrom:dash,width:1.6,label:"US: in court",tip:tip("filed in immigration court")}]});
+  $("a-n-claims").textContent=`First-time asylum claims by calendar year. UNHCR counts most countries' claims as people. US claims filed with USCIS are reported as cases (one application can cover a family) in 2013–2020 and 2025, and as people in 2021–2024; claims in immigration court are counted as people. In ${full}, ${fmtWords(a.us_uscis[fi])} US claims were filed with USCIS (affirmative) and ${fmtWords(a.us_court[fi])} in immigration court as a defense against removal (defensive). The dashboard's USCIS data covers only the first group.${p&&a.years.includes(p.year)?` UNHCR's figures for January–June ${p.year} (${fmtWords(a.world[a.years.indexOf(p.year)])} claims worldwide, ${fmtWords(a.us[a.years.indexOf(p.year)])} in the US) are left off the chart: mid-year reporting covers half a year and may be incomplete.`:""}`;
+  // where filed
+  const t=a.top,rows=t.rows.map(r=>({...r,val:r.value})),us=rows.find(r=>r.iso==="USA"),tot=a.world[a.years.indexOf(t.year)];
+  $("a-t-top").textContent=`Where new asylum claims were filed, ${t.year}`;
+  $("a-top").innerHTML=hbars(rows,fmtShort,Math.max(...rows.map(r=>r.val)));
+  const top10=rows.filter(r=>r.rank<=10).reduce((q,r)=>q+r.val,0);
+  $("a-n-top").textContent=`${us&&us.rank===1?"The United States received more new claims than any other country":"The United States ranked "+(us?us.rank:"–")}, ${Math.round((us?us.val:0)/tot*100)}% of ${fmtWords(tot)} worldwide. The ten countries shown received ${Math.round(top10/tot*100)}% together.`;
+  drawOrigins(x);
+  // ratios chart
+  chart($("a-ratio"),{years:yrs,xfmt:xlab,width:760,height:260,right:190,yfmt:v=>Math.round(v),series:[
+    {values:x.share,color:"--pend",dashFrom:dash,label:"US % of world claims",tip:(v,i)=>`${i===pIdx?yrs[i]+" (January–June)":yrs[i]}: ${v.toFixed(1)}% of world claims were filed in the US`},
+    {values:x.ratio,color:"--done",label:"I-589s per 100 US claims",tip:(v,i)=>`FY${yrs[i]} I-589 receipts per 100 US claims in ${yrs[i]}: ${v.toFixed(0)}`}]});
+  $("a-n-ratio").textContent=`US share: averaged ${Math.round(x.early.share)}% in 2013–2019 and ${Math.round(x.recent.share)}% in 2022–${full}. I-589 forms per 100 US claims compares USCIS's fiscal-year receipts with UNHCR's calendar-year US claims, so it combines several things: how many claims go to USCIS rather than court, whether USCIS claims were reported as cases or people that year (people in 2021–2024, which lowers the ratio), and the three-month offset between fiscal and calendar years. It averaged ${Math.round(x.early.ratio)} in FY2013–FY2019 and ${Math.round(x.recent.ratio)} in FY2022–FY${full}. FY2026 receipts so far (${fmtWords(x.r26)} a year) would be about ${Math.round(x.r26/a.us[fi]*100)} per 100 of the ${full} claims.`;
+  // controls
+  const ps=asyPresets(x);
+  $("a-base").options[0].text=`${full} level`;$("a-base").options[1].text=`${full-2}–${full} average`;
+  $("ao-w").textContent=(A.gw>0?"+":"")+A.gw+"%";$("ao-o").textContent=(A.go>0?"+":"")+A.go+"%";$("ao-s").textContent=A.share+"%";$("ao-f").textContent=A.ratio;$("ao-c").textContent=(A.gc>0?"+":"")+A.gc+"%";
+  $("a-base-note").textContent=`${fmtWords(x.world[A.base])} new claims a year`;
+  $("a-o-note").textContent=x.org?`Claims from the ${x.org.n} main origin countries (${Math.round(x.org.topShare*100)}% of US claims with a recorded origin, 2022–${full}) follow this instead of world claims. People displaced abroad from these countries changed ${pct(x.org.cagr,1)} a year from 2019 to ${full}.`:"Origin data not loaded.";
+  $("a-s-note").textContent=`${Math.round(x.early.share)}% in 2013–2019; ${Math.round(x.recent.share)}% in 2022–${full}`;
+  $("a-f-note").textContent=`${Math.round(x.early.ratio)} in FY2013–FY2019; ${Math.round(x.recent.ratio)} in FY2022–FY${full}`;
+  $("a-c-note").textContent=`From the FY2026 pace of ${fmtWords(x.c26)} completed a year`;
+  $("a-presets").innerHTML=ps.map(q=>`<button type="button" data-apreset="${q.id}" aria-pressed="${A.preset===q.id}">${esc(q.name)}</button>`).join("");
+  const mine=asyRun(x,A),runs=ps.map(q=>({...q,run:asyRun(x,{...q,base:A.base,gc:A.gc})}));
+  // demand chart: FY2013-FY2030
+  const Y=[...D.years,2027,2028,2029,2030],hi=y=>D.years.indexOf(y),pj=y=>mine.find(z=>z.y===y);
+  const recvLine=Y.map(y=>y<=2026?annual(s.received,hi(y)):x.r26),compLine=Y.map(y=>y<=2026?annual(s.completed,hi(y)):pj(y).c);
+  const demLine=Y.map(y=>y<2026?null:pj(y).dem),d26=Y.indexOf(2026);
+  chart($("a-dem"),{years:Y,right:110,series:[
+    {values:recvLine,color:"--recv",dashFrom:d26,label:"Filed",tip:(v,i)=>`${fy(Y[i])}: ${fmtFull(v)} filed${Y[i]>2026?" (FY2026 pace held)":Y[i]===2026?" (annualized)":""}`},
+    {values:compLine,color:"--done",dashFrom:d26,label:"Completed",tip:(v,i)=>`${fy(Y[i])}: ${fmtFull(v)} completed${Y[i]>=2026?" (annualized or projected)":""}`},
+    {values:demLine,color:"--pend",width:3,label:"Modeled",labelWeight:750,tip:(v,i)=>Y[i]===2026?`FY2026: filings at the current pace (${fmtFull(v)} a year)`:`${fy(Y[i])}: ${fmtFull(v)} modeled demand`}]});
+  // pending chart
+  const PY=[...D.years.filter(y=>y>=2016),2027,2028,2029,2030],pv=PY.map(y=>{const i=hi(y);return i>=0?s.pending[i]:null});
+  const pl=(run,key)=>PY.map(y=>y<2026?null:y===2026?s.pending[L]:run.find(z=>z.y===y)[key]);
+  chart($("a-pend"),{years:PY,right:120,width:620,height:290,xfmt:y=>y===2026?"Jun ’26":fy(y),series:[
+    {type:"bar",values:pv,color:"--pend-soft",tip:(v,i)=>`${PY[i]===2026?"June 30, 2026":"End of "+fy(PY[i])}: ${fmtFull(v)} pending`},
+    {values:pl(mine,"po"),color:"--ink-3",label:"FY2026 pace",tip:(v,i)=>`${fy(PY[i])}: ${fmtFull(v)} pending if filings stay at the FY2026 pace`},
+    {values:pl(mine,"pm"),color:"--pend",width:3,label:"Modeled demand",labelWeight:750,tip:(v,i)=>`${fy(PY[i])}: ${fmtFull(v)} pending if modeled demand is filed`}]});
+  const e=mine.at(-1),mo=v=>e.c>0?Math.round(v/(e.c/12)):null;
+  $("a-sentence").innerHTML=`Under these assumptions, about <b>${fmtWords(e.dem)} asylum applications a year</b> would reach USCIS by FY2030, compared with ${fmtWords(x.r26)} a year at the FY2026 filing pace. If they were all filed, affirmative asylum cases pending would ${e.pm>=s.pending[L]?"grow":"fall"} from ${fmtWords(s.pending[L])} to <b>${fmtWords(e.pm)}</b>${mo(e.pm)!=null?` (about ${mo(e.pm)} months of work)`:""}; at the FY2026 filing pace, ${fmtWords(e.po)}.`;
+  const row=(name,run,cls="")=>{const z=run.at(-1),m=z.c>0?Math.round(z.pm/(z.c/12)):"–";
+    return `<tr class="${cls}"><td>${esc(name)}</td><td class="r">${fmtShort(z.dem)}</td><td class="r">${(z.dem-x.r26>=0?"+":"−")+fmtShort(Math.abs(z.dem-x.r26))}</td><td class="r">${fmtShort(z.pm)}</td><td class="r">${m}</td></tr>`};
+  $("a-table").innerHTML=row("Your assumptions",mine,"custom")+runs.map(r=>row(r.name,r.run)).join("");
+  $("a-n-table").textContent=`Every row uses the same completion path (FY2026 pace${A.gc?`, ${A.gc>0?"+":""}${A.gc}% a year`:""}) and starting level. "Above FY2026 filing pace" is the gap between modeled demand and what is being filed now. It could reflect people who are turned away or deterred, claims made in immigration court instead, or an estimate that is too high; the data cannot tell these apart.`;
+}
+document.addEventListener("input",e=>{const m={"a-w":"gw","a-o":"go","a-s":"share","a-f":"ratio","a-c":"gc"}[e.target.id];if(m&&G){A[m]=+e.target.value;if(m!=="gc")A.preset=null;drawAsylum()}});
+document.addEventListener("change",e=>{if(e.target.id==="a-base"&&G){A.base=e.target.value;drawAsylum()}});
 document.addEventListener("click",e=>{
-  const hb=e.target.closest("#hero-seg [data-hi]");if(hb){dbState.hero=hb.dataset.hi;drawHero();return}
-  const mb=e.target.closest("#db-mode [data-mode]");if(mb){dbState.mode=mb.dataset.mode;drawDashboard();return}
-  const cd=e.target.closest(".db-card[data-ind]");if(cd){dbState.ind=cd.dataset.ind;dbState.mode="compare";drawDashboard();dbScrollTop();return}
-  const row=e.target.closest("#db-svg .db-row");if(row){dbState.country=row.dataset.iso;dbState.mode="profile";drawDashboard();dbScrollTop()}
-});
-document.addEventListener("keydown",e=>{if(e.key!=="Enter"&&e.key!==" ")return;const row=e.target.closest("#db-svg .db-row");if(row){e.preventDefault();row.dispatchEvent(new MouseEvent("click",{bubbles:true}))}});
+  const y=e.target.closest("[data-oyear]");if(y&&G){originYear=+y.dataset.oyear;drawOrigins(asyData());return}
+  const b=e.target.closest("[data-apreset]");if(b&&G){const q=asyPresets(asyData()).find(z=>z.id===b.dataset.apreset);
+  Object.assign(A,{preset:q.id,gw:q.gw,go:q.go,share:q.share,ratio:q.ratio});$("a-w").value=A.gw;$("a-o").value=A.go;$("a-s").value=A.share;$("a-f").value=A.ratio;drawAsylum()}});
+function initAsylum(){const x=asyData();if(!x)return drawAsylum();const q=asyPresets(x)[0];Object.assign(A,{gw:q.gw,go:q.go,share:q.share,ratio:q.ratio});
+  $("a-s").value=A.share;$("a-f").value=A.ratio;drawAsylum()}
+
+/* ---------- citizenship ---------- */
+function drawCitizenship(){
+  const s=D.series["form:N-400"];if(!s)return;const L=D.years.length-1,yrs=D.years;
+  const ann=a=>a.map((v,i)=>i===L&&v!=null?v*12/D.meta.latest_fy_months:v);
+  chart($("c-n400"),{years:yrs,width:760,height:260,series:[
+    {values:ann(s.received),color:"--recv",dashFrom:L,label:"Received"},{values:ann(s.completed),color:"--done",dashFrom:L,label:"Completed"}]});
+  const ar=i=>{const a=s.approved[i],d=s.denied[i];return a!=null&&d!=null&&a+d>0?a/(a+d):null};
+  $("n400-note").textContent=(ar(L)!=null&&ar(L-1)!=null?`Of N-400 decisions, ${Math.round(ar(L)*100)}% were approvals in FY2026 to date (${Math.round(ar(L-1)*100)}% in FY2025). `:"")+`${fmtFull(s.pending[L])} applications were pending on June 30, 2026.`;
+  const forms=["N-400","I-485","I-751","I-130"],why={"N-400":"Applications to become a citizen","I-485":"Applications for permanent residence from inside the US; most can naturalize after 3 to 5 years","I-751":"Conditional residents (often through marriage) removing conditions before naturalizing","I-130":"Family petitions, often the first step toward permanent residence"};
+  $("pipe").innerHTML=forms.map(f=>{const x=D.series["form:"+f];if(!x)return"";const g=D.groups.find(z=>z.id==="form:"+f),m=monthsOfWork(x,L);
+    return `<button type="button" data-scope="form:${f}"><span class="f">${f}</span><span class="t">${esc(g.label.replace(/^[A-Z0-9-]+ · /,""))}</span><span class="v">${fmtShort(x.pending[L])} pending</span><span class="s">${esc(why[f])}. ${m!=null?Math.round(m)+" months of work at the FY2026 pace.":""}</span><span class="go">Load in the dashboard ↑</span></button>`}).join("");
+}
+
+function drawAll(){drawFindings();drawEvidence();drawScenarios()}
 document.addEventListener("change",e=>{
-  if(e.target.id==="db-country"){dbState.country=e.target.value;drawDashboard()}
-  if(e.target.id==="db-ind"){dbState.ind=e.target.value;drawDashboard()}
+  if(e.target.id==="scope"){st.scope=e.target.value;drawAll()}
+  if(e.target.id==="base"){st.base=e.target.value;st.preset=null;drawScenarios()}
 });
-
-/* ---------- Patent viability screen: can a patent be obtained, enforced, and relied on in a stable environment? ---------- */
-const LV=["Weak","Mixed","Supportive"],LVSYM=["○","◐","●"];
-function latestOf(ind,iso){if(!DB.indicators[ind])return null;return rowsFor(ind).rows.find(r=>r.iso===iso)||null}
-function screenFor(iso){
-  const ref=DB.ip_reference?.countries?.[iso],yr=DB.ip_reference?.special301_year,out={};
-  // 1. Can a patent be obtained?
-  let o={level:null,why:[]};
-  if(ref){
-    if(!ref.paris){o.level=0;o.why.push("Not a member of the Paris Convention")}
-    else if(!ref.pct){o.level=1;o.why.push("Paris Convention member, but not in the PCT international filing system, so applicants must file directly with the national office")}
-    else{o.level=2;o.why.push("Member of the PCT and the Paris Convention")}
-  }else o.why.push("No treaty data");
-  const pn=latestOf("pat_nres",iso);
-  if(pn){if(pn.v<100){if(o.level!=null)o.level=Math.min(o.level,1);o.why.push(`Only ${fmtV("pat_nres",pn.v)} patent applications by foreigners in ${pn.y}, so the office has little foreign filing activity`)}
-    else o.why.push(`${fmtV("pat_nres",pn.v)} patent applications by foreigners in ${pn.y}`)}
-  else o.why.push("No recent data on patent applications by foreigners");
-  out.obtain=o;
-  // 2. Can it be enforced?
-  let e={level:null,why:[]};const rl=latestOf("rule_of_law",iso);
-  if(rl){e.level=rl.v>=.5?2:rl.v>=-.5?1:0;e.why.push(`Rule of law ${fmtV("rule_of_law",rl.v)} in ${rl.y} (supportive at 0.50 or above, weak below −0.50)`)}
-  else e.why.push("No recent rule of law data");
-  const s=ref?.special301||"";
-  if(e.level!=null){
-    if(s==="Priority Foreign Country"){e.level=0;e.why.push(`Named a Priority Foreign Country in the ${yr} US Special 301 Report`)}
-    else if(s==="Priority Watch List"){e.level=Math.max(0,e.level-1);e.why.push(`On the ${yr} US Special 301 Priority Watch List, which lowers the rating one level`)}
-    else if(s==="Watch List"){e.level=Math.min(e.level,1);e.why.push(`On the ${yr} US Special 301 Watch List, which caps the rating at Mixed`)}
-    else if(s!=="n/a")e.why.push(`Not on the ${yr} US Special 301 lists`);
-  }
-  const wj=DB.wjp_civil_justice?.[iso];
-  if(wj&&e.level!=null){if(wj.score<.45){e.level=Math.min(e.level,1);e.why.push(`Civil justice ${wj.score.toFixed(2)} (World Justice Project, ${wj.year}), below 0.45, which caps the rating at Mixed`)}
-    else e.why.push(`Civil justice ${wj.score.toFixed(2)} (World Justice Project, ${wj.year})`)}
-  out.enforce=e;
-  // 3. Is the environment stable enough to operate?
-  let t={level:null,why:[]};const pv=latestOf("stability",iso),rq=latestOf("regulatory",iso);
-  if(pv){t.level=pv.v>=0?2:pv.v>=-1?1:0;t.why.push(`Political stability ${fmtV("stability",pv.v)} in ${pv.y} (supportive at 0 or above, weak below −1.00)`)}
-  else t.why.push("No recent political stability data");
-  if(rq&&t.level!=null){if(rq.v<-.5){t.level=Math.min(t.level,1);t.why.push(`Regulatory quality ${fmtV("regulatory",rq.v)}, below −0.50, which caps the rating at Mixed`)}
-    else t.why.push(`Regulatory quality ${fmtV("regulatory",rq.v)}`)}
-  out.stability=t;
-  const lv=[o.level,e.level,t.level];out.overall=lv.includes(null)?null:Math.min(...lv);
-  out.note=ref?.note||"";return out;
-}
-function chip(level){return level==null?`<span class="sc-chip na">– No data</span>`:`<span class="sc-chip lv${level}"><i aria-hidden="true"></i>${LV[level]}</span>`}
-function drawScreen(body){
-  const isos=Object.keys(DB.countries),rows=isos.map(iso=>({iso,c:DB.countries[iso],s:screenFor(iso),rl:latestOf("rule_of_law",iso)}));
-  rows.sort((a,b)=>(b.s.overall??-1)-(a.s.overall??-1)||((b.rl?.v??-9)-(a.rl?.v??-9)));
-  const n=k=>rows.filter(r=>r.s.overall===k).length,yr=DB.ip_reference?.special301_year;
-  const ctx=(ind,iso)=>{const r=latestOf(ind,iso);if(!r)return"–";const c=r.b!=null?fmtChg(ind,r.v,r.b):null;return `${fmtV(ind,r.v)}${c?`<small>${c} since ${r.by}</small>`:""}`};
-  body.innerHTML=`<div class="db-head"><div><span class="kicker">Patent viability screen · ${isos.length} countries</span>
-      <h2 class="db-insight">${n(2)} of ${isos.length} countries have supportive conditions on all three questions; ${n(0)} ${n(0)===1?"has":"have"} at least one weak area</h2></div>
-      <div class="db-legend">${[2,1,0].map(chip).join("")}</div></div>
-    <p class="db-hint">A first filter for investors and lenders: can a patent be obtained, can it be enforced, and is the environment stable enough to operate? It asks whether protected operations are possible, not how profitable they would be. Select a country for the reasons behind each rating.</p>
-    <div class="sc-wrap"><table class="sc-table">
-      <thead><tr><th scope="col">Country</th><th scope="col">Overall</th><th scope="col">Can a patent be obtained?</th><th scope="col">Can it be enforced?</th><th scope="col">Stable enough to operate?</th><th scope="col" class="ctx">Patent applications by foreigners</th><th scope="col" class="ctx">GDP, US$ billions</th></tr></thead>
-      <tbody>${rows.map(r=>`<tr class="sc-row" data-iso="${r.iso}">
-          <th scope="row"><button type="button" class="sc-name" aria-expanded="false" aria-controls="sc-d-${r.iso}">${esc(r.c.name)}<span>${esc(DB.regions.find(x=>x.id===r.c.region).name)}</span></button></th>
-          <td>${chip(r.s.overall)}</td><td>${chip(r.s.obtain.level)}</td><td>${chip(r.s.enforce.level)}</td><td>${chip(r.s.stability.level)}</td>
-          <td class="ctx num">${ctx("pat_nres",r.iso)}</td><td class="ctx num">${ctx("gdp",r.iso)}</td></tr>
-        <tr class="sc-detail" id="sc-d-${r.iso}" hidden><td colspan="7"><div class="sc-why">
-          ${[["Can a patent be obtained?",r.s.obtain],["Can it be enforced?",r.s.enforce],["Stable enough to operate?",r.s.stability]].map(([q,x])=>`<div><b>${q}</b> ${chip(x.level)}<ul>${x.why.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></div>`).join("")}
-          ${r.s.note?`<p class="sc-note">${esc(r.s.note)}</p>`:""}
-          <button type="button" class="more sc-profile" data-iso="${r.iso}">Open ${esc(r.c.name)}'s full profile</button></div></td></tr>`).join("")}</tbody>
-    </table></div>
-    <section class="sc-method">
-      <h3>How the screen works</h3>
-      <ul>
-        <li><b>Can a patent be obtained?</b> Supportive if the country is in both the PCT international filing system and the Paris Convention. Mixed if it is in the Paris Convention only, or if foreigners filed fewer than 100 patent applications there in the latest year. Weak if it is in neither.</li>
-        <li><b>Can it be enforced?</b> Based on the World Bank's rule of law estimate: supportive at 0.50 or above, mixed from −0.50 to 0.50, weak below −0.50. Being on the US Special 301 Watch List caps the rating at mixed; the Priority Watch List lowers it one level.${DB.wjp_civil_justice&&Object.keys(DB.wjp_civil_justice).length?" A World Justice Project civil justice score below 0.45 also caps it at mixed.":""}</li>
-        <li><b>Stable enough to operate?</b> Based on the World Bank's political stability estimate: supportive at 0 or above, mixed from −1.00 to 0, weak below −1.00. Regulatory quality below −0.50 caps it at mixed.</li>
-        <li><b>Overall</b> is the lowest of the three, since each is a necessary condition.</li>
-      </ul>
-      <h3>What it can't tell you</h3>
-      <p>Country-level conditions say whether the environment allows protected operations, not whether a specific patent is valid, broad enough or enforceable against a specific competitor. Conditions also differ by sector; pharmaceuticals, for example, face risks such as compulsory licensing that software does not. The thresholds are judgment calls, published so you can disagree with them. The Special 301 Report reflects US government and industry concerns. Use this screen to decide where legal due diligence from local counsel is worth paying for, not as a substitute for it.</p>
-      <p class="db-cap">Sources: WIPO list of PCT Contracting States and Paris Convention membership; US Trade Representative, ${yr} Special 301 Report; World Bank, Worldwide Governance Indicators and World Development Indicators${DB.wjp_civil_justice&&Object.keys(DB.wjp_civil_justice).length?"; World Justice Project Rule of Law Index":""}. Research and analysis, not legal or investment advice.</p>
-    </section>`;
-}
+document.addEventListener("input",e=>{
+  if(e.target.id==="g-r"){st.gr=+e.target.value;st.preset=null;drawScenarios()}
+  if(e.target.id==="g-c"){st.gc=+e.target.value;st.preset=null;drawScenarios()}
+});
 document.addEventListener("click",e=>{
-  const nm=e.target.closest(".sc-name");if(nm){const d=document.getElementById(nm.getAttribute("aria-controls")),open=nm.getAttribute("aria-expanded")==="true";nm.setAttribute("aria-expanded",!open);d.hidden=open;return}
-  const pf=e.target.closest(".sc-profile");if(pf){dbState.country=pf.dataset.iso;dbState.mode="profile";drawDashboard();dbScrollTop();return}
-  const go=e.target.closest("[data-go-screen]");if(go){dbState.mode="screen";drawDashboard();dbScrollTop()}
+  const p=e.target.closest("[data-preset]");if(p&&!p.disabled){const pr=presets(S()).find(x=>x.id===p.dataset.preset);
+    st.preset=pr.id;st.base="fy26";st.gr=Math.round(pr.gr*100);st.gc=Math.round(pr.gc*100);
+    $("base").value="fy26";$("g-r").value=st.gr;$("g-c").value=st.gc;drawScenarios();return}
+  const sc=e.target.closest("[data-scope]");if(sc){e.preventDefault();st.scope=sc.dataset.scope;$("scope").value=st.scope;drawAll();
+    history.pushState(null,"","#findings");route();window.scrollTo({top:0})}
 });
 
-/* ---------- projects ---------- */
-const WORKS=[
-  {t:"Country Conditions Dashboard",y:2026,type:"Dashboard",k:"countrydash",stat:"27 countries · 24 indicators",client:"Self-initiated",tools:"Python, pandas, World Bank API, GitHub Actions",body:"dash-tpl",
-   q:"How are governance, trade, innovation, health, inequality and the environment changing across 27 countries, and where does each country stand against its region?",
-   data:"Annual World Bank data (World Development Indicators and Worldwide Governance Indicators), 2000 to the latest year, pulled by a Python pipeline that rebuilds the data file every month.",
-   design:"Three views, each answering one question. A country profile shows each indicator's latest value, its ten-year change and its trend against the regional median. A comparison view ranks all 27 countries on one indicator and shows how far each has moved in ten years. A patent viability screen rates whether patent-protected operations are possible in each country, with its reasoning and thresholds shown.",
-   result:"Live on this site and refreshed automatically. Countries were chosen by a stated rule, explained below."},
-  {t:"The Single Mom Index",y:2026,type:"Data visualization",k:"smi",stat:"3,000+ counties",client:"Self-initiated",body:"smi-map-tpl",tools:"R, Python, QGIS, Illustrator, InDesign, Figma",
-   q:"Which states and counties make it easiest, and hardest, for single mothers to support a family?",
-   data:"Public data on childcare prices (US Dept. of Labor), rents (HUD Fair Market Rents), single-mother income, poverty and tenure (Census ACS 2018–2022), and state minimum wages, joined by county. Code and methods are on GitHub.",
-   design:"A tile map so small states are as visible as large ones, one warm color ramp, and a gray hatch for missing data instead of a misleading color. County maps flag unreliable estimates rather than hiding them.",
-   result:"First results: full-time infant center care costs single mothers from 23% of median income (Kansas) to 63% (District of Columbia), and 30% or more in 31 of the 45 places with 2022 data. Adding a 2-bedroom rent, the two together take 70% of income in the typical state. State policy is next."},
-  {t:"The Single Mom Index: First Findings",y:2026,type:"Report",k:"smireport",stat:"45 places",client:"Self-initiated",tools:"R, Census API, Claude",body:"report-smi",
-   q:"How much of a single mother's income does infant care take, and where do childcare costs and poverty pile up together?",
-   data:"County-level childcare prices (US Dept. of Labor, 2022), single-mother income and poverty (Census ACS 2018–2022) and state minimum wages, summarized by state after excluding unreliable county estimates.",
-   design:"Written as a short findings report: three headline numbers up front, one finding per section, a ranked chart and a scatter plot that each make a single point, and a plain section on what the numbers can and can't show.",
-   result:"Full report below. Infant care takes 30% or more of single-mother income in 31 of 45 places, eight places rank high on both childcare burden and poverty, and infant care plus rent takes more than half of income everywhere with data."},
-  {t:"Booker and Garland on Cannabis Convictions",y:2021,type:"Video",k:"motion",yt:"UhyEr82D6zM",stat:"Video",client:"Self-initiated video piece",tools:"iMovie, GarageBand",
-   q:"Senator Cory Booker and former US Attorney General Merrick Garland discuss the consequences of arrests and convictions for cannabis possession during Garland's February 2021 confirmation hearing.",
-   data:"Audio from the February 2021 Attorney General confirmation hearing, paired with images available for public use.",
-   design:"Each image was chosen to complement the audio in subtle ways at first, building until the connection is obvious. I sourced the images, placed every scene, edited the video together and composed the background music.",
-   result:"Published on YouTube in 2021. An early project made with iMovie and GarageBand, before I worked with professional design tools; the instincts it relies on, pacing and letting images build meaning, carry into my work now."}
-];
-
-/* placeholder thumbnails: printed artboards, fixed colors so they read like real pieces in either theme */
-const P={paper:"#ffffff",ink:"#111827",grey:"#c3c9d3",grey2:"#e6e9ee",acc:"#d9620b",acc2:"#f6c8a5"};
-const G=(w,s)=>`${w} ${s}px "Schibsted Grotesk","Helvetica Neue",Arial,sans-serif`;
-function lines(c,x,y,w,n,gap,h){c.fillStyle=P.grey;for(let i=0;i<n;i++)c.fillRect(x,y+i*gap,w*(i===n-1?.6:1),h)}
-function draw(cv,w,i){
-  const c=cv.getContext("2d"),W=cv.width,H=cv.height,r=rng(i*31+7),m=W*.07;
-  c.fillStyle=P.paper;c.fillRect(0,0,W,H);c.textBaseline="alphabetic";
-  const title=(t,y,s)=>{c.fillStyle=P.ink;c.font=G(800,s||H*.06);c.fillText(t,m,y)};
-  if(w.k==="countrydash"){
-    c.fillStyle=P.paper;c.fillRect(0,0,W,H);
-    c.fillStyle=P.ink;c.font=G(800,H*.05);c.fillText("Country Conditions",m,m+H*.03);
-    const cols=4,rows=3,gw=(W-m*2)/cols,gh=(H-m*2-H*.1)/rows,oy=m+H*.1;
-    for(let a=0;a<cols;a++)for(let b=0;b<rows;b++){const x=m+a*gw,y=oy+b*gh,hi=a===1&&b===1;
-      c.strokeStyle=P.grey2;c.lineWidth=1;c.strokeRect(x+4,y+4,gw-8,gh-8);
-      c.setLineDash([3,3]);c.strokeStyle=P.grey;c.lineWidth=1.4;c.beginPath();let v=gh*.55;for(let j=0;j<=10;j++){v+=(r()-.5)*gh*.08;c.lineTo(x+10+j*(gw-20)/10,y+v)}c.stroke();c.setLineDash([]);
-      c.strokeStyle=hi?P.acc:P.ink;c.lineWidth=hi?3:1.8;c.beginPath();v=gh*.5;const tr=(r()-.5)*gh*.05;for(let j=0;j<=10;j++){v+=tr+(r()-.5)*gh*.06;v=Math.max(gh*.2,Math.min(gh*.8,v));c.lineTo(x+10+j*(gw-20)/10,y+v)}c.stroke()}
-    return;
-  }
-  if(w.k==="smireport"){
-    c.fillStyle=P.grey2;c.fillRect(0,0,W,H);
-    const px=W*.2,pw=W*.6;c.fillStyle=P.paper;c.fillRect(px,m*.6,pw,H-m*.6);
-    c.fillStyle=P.ink;c.font=G(800,H*.05);c.fillText("The Single Mom Index",px+pw*.08,m*.6+H*.11);
-    c.font=G(600,H*.034);c.fillText("First Findings",px+pw*.08,m*.6+H*.165);
-    c.fillStyle=P.acc;c.fillRect(px+pw*.08,m*.6+H*.2,pw*.18,H*.008);
-    const vals=TILES.map(t=>t.v[0]).filter(v=>v!=null).sort((a,b)=>b-a).slice(0,14);
-    vals.forEach((v,j)=>{c.fillStyle=v>=.5?P.acc:P.grey;c.fillRect(px+pw*.08,m*.6+H*(.27+j*.042),pw*.84*v/.7,H*.028)});
-    return;
-  }
-  if(w.k==="smi"){
-    const Q=["#e6e9ee","#f7d3b6","#efa66d","#df7a2c","#a94a08"],cols=11,rows=8,S=Math.min((W-m*2)/cols,(H-m*2.2)/rows)*.96,ox=(W-cols*S)/2,oy=m*1.6;
-    c.fillStyle=P.ink;c.font=G(800,H*.05);c.fillText("The Single Mom Index",m,m*1.05);
-    const br0=breaks(0);TILES.forEach(t=>{const q=Math.max(qi(valOf(t,0),br0),1)-1;c.fillStyle=Q[q];c.fillRect(ox+t.c*S+1,oy+t.r*S+1,S-2,S-2);
-      c.fillStyle=q>=3?"#fff":P.ink;c.font=G(700,S*.3);c.textAlign="center";c.fillText(t.a,ox+t.c*S+S/2,oy+t.r*S+S*.6);c.textAlign="left"});
-    return;
-  }
-  if(w.k==="bars"){
-    title("One finding per chart.",m+H*.05);lines(c,m,m+H*.09,W*.5,1,0,H*.014);
-    const n=7,bw=(W-m*2)/n*.6,base=H*.86;
-    for(let j=0;j<n;j++){const v=.2+r()*.5+(j===5?.2:0),hi=j===5;c.fillStyle=hi?P.acc:P.grey;c.fillRect(m+j*(W-m*2)/n,base-v*H*.55,bw,v*H*.55);
-      if(hi){c.fillStyle=P.acc;c.font=G(800,H*.045);c.fillText(Math.round(v*80)+"%",m+j*(W-m*2)/n-4,base-v*H*.55-12)}}
-    c.fillStyle=P.ink;c.fillRect(m,base,W-m*2,2);
-  }else if(w.k==="motion"){
-    c.fillStyle=P.ink;c.fillRect(0,0,W,H);
-    const n=60,bw=(W-m*2)/n,mid=H*.48;
-    for(let j=0;j<n;j++){const a=(.15+Math.abs(Math.sin(j*.37))*.55+r()*.3)*H*.22,hi=j>38&&j<48;
-      c.fillStyle=hi?P.acc:"#4b5565";c.fillRect(m+j*bw+1,mid-a,bw-3,a*2)}
-    c.fillStyle="#fff";c.font=G(800,H*.055);c.fillText("Feb. 2021 hearing",m,H*.14);
-  }else if(w.k==="report"){
-    c.fillStyle=P.grey2;c.fillRect(0,0,W,H);
-    const pw=(W-m*3)/2,ph=H-m*2;
-    [0,1].forEach(j=>{const x=m+j*(pw+m);c.fillStyle=P.paper;c.fillRect(x,m,pw,ph)});
-    c.fillStyle=P.acc;c.font=G(800,H*.16);c.fillText("74%",m+pw*.08,m+ph*.32);
-    c.fillStyle=P.ink;c.font=G(700,H*.04);c.fillText("of families",m+pw*.08,m+ph*.42);c.fillText("reached",m+pw*.08,m+ph*.49);
-    lines(c,m+pw*.08,m+ph*.6,pw*.84,7,H*.04,H*.013);
-    const x2=m*2+pw;c.fillStyle=P.ink;c.font=G(800,H*.045);c.fillText("Year in numbers",x2+pw*.08,m+ph*.12);
-    for(let j=0;j<5;j++){const v=.3+r()*.6;c.fillStyle=j===4?P.acc:P.grey;c.fillRect(x2+pw*.08,m+ph*(.22+j*.1),pw*.8*v,ph*.06)}
-    lines(c,x2+pw*.08,m+ph*.76,pw*.84,4,H*.04,H*.013);
-  }else if(w.k==="map"){
-    title("Rent burden",m+H*.05);
-    const cols=14,rows=8,cw=(W-m*2)/cols,ch=(H*.7)/rows;
-    for(let a=0;a<cols;a++)for(let b=0;b<rows;b++){if(r()<.12)continue;const v=r()+(a>8&&b>3?.4:0);
-      c.fillStyle=v>1.1?P.acc:v>.7?P.acc2:P.grey2;c.fillRect(m+a*cw+1,H*.2+b*ch+1,cw-2,ch-2);
-      if(r()<.08){c.strokeStyle=P.ink;c.lineWidth=1;for(let d=0;d<cw;d+=5){c.beginPath();c.moveTo(m+a*cw+d,H*.2+b*ch);c.lineTo(m+a*cw+d-ch*.4,H*.2+(b+1)*ch);c.stroke()}}}
-  }else if(w.k==="form"){
-    c.fillStyle=P.grey2;c.fillRect(0,0,W,H);const fx=W*.28,fw=W*.44;
-    c.fillStyle=P.paper;c.fillRect(fx,m*.6,fw,H-m*1.2);
-    c.fillStyle=P.grey2;c.fillRect(fx+fw*.08,m*.6+H*.06,fw*.84,H*.015);c.fillStyle=P.acc;c.fillRect(fx+fw*.08,m*.6+H*.06,fw*.84*.62,H*.015);
-    c.fillStyle=P.ink;c.font=G(750,H*.04);c.fillText("Q14 of 22",fx+fw*.08,m*.6+H*.15);
-    lines(c,fx+fw*.08,m*.6+H*.2,fw*.84,2,H*.035,H*.014);
-    for(let j=0;j<4;j++){const y=m*.6+H*(.34+j*.1);c.strokeStyle=j===1?P.acc:P.grey;c.lineWidth=2;c.strokeRect(fx+fw*.08,y,fw*.84,H*.075);
-      c.fillStyle=j===1?P.acc:P.grey;c.beginPath();c.arc(fx+fw*.16,y+H*.0375,H*.016,0,7);c.fill()}
-  }else if(w.k==="dash"){
-    c.fillStyle=P.grey2;c.fillRect(0,0,W,H);const gw=(W-m*2-30)/4;
-    for(let j=0;j<4;j++){const x=m+j*(gw+10);c.fillStyle=P.paper;c.fillRect(x,m,gw,H*.2);c.fillStyle=j===2?P.acc:P.ink;c.font=G(800,H*.07);c.fillText(["1.2k","348","−9%","27"][j],x+gw*.1,m+H*.13)}
-    c.fillStyle=P.paper;c.fillRect(m,m+H*.24,W-m*2,H-m*2-H*.24);
-    c.strokeStyle=P.grey;c.lineWidth=3;c.beginPath();let yy=H*.6;for(let j=0;j<=20;j++){yy+=(r()-.5)*H*.06;c.lineTo(m*1.5+j*(W-m*3)/20,yy)}c.stroke();
-    c.strokeStyle=P.acc;c.lineWidth=4;c.beginPath();yy=H*.7;for(let j=0;j<=20;j++){yy+=(r()-.55)*H*.04;c.lineTo(m*1.5+j*(W-m*3)/20,yy)}c.stroke();
-  }else if(w.k==="multiples"){
-    const cols=5,rows=4,gw=(W-m*2)/cols,gh=(H-m*2)/rows;
-    for(let a=0;a<cols;a++)for(let b=0;b<rows;b++){const x=m+a*gw,y=m+b*gh,hi=a===2&&b===1;
-      c.strokeStyle=P.grey2;c.lineWidth=1;c.beginPath();c.moveTo(x+4,y+gh-10);c.lineTo(x+gw-8,y+gh-10);c.stroke();
-      c.strokeStyle=hi?P.acc:P.ink;c.lineWidth=hi?3:1.6;c.beginPath();let v=gh*.5;for(let j=0;j<=8;j++){v+=(r()-.5)*gh*.18;v=Math.max(gh*.15,Math.min(gh*.75,v));c.lineTo(x+4+j*(gw-12)/8,y+v)}c.stroke()}
-  }else{ // identity
-    c.fillStyle=P.ink;c.fillRect(0,0,W,H);const cx=W*.32,cy=H*.48,s=H*.26;
-    c.strokeStyle="#fff";c.lineWidth=H*.02;c.beginPath();c.moveTo(cx-s*.6,cy-s*.7);c.lineTo(cx-s*.6,cy+s*.6);c.lineTo(cx+s*.8,cy+s*.6);c.stroke();
-    c.fillStyle=P.acc;c.beginPath();c.arc(cx+s*.25,cy-s*.1,s*.24,0,7);c.fill();
-    c.fillStyle="#fff";c.font=G(800,H*.08);c.fillText("Civic",W*.55,cy-H*.01);c.fillText("Data Lab",W*.55,cy+H*.08);
-  }
-}
-function sizeCanvas(cv,w,i,base){cv.width=base;cv.height=Math.round(base*3/4);draw(cv,w,i)}
-
-function videoLink(w){if(w.yt)return{href:"https://www.youtube.com/watch?v="+w.yt,site:"YouTube"};if(w.vimeo)return{href:"https://vimeo.com/"+w.vimeo,site:"Vimeo"};return null}
-function embedURL(w){if(w.yt)return`https://www.youtube-nocookie.com/embed/${w.yt}?rel=0&modestbranding=1&playsinline=1`;if(w.vimeo)return`https://player.vimeo.com/video/${w.vimeo}?title=0&byline=0&portrait=0`;return null}
-let EMBEDS=false;
-(()=>{const t=new Image();t.onload=()=>{EMBEDS=t.naturalWidth>0};t.src="https://i.ytimg.com/vi/UhyEr82D6zM/default.jpg"})();
-
-function card(w,i){const b=document.createElement("button");b.className="piece";b.dataset.open=i;b.setAttribute("aria-label","Open case study: "+w.t);
-  b.innerHTML=`<div class="thumb"><canvas></canvas><span class="stat num">${w.stat}</span>${w.k==="motion"?`<span class="play"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M3 1.5v9l7.5-4.5z" fill="currentColor"/></svg>Watch</span>`:""}</div>
-  <div class="meta"><span>${w.type}</span><span class="num">${w.y}</span></div><b>${w.t}</b><p class="q">${w.q}</p>`;
-  const cv=b.querySelector("canvas");sizeCanvas(cv,w,i,720);
-  if(w.yt){const im=new Image();im.alt="";im.onload=()=>{if(im.naturalWidth>200)cv.replaceWith(im)};im.src=`https://i.ytimg.com/vi/${w.yt}/hqdefault.jpg`}
-  return b}
-
-let fy="all",ft="all";const years=[...new Set(WORKS.map(w=>w.y))],types=[...new Set(WORKS.map(w=>w.type))];
-function chips(el,list,get,set){["all",...list].forEach(v=>{const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=v==="all"?"All":v;b.dataset.v=v;b.onclick=()=>{set(String(v));renderWork()};el.append(b)})}
-chips(document.getElementById("f-year"),years,()=>fy,v=>fy=v);
-chips(document.getElementById("f-type"),types,()=>ft,v=>ft=v);
-function renderWork(){
-  document.querySelectorAll("#f-year .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===fy));
-  document.querySelectorAll("#f-type .chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===ft));
-  const list=document.getElementById("worklist");list.innerHTML="";let any=false;
-  years.filter(y=>fy==="all"||String(y)===fy).forEach(y=>{
-    const items=WORKS.map((w,i)=>[w,i]).filter(([w])=>w.y===y&&(ft==="all"||w.type===ft));if(!items.length)return;any=true;
-    const h=document.createElement("div");h.className="yearhead";h.innerHTML=`<span>${y}</span><small class="num">${items.length} project${items.length>1?"s":""}</small>`;list.append(h);
-    items.forEach(([w,i])=>list.append(card(w,i)));
-  });
-  if(!any){const p=document.createElement("p");p.className="empty";p.textContent="No projects match these filters. Try All.";list.append(p)}
-}
-function render(){const f=document.getElementById("featured");f.innerHTML="";WORKS.slice(0,4).forEach((w,i)=>f.append(card(w,i)));renderWork();drawSMI()}
-
-
-/* case study viewer */
-const lb=document.getElementById("lb"),cc=document.getElementById("c-canvas"),cvid=document.getElementById("c-video"),cemb=document.getElementById("c-embed"),cbar=document.getElementById("c-vbar");
-let cur=0,lastFocus=null;
-function stopVid(){cvid.pause();cvid.removeAttribute("src");cvid.load();cemb.innerHTML=""}
-function openLB(i){cur=(i+WORKS.length)%WORKS.length;const w=WORKS[cur];stopVid();
-  const isVid=w.k==="motion",hasSrc=isVid&&w.src,emb=isVid&&EMBEDS&&embedURL(w),link=isVid&&videoLink(w);
-  cc.hidden=!!(hasSrc||emb);cvid.hidden=!hasSrc;cemb.hidden=!emb;cbar.hidden=!isVid||!!hasSrc||!!emb;
-  if(hasSrc)cvid.src=w.src;else if(emb)cemb.innerHTML=`<iframe src="${emb}" title="${w.t}" allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe>`;else sizeCanvas(cc,w,cur,1600);
-  if(isVid&&!hasSrc&&!emb)cbar.innerHTML=link?`<a class="btn solid" href="${link.href}" target="_blank" rel="noopener">▶ Watch on ${link.site}</a><span class="note">Plays right here once the site is on your own domain.</span>`:`<span class="note">Add a YouTube or Vimeo link for this project.</span>`;
-  document.getElementById("c-kick").textContent=`${w.type} · ${w.y}`;
-  document.getElementById("c-title").textContent=w.t;
-  document.getElementById("c-sum").textContent=w.q;
-  const rep=document.getElementById("c-report");
-  if(w.body){rep.innerHTML=document.getElementById(w.body).innerHTML;rep.hidden=false;drawSMIReport(rep);drawSMI()}else{rep.innerHTML="";rep.hidden=true}
-  document.getElementById("c-steps").innerHTML=[["Question",w.q],["Data",w.data],["Design",w.design],["Result",w.result]].map(([k,v])=>`<div><span class="kicker">${k}</span><p>${v}</p></div>`).join("");
-  document.getElementById("c-meta").innerHTML=`<dt>Client</dt><dd>${w.client}</dd><dt>Type</dt><dd>${w.type}</dd><dt>Year</dt><dd class="num">${w.y}</dd><dt>Tools</dt><dd>${w.tools}</dd><dt>Scope</dt><dd class="num">${w.stat}</dd>`;
-  if(lb.hidden){lastFocus=document.activeElement;lb.hidden=false;document.body.style.overflow="hidden";document.getElementById("close").focus()}
-  lb.scrollTop=0}
-function closeLB(){stopVid();lb.hidden=true;document.body.style.overflow="";lastFocus&&lastFocus.focus()}
-document.addEventListener("click",e=>{const t=e.target.closest("[data-open]");if(t)openLB(+t.dataset.open)});
-document.getElementById("close").onclick=closeLB;
-document.getElementById("prev").onclick=()=>openLB(cur-1);
-document.getElementById("next").onclick=()=>openLB(cur+1);
-document.addEventListener("keydown",e=>{if(lb.hidden)return;if(e.key==="Escape")closeLB();if(e.key==="ArrowLeft")openLB(cur-1);if(e.key==="ArrowRight")openLB(cur+1)});
-
-/* contact */
-document.getElementById("copy").onclick=async()=>{const b=document.getElementById("copy"),a=document.getElementById("addr");
-  try{await navigator.clipboard.writeText(a.textContent);b.textContent="Copied"}catch{const r=document.createRange();r.selectNodeContents(a);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Selected"}
-  setTimeout(()=>b.textContent="Copy",1600)};
-/* email links: change EMAIL once and every link updates */
-const EMAIL=document.getElementById("addr").textContent.trim();
-const MAIL=[
-  {t:"Country or market research",d:"Conditions in a country, region or market you're considering: institutions, trade, people, health and environment.",s:"Country or market research",b:"Hi Kofi,\n\nWe're looking at "},
-  {t:"Background research for a case or policy",d:"Data, records and published research to support a legal matter, policy brief or advocacy project.",s:"Background research",b:"Hi Kofi,\n\nWe're working on a matter involving "},
-  {t:"Data and dashboards",d:"Building a dataset, an indicator, or a dashboard that stays current.",s:"Data and dashboards",b:"Hi Kofi,\n\nWe'd like help with "},
-  {t:"Research for a film or series",d:"Background research, data, images or sound for a documentary, film, series or long-form project.",s:"Research for a film or series",b:"Hi Kofi,\n\nWe're working on a project about "},
-  {t:"Just saying hi",d:"Questions, collaborations, or something worth reading.",s:"Hello",b:"Hi Kofi,\n\n"}
-];
-document.getElementById("mailopts").innerHTML=MAIL.map(o=>{
-  const href=`mailto:${EMAIL}?subject=${encodeURIComponent(o.s)}&body=${encodeURIComponent(o.b)}`;
-  return `<a class="mo" href="${href}"><b>${o.t}</b><p>${o.d}</p><span class="subj">Subject: ${o.s}</span><span class="go">Email →</span></a>`}).join("");
-
-/* routing */
-const VIEWS=["home","dashboard","work","about","contact"];
-function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):"home";
-  VIEWS.forEach(n=>document.getElementById("v-"+n).hidden=n!==v);
-  document.querySelectorAll("nav a").forEach(a=>{if(a.getAttribute("href")==="#"+v)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
-  if(!lb.hidden)closeLB();window.scrollTo(0,0)}
-addEventListener("hashchange",route);route();
-
-render();
-loadDB();
-if(document.fonts&&document.fonts.load)document.fonts.load('800 40px "Schibsted Grotesk"').then(render).catch(()=>{});
-/* redraw the hero chart when the theme changes so its colors follow */
-try{matchMedia("(prefers-color-scheme: dark)").addEventListener("change",drawSMI)}catch(e){}
-try{new MutationObserver(drawSMI).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]})}catch(e){}
+/* ---------- two views: USCIS caseload (follows the selector) and asylum & global context ---------- */
+let view="uscis";
+function setView(v){view=v;
+  $("view-uscis").hidden=v!=="uscis";$("view-global").hidden=v!=="global";$("scope-row").hidden=v!=="uscis";
+  document.querySelectorAll("[data-nav]").forEach(n=>n.hidden=n.dataset.nav!==v);
+  document.querySelectorAll("[data-view-link]").forEach(a=>a.dataset.viewLink===v?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"))}
+function route(){const id=location.hash.slice(1),el=id&&document.getElementById(id);
+  if(el&&id!=="notes")setView($("view-global").contains(el)?"global":"uscis");
+  if(el)requestAnimationFrame(()=>el.scrollIntoView())}
+window.addEventListener("hashchange",route);
+route();
+fetch("data/uscis_dashboard.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{
+  D=d;buildScope();
+  $("asof").textContent=`FY${d.meta.first_fy}–FY${d.meta.latest_fy} · data as of ${d.meta.as_of}`;
+  $("src-line").innerHTML=`<b>Source:</b> ${esc(d.meta.source)}. File: ${esc(d.meta.raw_file)}.`;
+  $("foot-src").textContent=`Source: USCIS, data as of ${d.meta.as_of}.`;
+  drawAll();drawCitizenship();loadGlobal();
+}).catch(()=>{$("main").innerHTML=`<p class="msg">The data file couldn't be loaded. If you opened this page straight from your computer, view it on the live site instead, or run a local server (python3 -m http.server) in the project folder.</p>`});
 </script>
-
 </body>
 </html>
