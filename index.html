@@ -263,6 +263,7 @@ a.piece{text-decoration:none}
 .rp-table td{padding:12px 12px 12px 0;border-bottom:1px solid var(--rule);vertical-align:top}
 .rp-table td:first-child{font-family:var(--display);font-weight:650;width:30%}
 .rp-fig{margin:0;background:var(--sheet);border:1px solid var(--rule);padding:18px;display:flex;flex-direction:column;gap:10px}
+.smi-hc-controls{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 4px}
 .rp-fig-title{font-family:var(--display);font-weight:750;font-size:18px;line-height:1.25}
 .rp-fig svg{display:block;width:100%;height:auto}
 .rp-fig svg text{font-family:var(--display)}
@@ -691,12 +692,36 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
   </section>
 
   <section>
+    <h3>6. Basic needs cost more than the typical single mother has, in every state</h3>
+    <p>Childcare and rent are only part of what a family needs. A basic-needs budget for a single mother and one infant adds food, transportation, health care and other necessities (clothing, household goods, a phone), following the method of the Economic Policy Institute's <a href="https://www.epi.org/publication/family-budget-calculator-documentation/" target="_blank" rel="noopener">Family Budget Calculator</a> with public 2022 data for every county. On the other side of the ledger, her income is counted after taxes and after the earned income and child tax credits, which add money for most single mothers.</p>
+    <p>In the typical state the budget comes to about $50,500 a year, against about $36,200 of income after taxes and credits: basic needs cost 139% of what the typical single mother has. The budget is higher than her income in all 45 places with data, from 117% in North Dakota to 193% in the District of Columbia.</p>
+    <p>Childcare is the largest single reason. Without it, the budget falls to about $38,400, but it still exceeds income in 38 of the 45 places. Only in Alaska, Iowa, Kansas, Minnesota, Nebraska, North Dakota and Wisconsin does the typical single mother's income cover basic needs without childcare, and even there many families fall short: 45% of single-mother families in Minnesota and 42% in Wisconsin.</p>
+    <p>The budget describes a mother with an infant, while the income is the median for all single mothers with children under 18, most of whom have older children. Mothers of infants are likely to earn less than that median, so the shortfall is more likely understated than overstated; the version without childcare is the fairer comparison for mothers of older children.</p>
+    <figure class="rp-fig">
+      <p class="rp-fig-title">Basic needs cost more than the typical single mother's income after taxes and credits in every state, and in most states even without childcare</p>
+      <svg class="smi-budget" viewBox="0 0 640 1000" role="img" aria-label="Dot chart of the basic-needs budget as a share of income after taxes and credits, with and without childcare, by state"></svg>
+      <figcaption>Basic-needs budget for a single mother and one infant, with infant center care (dark) and without childcare (light), as a share of median single-mother income after federal and state taxes and credits, 2022. Counties are weighted by their number of single-mother families. States in lighter type are those where the typical single mother's income covers basic needs without childcare. The six states without 2022 childcare prices are not shown.</figcaption>
+    </figure>
+    <h4>Health care: what public coverage is worth</h4>
+    <p>Health care is the budget item that depends most on state and federal policy. Bought at full price on the ACA marketplace, coverage for a mother and an infant costs about $9,600 a year in the typical state, premiums plus out-of-pocket costs. Under the rules in place in 2022, with the infant on Medicaid or CHIP, the mother on Medicaid or a marketplace plan with a tax credit, it costs about $2,490. The savings are largest where premiums are highest: about $14,000 in West Virginia and $13,000 in Wyoming.</p>
+    <p>Where states had not expanded Medicaid, some mothers get neither. A mother earning above her state's Medicaid limit for parents but below the poverty line qualifies for no tax credit either. In 2022 that was the situation of the typical single mother in 36 counties, all in states that had not expanded Medicaid, led by Georgia (10 counties) and Texas (7). Postpartum coverage and the pandemic rule that kept people enrolled through March 2023 closed much of that gap for mothers of infants.</p>
+    <p>The tax credits in these scenarios are the larger ones the American Rescue Plan created, which expired at the end of 2025. From 2026 a family is again expected to pay up to almost 10% of its income for a benchmark plan, and above 400% of the poverty line it gets no credit at all. <a href="https://www.pbs.org/video/cost-of-care-1776459844/" target="_blank" rel="noopener">PBS NewsHour</a> reported in April 2026 on families cutting back to keep their coverage after the larger credits ended.</p>
+    <div class="smi-hc-controls" role="group" aria-label="Health care scenario"></div>
+    <figure class="rp-fig">
+      <p class="rp-fig-title smi-hc-title"></p>
+      <svg class="smi-health" viewBox="0 0 640 1000" role="img" aria-label="Bar chart of annual health care cost for a single mother and one infant by state under the selected coverage scenario"></svg>
+      <figcaption class="smi-hc-cap"></figcaption>
+    </figure>
+  </section>
+
+  <section>
     <h3>What these numbers do and don't show</h3>
     <ul>
       <li><b>They describe a typical situation.</b> Each figure compares a median price with a median income. Many single mothers pay less through relatives, home-based care, subsidies or informal arrangements, and some pay more.</li>
       <li><b>They focus on the most expensive care.</b> Infant center care is the highest-priced option. Care for older children and home-based care cost less, and later versions of the index include them.</li>
       <li><b>They are state summaries of county data.</b> Burden can vary widely within a state, and the county results show where.</li>
       <li><b>Fair Market Rent is not what every family pays.</b> It is HUD's estimate of what a household moving now would pay for a standard 2-bedroom unit. Families who have stayed put, share housing, live with relatives or receive housing assistance often pay less.</li>
+      <li><b>The budget is for one family.</b> A mother with one infant, renting a 2-bedroom home, paying for full-time center care, owning one car and buying her own coverage when she has no Medicaid. Families with older or more children, help from relatives, or employer coverage face different costs; a budget blended across family types is planned.</li>
       <li><b>Correlations across states are descriptive.</b> With 45 places, they show patterns worth explaining, not causes.</li>
     </ul>
   </section>
@@ -708,6 +733,7 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
     <p><b>Minimum wage.</b> Each state's 2022 minimum wage from the US Department of Labor via FRED, or the federal $7.25 where a state has no minimum or a lower one.</p>
     <p><b>Reliability.</b> Counties were flagged as low reliability when the coefficient of variation of the income or poverty estimate exceeded 40% (for poverty rates under 10%, measured against 10% so that small rates are not penalized for being small), income was missing, or fewer than 50 single-mother families with children were counted. Those counties were excluded. State figures combine the remaining 2,349 counties, weighting each county by its number of single-mother families with children.</p>
     <p><b>Housing.</b> HUD's FY2022 Fair Market Rent for a 2-bedroom unit (the 40th percentile rent a mover would pay for a standard unit), multiplied by 12. The housing wage is the hourly pay needed for that rent to take no more than 30% of full-time, full-year earnings, the definition the National Low Income Housing Coalition uses in <a href="https://nlihc.org/oor/about" target="_blank" rel="noopener"><i>Out of Reach</i></a>. As a check, the same measures were also calculated with HUD's FY2022 Small Area Fair Market Rents, averaged from ZIP codes to each metro county and weighted by single-mother renter households.</p>
+    <p><b>Basic-needs budget.</b> For a single mother aged 30 and one infant in each county, 2022: HUD 2-bedroom Fair Market Rent; infant center care; the USDA Low-Cost Food Plan (June 2022) scaled by BEA's price level for goods; one car under the IRS 2022 transportation standards; other necessities at 32.9% of food and rent, from the Consumer Expenditure Survey; and health care as below. Taxes and credits were calculated with NBER's TAXSIM at the median income. Health care uses KFF's 2022 state benchmark marketplace premiums scaled by age, Medical Expenditure Panel Survey 2022 out-of-pocket costs, Medicaid and CHIP limits from KFF and MACPAC, the 2022 marketplace tax credit, and postpartum extensions from KFF's tracker. Puerto Rico, which has no marketplace or comparable price data, is not included.</p>
     <p><b>Connecticut.</b> In 2022 Connecticut replaced its counties with nine planning regions. Childcare prices and rents, still reported for the old counties or for towns, were moved to the planning regions through each town, weighted by 2022 town population.</p>
     <p><b>Missing states.</b> Arkansas, Indiana, Missouri, New Mexico, Pennsylvania and Vermont had no 2022 childcare prices; a later version will use each state's most recent year. Their rent figures are in the data but not in the combined measure.</p>
     <p class="rp-note">Code and full documentation are on GitHub.</p>
@@ -716,7 +742,7 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
 
   <section>
     <h3>What's next</h3>
-    <p>The next versions of the index add a full cost-of-living measure, and state policies such as paid family leave and state tax credits, then combine them into a single score with published weights.</p>
+    <p>The next versions of the index blend the basic-needs budget across family types (younger and older children, using the Census counts of single-mother families by their children's ages), calculate the wage needed to cover it, and add state policies such as paid family leave and state tax credits, then combine them into a single score with published weights.</p>
   </section>
 </template>
 
@@ -749,9 +775,12 @@ const MEASURES=[
    note:"Share of single-mother families with related children under 18 below the poverty line."},
   {key:"Min. wage",i:2,label:"Effective minimum wage",fmt:usd,rankWord:"highest wage",
    title:()=>`${TILES.filter(t=>t.v[2]===7.25).length} states pay only the $7.25 federal minimum wage`,
-   note:"The state minimum wage in 2022, or the federal $7.25 where a state has none or a lower one. City and county minimums are not included."}
+   note:"The state minimum wage in 2022, or the federal $7.25 where a state has none or a lower one. City and county minimums are not included."},
+  {key:"Health care",i:6,label:"Health care, share of income after taxes",fmt:v=>(v*100).toFixed(1)+"%",rankWord:"highest share",
+   title:()=>{const r=TILES.filter(t=>t.v[6]!=null).sort((a,b)=>a.v[6]-b.v[6]),f=v=>(v*100).toFixed(1)+"%",nm=t=>t.a==="DC"?"the District of Columbia":t.n,lo=r[0],hi=r[r.length-1];return `Under 2022 rules, health care for a mother and an infant takes from ${f(lo.v[6])} of income in ${nm(lo)} to ${f(hi.v[6])} in ${nm(hi)}`},
+   note:"Premiums plus out-of-pocket costs for a single mother and an infant, as a share of median single-mother income after taxes and credits, under 2022 rules: Medicaid or CHIP where eligible, otherwise a marketplace plan with the tax credit. Where the mother falls in the coverage gap, the full premium is counted. A low share does not mean better health care policy: it often means lower income, since mothers with less income qualify for Medicaid. The report compares five coverage scenarios."}
 ];
-/* t.v keeps the report's order: [childcare, poverty, minimum wage, rent, childcare + rent, housing wage] */
+/* t.v keeps the report's order: [childcare, poverty, minimum wage, rent, childcare + rent, housing wage, health care (set from BUDGET below)] */
 TILES.forEach(t=>{const d=SMI_DATA[t.a]||[null,null,null,0,0];t.v=[d[0],d[1],d[2],d[5]??null,d[6]??null,d[7]??null];t.counties=d[3];t.fams=d[4];t.rent=d[5]??null;t.ccrent=d[6]??null;t.hwage=d[7]??null});
 let smiM=0,smiSel="OH";
 const valOf=(t,m=smiM)=>t.v[MEASURES[m].i];
@@ -775,6 +804,7 @@ function drawSMI(){
   const ord=n=>n+(["th","st","nd","rd"][(n%100-20)%10]||["th","st","nd","rd"][n%100]||"th");
   document.getElementById("smi-detail").innerHTML=`<b>${t.n}</b><span class="big">${v==null?"–":M.fmt(v)}</span>`+
     `<span class="kicker num">${v==null?"No 2022 data":ord(rank)+" "+M.rankWord+" of "+ranked.length}</span>`+
+    (M.i===6&&t.hcd!=null?`<span class="kicker num" style="text-transform:none">$${Math.round(t.hcd).toLocaleString("en-US")} a year</span>`:"")+
     MEASURES.map((m,i)=>{const mv=valOf(t,i),mx=Math.max(...TILES.map(x=>valOf(x,i)).filter(x=>x!=null));
       return `<div class="comp${i===smiM?" on":""}"><span>${m.key}</span><div class="track"><div class="fill" style="width:${mv==null?0:mv/mx*100}%"></div></div><span class="num">${mv==null?"–":m.fmt(mv)}</span></div>`}).join("")+
     `<span class="kicker num" style="text-transform:none">${t.fams?t.fams.toLocaleString("en-US")+" single-mother families":""}</span>`;
@@ -831,6 +861,64 @@ function drawSMIReport(root){
   const tb=root.querySelector(".smi-double");
   if(tb)tb.innerHTML=rows.filter(r=>r.cc>mc&&r.pv>mp).sort((a,b)=>b.cc-a.cc)
     .map(r=>`<tr><td>${r.n}</td><td class="num">${pct(r.cc)}</td><td class="num">${pct(r.pv)}</td><td class="num">$${r.mw.toFixed(2)}</td></tr>`).join("");
+}
+/* ---------- Basic-needs budget (04_build_budget.R): state results, 2022 ----------
+   [budget with infant care, budget without childcare, income after taxes and credits,
+    health: sticker, tax credits only, standard 2022 rules, postpartum, continuous coverage,
+    counties where the typical mother is in the coverage gap, Medicaid expansion in 2022,
+    share of single-mother families short, the same without childcare,
+    budget as a share of income after taxes and credits, the same without childcare] */
+const BUDGET={"DC":[72560,47080,37573,8573,2984,231,231,231,0,1,1.0,1.0,1.931,1.276],"MA":[73572,50962,39448,8609,3510,3254,2574,2574,0,1,1.0,0.981,1.877,1.32],"HI":[70347,53547,38256,10304,2769,2491,2251,2251,0,1,1.0,1.0,1.839,1.427],"NY":[65882,50626,38063,12231,3045,2765,2765,1554,0,1,1.0,0.946,1.757,1.376],"CA":[70589,51859,40503,9109,3471,3258,2830,2830,0,1,1.0,0.989,1.744,1.303],"OR":[59623,43184,35295,9590,2892,2590,2039,2039,0,1,1.0,0.993,1.687,1.247],"NJ":[63218,47359,39649,9233,3377,3091,2394,2394,0,1,1.0,0.913,1.621,1.237],"CT":[61636,43448,38386,12034,3147,2881,503,503,0,1,1.0,0.959,1.613,1.157],"WA":[64794,46156,41234,8734,3624,3345,2986,2986,0,1,0.995,0.975,1.568,1.136],"CO":[63983,45048,41513,8056,3871,3665,3665,3493,0,1,1.0,0.847,1.558,1.117],"IL":[53210,38681,34777,9126,2702,2396,1036,1036,0,1,0.998,0.873,1.528,1.134],"FL":[53505,41859,35809,9804,2625,2397,1661,1661,3,0,1.0,0.961,1.496,1.195],"RI":[55861,40669,37891,8110,3015,2770,2770,2770,0,1,1.0,0.883,1.487,1.103],"WV":[39539,30936,27846,15085,2416,1068,369,369,0,1,0.995,0.911,1.443,1.149],"AZ":[52870,39692,37049,8627,2911,2828,2828,2694,0,1,0.999,0.999,1.429,1.094],"OH":[46385,32404,32888,8359,2252,1894,598,598,0,1,0.976,0.745,1.429,1.021],"LA":[40413,32628,28916,11321,2037,1269,1269,1269,0,1,1.0,0.953,1.416,1.17],"MD":[62901,46241,45164,7521,4621,4451,3818,3818,0,1,1.0,0.613,1.41,1.055],"NC":[46055,34745,32849,10661,2441,2168,1139,1139,2,0,1.0,0.899,1.409,1.09],"NV":[53685,39892,38268,8502,3002,2991,2991,2991,0,1,0.977,0.971,1.406,1.063],"MN":[55736,38715,39889,7503,3466,3199,1118,1118,0,1,0.999,0.452,1.402,0.992],"NH":[58929,43596,42203,7182,3787,3508,3508,3471,0,1,1.0,0.914,1.399,1.05],"OK":[43295,32251,31435,10554,2231,1676,1676,1676,0,1,1.0,0.765,1.39,1.059],"ME":[50533,38442,36346,9287,2735,2487,1451,1451,0,1,1.0,0.769,1.39,1.077],"DE":[50981,38603,36594,11446,2888,2769,2769,1916,0,1,1.0,1.0,1.389,1.073],"VA":[54195,40995,40101,9697,3935,3633,3603,3603,0,1,0.988,0.596,1.382,1.066],"MS":[38788,31896,28836,9662,2382,1952,1952,612,5,0,0.995,0.798,1.379,1.156],"AL":[39222,32149,28976,12320,2065,1747,1747,1206,2,0,0.969,0.922,1.376,1.153],"KY":[40780,32133,30610,8573,2569,1690,661,661,0,1,0.993,0.809,1.372,1.105],"MT":[45557,34010,33776,10286,2521,2177,2177,1948,0,1,1.0,0.813,1.371,1.044],"SC":[43982,34442,32283,9590,2094,1831,401,401,0,0,1.0,0.895,1.364,1.095],"TX":[47065,38117,35088,9233,2615,2404,2404,1239,7,0,0.998,0.837,1.36,1.125],"AK":[56231,39239,41288,14372,2732,2469,2469,908,0,1,1.0,0.055,1.357,0.965],"GA":[46151,37455,34736,8698,2907,2627,1140,1140,10,0,0.97,0.817,1.351,1.12],"WI":[48034,34282,36124,9323,2822,2556,2556,439,0,0,1.0,0.419,1.34,0.975],"MI":[43418,34829,32903,7735,2348,2082,1150,1150,0,1,1.0,0.771,1.33,1.093],"TN":[44196,34130,33530,9608,2372,2078,703,703,1,0,1.0,0.688,1.329,1.049],"UT":[50893,39123,39378,9804,3488,3395,3395,3395,0,1,0.987,0.401,1.305,1.018],"WY":[42053,33259,34026,15264,2648,2232,2232,1998,1,0,1.0,0.114,1.251,1.01],"ID":[44401,35699,36222,9894,3038,2657,2657,2657,0,1,0.995,0.595,1.25,1.026],"NE":[45092,33443,36554,12284,2810,2663,2663,2391,0,1,0.992,0.111,1.239,0.938],"SD":[41256,32996,34643,12391,3134,2695,2695,2259,4,0,0.934,0.359,1.239,1.014],"IA":[41088,32403,34620,10625,2641,2242,2242,231,0,1,0.977,0.35,1.198,0.964],"KS":[41228,33031,35232,9697,2723,2477,2080,2080,1,0,0.937,0.258,1.182,0.969],"ND":[44691,33464,38706,10536,3119,3102,3102,3079,0,1,0.921,0.038,1.166,0.889],"AR":[null,null,30544,8573,2296,1767,1767,711,0,1,null,null,null,null],"IN":[null,null,32628,8770,2396,2074,823,823,0,1,null,null,null,null],"MO":[null,null,33923,9555,2640,2241,2241,1470,0,1,null,null,null,null],"NM":[null,null,32148,8609,2272,1726,465,465,0,1,null,null,null,null],"PA":[null,null,33656,8627,2576,2281,953,953,0,1,null,null,null,null],"VT":[null,null,35976,15032,2853,2575,2575,1808,0,1,null,null,null,null]};
+TILES.forEach(t=>{const b=BUDGET[t.a];t.hcd=b?b[5]:null;t.v[6]=b?b[5]/b[2]:null});
+const HC_SCEN=[
+  {k:3,l:"Sticker price",d:"No public help: the benchmark silver marketplace plan for mother and infant at full price, plus out-of-pocket costs."},
+  {k:4,l:"Tax credits only",d:"Marketplace coverage with the 2022 premium tax credit, and no Medicaid or CHIP."},
+  {k:5,l:"2022 rules",d:"The infant on Medicaid or CHIP where eligible; the mother on Medicaid under her state's limit for parents, otherwise on the marketplace with a tax credit. Below the poverty line in a state that had not expanded Medicaid, she is in the coverage gap and the cost shown is the full premium."},
+  {k:6,l:"Postpartum coverage",d:"2022 rules, plus 12-month postpartum Medicaid up to the state's pregnancy limit in the 27 places that had it in 2022."},
+  {k:7,l:"Continuous coverage",d:"2022 rules, but a mother covered by Medicaid during pregnancy keeps it all year, as under the pandemic rule that ran until March 2023."}];
+function drawBudget(root){
+  const txt=(x,y,t,o={})=>`<text x="${x}" y="${y}" text-anchor="${o.anchor||"start"}" font-size="${o.size||12}" font-weight="${o.weight||400}" style="fill:var(${o.color||"--ink-2"})">${t}</text>`;
+  const name=a=>(TILES.find(t=>t.a===a)||{n:a}).n,pct=v=>Math.round(v*100)+"%",usd=v=>"$"+Math.round(v).toLocaleString("en-US");
+  const bs=root.querySelector(".smi-budget");
+  if(bs){const rows=Object.entries(BUDGET).filter(([,v])=>v[12]!=null).map(([a,v])=>({a,n:name(a),w:v[12],wo:v[13]})).sort((a,b)=>b.w-a.w);
+    const X0=150,X1=585,lo=.8,hi=2,sx=v=>X0+(Math.max(lo,v)-lo)/(hi-lo)*(X1-X0),rh=20.5,top=44,H=top+rows.length*rh+10;
+    bs.setAttribute("viewBox",`0 0 640 ${H}`);
+    let h=`<circle cx="${X0+4}" cy="10" r="5" style="fill:var(--accent)"/>`+txt(X0+14,14,"With infant care",{size:11.5,color:"--accent",weight:700})+
+          `<circle cx="${X0+134}" cy="10" r="5" style="fill:var(--muted-bar)"/>`+txt(X0+144,14,"Without childcare",{size:11.5,weight:700});
+    [1,1.5,2].forEach(v=>{h+=`<line x1="${sx(v)}" x2="${sx(v)}" y1="${top-8}" y2="${H-10}" stroke="var(${v===1?"--ink":"--rule"})" ${v===1?'stroke-dasharray="3 3"':""}/>`+txt(sx(v),top-12,v===1?"100% of income":pct(v),{anchor:"middle",size:11})});
+    rows.forEach((r,i)=>{const y=top+i*rh+10;
+      h+=txt(X0-8,y+4,r.n,{anchor:"end",size:12,color:r.wo>1?"--ink":"--ink-2",weight:r.wo>1?650:400})+
+         `<line x1="${sx(r.wo)}" x2="${sx(r.w)}" y1="${y}" y2="${y}" stroke="var(--muted-bar)" stroke-width="2"/>`+
+         `<circle cx="${sx(r.wo)}" cy="${y}" r="5" style="fill:var(--muted-bar)"><title>${r.n}: ${pct(r.wo)} without childcare</title></circle>`+
+         `<circle cx="${sx(r.w)}" cy="${y}" r="5.5" style="fill:var(--accent)"><title>${r.n}: ${pct(r.w)} with infant care</title></circle>`+
+         txt(sx(r.w)+9,y+4,pct(r.w),{size:11.5,color:"--accent",weight:700})});
+    bs.innerHTML=h}
+
+  const hs=root.querySelector(".smi-health"),ctl=root.querySelector(".smi-hc-controls");
+  if(!hs||!ctl)return;
+  const drawHealth=si=>{const S=HC_SCEN[si];
+    const rows=Object.entries(BUDGET).filter(([,v])=>v[S.k]!=null).map(([a,v])=>({a,n:name(a),v:v[S.k],st:v[3],gap:v[8],exp:v[9]})).sort((a,b)=>b.v-a.v);
+    const vals=rows.map(r=>r.v).sort((a,b)=>a-b),m=vals.length/2,med=vals.length%2?vals[Math.floor(m)]:(vals[m-1]+vals[m])/2;
+    const X0=150,X1=560,max=16000,sx=v=>X0+v/max*(X1-X0),rh=19,top=40,H=top+rows.length*rh+8;
+    hs.setAttribute("viewBox",`0 0 640 ${H}`);
+    let h=`<rect x="${X0}" y="6" width="12" height="10" style="fill:var(--rule)"/>`+txt(X0+18,15,"Sticker price",{size:11.5,weight:700})+
+          `<rect x="${X0+120}" y="6" width="12" height="10" style="fill:var(--accent)"/>`+txt(X0+138,15,S.l,{size:11.5,color:"--accent",weight:700})+
+          txt(620,15,"* not expanded in 2022",{size:11,anchor:"end"});
+    [0,5000,10000,15000].forEach(v=>{h+=`<line x1="${sx(v)}" x2="${sx(v)}" y1="${top-6}" y2="${H-6}" stroke="var(--rule)"/>`+txt(sx(v),top-10,v?"$"+v/1000+"k":"$0",{anchor:"middle",size:11})});
+    rows.forEach((r,i)=>{const y=top+i*rh;
+      h+=txt(X0-8,y+13,r.n+(r.exp?"":"*"),{anchor:"end",size:11.5,color:r.exp?"--ink-2":"--ink",weight:r.exp?400:650})+
+         `<rect x="${X0}" y="${y+3}" width="${sx(r.st)-X0}" height="${rh-6}" style="fill:var(--rule)"><title>${r.n}: sticker price ${usd(r.st)}</title></rect>`+
+         `<rect x="${X0}" y="${y+5}" width="${Math.max(1,sx(r.v)-X0)}" height="${rh-10}" style="fill:var(--accent)"><title>${r.n}: ${usd(r.v)}${si===2&&r.gap?`; coverage gap in ${r.gap} counties`:""}</title></rect>`+
+         txt(Math.max(sx(r.v),sx(r.st))+6,y+13,usd(r.v)+(si===2&&r.gap?` · gap: ${r.gap}`:""),{size:11,color:"--ink-2"})});
+    hs.innerHTML=h;
+    root.querySelector(".smi-hc-title").textContent=`${S.l}: health care for a mother and an infant costs ${usd(med)} a year in the typical state`;
+    root.querySelector(".smi-hc-cap").textContent=`${S.d} Annual premiums plus out-of-pocket costs at the median single-mother income, 2022; the grey bar is the sticker price.${si===2?" \"Gap\" is the number of counties where the typical single mother is in the coverage gap.":""} States marked * had not expanded Medicaid in 2022. Counties are weighted by their number of single-mother families.`;
+  };
+  if(!ctl.dataset.ready){ctl.dataset.ready="1";
+    ctl.innerHTML=HC_SCEN.map((s,i)=>`<button type="button" class="chip" data-i="${i}" aria-pressed="${i===2}">${s.l}</button>`).join("");
+    ctl.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+      ctl.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));drawHealth(+b.dataset.i)})}
+  drawHealth(+(ctl.querySelector('[aria-pressed="true"]')?.dataset.i??2));
 }
 /* ---------- Country Conditions dashboard: reads data/country_conditions.json (built by pipeline/build_country_conditions.py) ---------- */
 let DB=null,DB_ERR=null;
@@ -1273,7 +1361,7 @@ function openProject(i){const w=WORKS[i];stopVid();
   document.getElementById("c-title").textContent=w.t;
   document.getElementById("c-sum").textContent=w.q;
   const rep=document.getElementById("c-report"),bodies=[].concat(w.body||[]);
-  if(bodies.length){rep.innerHTML=bodies.map(id=>document.getElementById(id).innerHTML).join("");rep.hidden=false;drawSMIReport(rep);drawSMI()}else{rep.innerHTML="";rep.hidden=true}
+  if(bodies.length){rep.innerHTML=bodies.map(id=>document.getElementById(id).innerHTML).join("");rep.hidden=false;drawSMIReport(rep);drawBudget(rep);drawSMI()}else{rep.innerHTML="";rep.hidden=true}
   document.getElementById("c-steps").innerHTML=[["Question",w.q],["Data",w.data],["Design",w.design],["Result",w.result]].map(([k,v])=>`<div><span class="kicker">${k}</span><p>${v}</p></div>`).join("");
   document.getElementById("c-meta").innerHTML=`<dt>Type</dt><dd>${w.type}</dd><dt>Year</dt><dd class="num">${w.y}</dd><dt>Tools</dt><dd>${w.tools}</dd><dt>Scope</dt><dd class="num">${w.stat}</dd>`;
   const pages=WORKS.filter(x=>!x.noPage),pi=pages.indexOf(w),prev=pages[(pi-1+pages.length)%pages.length],next=pages[(pi+1)%pages.length];
