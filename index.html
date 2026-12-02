@@ -911,7 +911,7 @@ function drawBudget(root){
     const vals=rows.map(r=>r.v).sort((a,b)=>a-b),m=vals.length/2,med=vals.length%2?vals[Math.floor(m)]:(vals[m-1]+vals[m])/2;
     const X0=150,X1=560,max=16000,sx=v=>X0+v/max*(X1-X0),rh=19,top=40,H=top+rows.length*rh+8;
     hs.setAttribute("viewBox",`0 0 640 ${H}`);
-    let h=(si===0?`<rect x="${X0}" y="6" width="12" height="10" style="fill:var(--accent)"/>`+txt(X0+18,15,S.l,{size:11.5,color:"--accent",weight:700}):
+    let h=(si===0?`<rect x="${X0}" y="6" width="12" height="10" style="fill:var(--rule)"/>`+txt(X0+18,15,S.l,{size:11.5,weight:700}):
           `<rect x="${X0}" y="6" width="12" height="10" style="fill:var(--rule)"/>`+txt(X0+18,15,"Sticker price",{size:11.5,weight:700})+
           `<rect x="${X0+120}" y="6" width="12" height="10" style="fill:var(--accent)"/>`+txt(X0+138,15,S.l,{size:11.5,color:"--accent",weight:700}))+
           txt(620,15,"* not expanded in 2022",{size:11,anchor:"end"});
@@ -919,8 +919,8 @@ function drawBudget(root){
     rows.forEach((r,i)=>{const y=top+i*rh;
       h+=txt(X0-8,y+13,r.n+(r.exp?"":"*"),{anchor:"end",size:11.5,color:r.exp?"--ink-2":"--ink",weight:r.exp?400:650})+
          `<rect x="${X0}" y="${y+3}" width="${sx(r.st)-X0}" height="${rh-6}" style="fill:var(--rule)"><title>${r.n}: sticker price ${usd(r.st)}</title></rect>`+
-         `<rect x="${X0}" y="${y+5}" width="${Math.max(1,sx(r.v)-X0)}" height="${rh-10}" style="fill:var(--accent)"><title>${r.n}: ${usd(r.v)}${si===2&&r.gap?`; coverage gap in ${r.gap} counties`:""}</title></rect>`+
-         txt(Math.max(sx(r.v),sx(r.st))+6,y+13,usd(r.v)+(si===2&&r.gap?` · gap: ${r.gap}`:""),{size:11,color:"--accent",weight:650})});
+         `<rect x="${X0}" y="${y+5}" width="${Math.max(1,sx(r.v)-X0)}" height="${rh-10}" style="fill:var(${si===0?"--rule":"--accent"})"><title>${r.n}: ${usd(r.v)}${si===2&&r.gap?`; coverage gap in ${r.gap} counties`:""}</title></rect>`+
+         txt(Math.max(sx(r.v),sx(r.st))+6,y+13,usd(r.v)+(si===2&&r.gap?` · gap: ${r.gap}`:""),{size:11,color:si===0?"--ink-2":"--accent",weight:si===0?400:650})});
     hs.innerHTML=h;
     root.querySelector(".smi-hc-title").textContent=`${S.l}: health care for a mother and an infant costs ${usd(med)} a year in the typical state`;
     root.querySelector(".smi-hc-cap").textContent=`${S.d} Annual premiums plus out-of-pocket costs at the median single-mother income, 2022${si===0?".":"; the grey bar is the sticker price."}${si===2?" \"Gap\" is the number of counties where the typical single mother is in the coverage gap.":""} States marked * had not expanded Medicaid in 2022. Counties are weighted by their number of single-mother families.`;
