@@ -3,8 +3,10 @@ build_country_conditions.py
 
 Builds the data file behind the Country Conditions Dashboard on ksekyere.github.io.
 
-Pulls annual indicators from the World Bank API (World Development Indicators and
-Worldwide Governance Indicators) for 27 countries, 2000 to the latest year, and writes:
+Pulls annual indicators for 27 countries, 2000 to the latest year, from the World Bank API
+(World Development Indicators and Worldwide Governance Indicators), plus political inclusion
+measures from V-Dem (its official data package on GitHub) and Freedom House (Freedom in the
+World scores, through Our World in Data's copy, whose address does not change), and writes:
 
     data/country_conditions.json      read by the dashboard
     data/country_conditions_long.csv  the same data in tidy (long) form, for analysis
@@ -18,12 +20,20 @@ Run from the repository root:
     pip install -r pipeline/requirements.txt
     python pipeline/build_country_conditions.py
 
-No API key is needed. The script is safe to rerun: it rebuilds both files from scratch.
+No API key is needed. The script is safe to rerun: it rebuilds both files from scratch. If a
+source cannot be reached, the indicator keeps its values from the previous data file (marked as
+not refreshed) instead of disappearing from the dashboard.
+
+Data licenses: World Bank, CC BY 4.0; V-Dem, CC BY-SA 4.0 (the V-Dem values in the output are
+shared under the same license); Freedom House, free for personal, academic and nonprofit use,
+commercial use needs Freedom House's permission. See NOTICE.
 """
 
 from __future__ import annotations
 
+import io
 import json
+import re
 import sys
 import time
 from datetime import date, datetime, timezone
@@ -43,6 +53,11 @@ OUT_CSV = ROOT / "data" / "country_conditions_long.csv"
 SOURCES = ROOT / "data" / "sources"
 IP_REFERENCE = SOURCES / "ip_reference.csv"
 SPECIAL301_YEAR = 2026            # update each April with the new USTR Special 301 Report
+
+# Political inclusion sources outside the World Bank
+VDEM_DATA = "https://raw.githubusercontent.com/vdeminstitute/vdemdata/master/data/vdem.RData"
+VDEM_DESCRIPTION = "https://raw.githubusercontent.com/vdeminstitute/vdemdata/master/DESCRIPTION"
+OWID_CSV = "https://ourworldindata.org/grapher/{slug}.csv?v=1&csvType=full&useColumnShortNames=true"
 
 START_YEAR = 2000
 END_YEAR = date.today().year
@@ -72,6 +87,8 @@ REGIONS = [
 #   scale:     optional; values are divided by this (e.g. 1e9 to show US$ billions)
 #   direction: "up" if higher is generally better, "down" if lower is better,
 #              None if neither (used only for wording on the dashboard, never for scoring)
+#   provider:  optional; "vdem" (column = V-Dem variable) or "fh" (slug = Our World in Data chart
+#              of Freedom House scores, with expected range lo..hi); World Bank if absent
 THEMES = [
     {"id": "governance", "name": "Governance and rule of law", "indicators": [
         {"id": "rule_of_law",  "codes": ["GOV_WGI_RL.EST", "GOV_WGI_RL_EST", "RL.EST"], "source": 3, "search": "Rule of Law", "short": "Rule of law",
@@ -86,6 +103,32 @@ THEMES = [
         {"id": "stability",    "codes": ["GOV_WGI_PV.EST", "GOV_WGI_PV_EST", "PV.EST"], "source": 3, "search": "Political Stability", "short": "Political stability",
          "unit": "score", "decimals": 2, "direction": "up",
          "note": "Political stability and absence of violence; about -2.5 to 2.5."},
+    ]},
+    {"id": "inclusion", "name": "Political inclusion", "indicators": [
+        {"id": "voice",        "codes": ["GOV_WGI_VA.EST", "GOV_WGI_VA_EST", "VA.EST"], "source": 3, "search": "Voice and Accountability", "short": "Voice and accountability",
+         "unit": "score", "decimals": 2, "direction": "up",
+         "note": "How far citizens can take part in choosing their government, with free expression, association and media; estimate from about -2.5 (weak) to 2.5 (strong)."},
+        {"id": "women_parl",   "codes": ["SG.GEN.PARL.ZS"], "source": 2, "short": "Women in parliament",
+         "unit": "% of seats", "decimals": 1, "direction": "up",
+         "note": "Share of seats in the national parliament (lower or single house) held by women, from the Inter-Parliamentary Union."},
+        {"id": "fh_pr",        "provider": "fh", "slug": "political-rights-score-fh", "lo": 0, "hi": 40, "short": "Political rights",
+         "unit": "score", "decimals": 0, "direction": "up",
+         "note": "Freedom House political rights score, from 0 to 40: free and fair elections, political pluralism and participation, and a functioning government. The year is the year rated."},
+        {"id": "fh_cl",        "provider": "fh", "slug": "civil-liberties-score-fh", "lo": 0, "hi": 60, "short": "Civil liberties",
+         "unit": "score", "decimals": 0, "direction": "up",
+         "note": "Freedom House civil liberties score, from 0 to 60: freedom of expression and belief, association, rule of law, and personal autonomy. The year is the year rated."},
+        {"id": "excl_gender",  "provider": "vdem", "column": "v2xpe_exlgender", "short": "Exclusion by gender",
+         "unit": "index", "decimals": 2, "direction": "down",
+         "note": "V-Dem index of how far people are denied public services or a say in public life because of their gender, from 0 (none) to 1 (most). Lower is more inclusive."},
+        {"id": "excl_social",  "provider": "vdem", "column": "v2xpe_exlsocgr", "short": "Exclusion by social group",
+         "unit": "index", "decimals": 2, "direction": "down",
+         "note": "V-Dem index of exclusion based on social group, such as ethnicity, religion, caste, race or language, from 0 (none) to 1 (most). Lower is more inclusive."},
+        {"id": "excl_econ",    "provider": "vdem", "column": "v2xpe_exlecon", "short": "Exclusion by income group",
+         "unit": "index", "decimals": 2, "direction": "down",
+         "note": "V-Dem index of exclusion based on socio-economic group (income, wealth or class), from 0 (none) to 1 (most). Lower is more inclusive."},
+        {"id": "excl_place",   "provider": "vdem", "column": "v2xpe_exlgeo", "short": "Exclusion by urban or rural home",
+         "unit": "index", "decimals": 2, "direction": "down",
+         "note": "V-Dem index of exclusion based on living in an urban or rural area, from 0 (none) to 1 (most). Lower is more inclusive."},
     ]},
     {"id": "trade", "name": "Trade and investment", "indicators": [
         {"id": "fdi",          "codes": ["BX.KLT.DINV.WD.GD.ZS"], "source": 2, "short": "Foreign direct investment",
@@ -235,6 +278,87 @@ def fetch_country_names(countries: list[str]) -> dict[str, str]:
 
 
 # --------------------------------------------------------------------------------------
+# Political inclusion: V-Dem and Freedom House
+# --------------------------------------------------------------------------------------
+
+_VDEM: dict = {}
+
+
+def load_vdem() -> tuple[pd.DataFrame | None, str]:
+    """V-Dem country-year data from V-Dem's own data package on GitHub (downloaded once)."""
+    if "df" in _VDEM:
+        return _VDEM["df"], _VDEM["version"]
+    df, version = None, ""
+    try:
+        import pyreadr   # reads the package's .RData file without R
+        resp = requests.get(VDEM_DATA, timeout=180)
+        resp.raise_for_status()
+        tmp = ROOT / "data" / ".vdem_download.RData"
+        tmp.write_bytes(resp.content)
+        try:
+            frames = pyreadr.read_r(str(tmp))
+        finally:
+            tmp.unlink(missing_ok=True)
+        df = next(iter(frames.values()))
+        df["year"] = pd.to_numeric(df["year"], errors="coerce")
+        desc = requests.get(VDEM_DESCRIPTION, timeout=30).text
+        m = re.search(r"^Version:\s*(\d+)", desc, flags=re.M)
+        version = f"v{m.group(1)}" if m else ""
+    except Exception as err:
+        print(f"  ! could not load V-Dem data: {err}", file=sys.stderr)
+        df = None
+    _VDEM.update(df=df, version=version)
+    return df, version
+
+
+def fetch_vdem(column: str, countries: list[str]) -> tuple[pd.DataFrame, str]:
+    df, version = load_vdem()
+    if df is None or column not in df.columns:
+        if df is not None:
+            print(f"  ! V-Dem has no column {column}", file=sys.stderr)
+        return pd.DataFrame(columns=["iso3", "year", "value"]), version
+    out = df[["country_text_id", "year", column]].rename(
+        columns={"country_text_id": "iso3", column: "value"})
+    out = out[out["iso3"].isin(countries) & out["year"].between(START_YEAR, END_YEAR)].dropna(subset=["value"])
+    out["year"] = out["year"].astype(int)
+    return out, version
+
+
+def fetch_fh(slug: str, lo: float, hi: float, countries: list[str]) -> pd.DataFrame:
+    """Freedom House scores from Our World in Data's copy (columns Entity, Code, Year, value)."""
+    empty = pd.DataFrame(columns=["iso3", "year", "value"])
+    try:
+        resp = requests.get(OWID_CSV.format(slug=slug), timeout=60,
+                            headers={"User-Agent": "country-conditions-pipeline (github.com/ksekyere)"})
+        resp.raise_for_status()
+        raw = pd.read_csv(io.StringIO(resp.text))
+    except Exception as err:
+        print(f"  ! could not download {slug}: {err}", file=sys.stderr)
+        return empty
+    keys = {"entity", "code", "year"}
+    value_cols = [c for c in raw.columns if c.lower() not in keys]
+    if "Code" not in raw.columns or "Year" not in raw.columns or len(value_cols) != 1:
+        print(f"  ! unexpected columns in {slug}: {list(raw.columns)}", file=sys.stderr)
+        return empty
+    out = raw.rename(columns={"Code": "iso3", "Year": "year", value_cols[0]: "value"})[["iso3", "year", "value"]]
+    out = out[out["iso3"].isin(countries) & out["year"].between(START_YEAR, END_YEAR)].dropna(subset=["value"])
+    if not out["value"].between(lo, hi).all():
+        print(f"  ! {slug} has values outside {lo}-{hi}; the scale may have changed, so it was not used",
+              file=sys.stderr)
+        return empty
+    out["year"] = out["year"].astype(int)
+    return out
+
+
+def previous_data(path: Path) -> dict:
+    """The last data file, so an indicator whose source is down keeps its old values."""
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+
+
+# --------------------------------------------------------------------------------------
 # Build
 # --------------------------------------------------------------------------------------
 
@@ -320,19 +444,36 @@ def main() -> None:
     if missing_names:
         print(f"  ! no name returned for: {', '.join(missing_names)}", file=sys.stderr)
 
-    frames, indicators = [], {}
+    prev = previous_data(OUT_JSON)
+    frames, indicators, stale = [], {}, []
     for theme in THEMES:
         for ind in theme["indicators"]:
+            provider = ind.get("provider", "wb")
             df, used = pd.DataFrame(), None
-            # Try each listed code with its source, then without a source filter
-            attempts = [(code, src) for src in (ind["source"], None) for code in ind["codes"]]
-            for code, src in attempts:
-                df = fetch_indicator(code, src, countries)
+            if provider == "vdem":
+                df, version = fetch_vdem(ind["column"], countries)
                 if not df.empty:
-                    used = code
-                    break
+                    used = ind["column"]
+                    official_name = f"V-Dem {ind['column']}"
+                    source_name = f"V-Dem Dataset {version}".strip()
+                    organization = "Varieties of Democracy (V-Dem) Institute, University of Gothenburg"
+            elif provider == "fh":
+                df = fetch_fh(ind["slug"], ind["lo"], ind["hi"], countries)
+                if not df.empty:
+                    used = ind["slug"]
+                    official_name = ind["short"] + " score"
+                    source_name = "Freedom House, Freedom in the World (via Our World in Data)"
+                    organization = "Freedom House"
+            else:
+                # Try each listed code with its source, then without a source filter
+                attempts = [(code, src) for src in (ind["source"], None) for code in ind["codes"]]
+                for code, src in attempts:
+                    df = fetch_indicator(code, src, countries)
+                    if not df.empty:
+                        used = code
+                        break
             # Last resort: look the code up by name in the source's indicator list
-            if used is None and ind.get("search"):
+            if used is None and provider == "wb" and ind.get("search"):
                 for code in search_indicator(ind["source"], ind["search"]):
                     df = fetch_indicator(code, ind["source"], countries)
                     if not df.empty:
@@ -340,14 +481,28 @@ def main() -> None:
                         print(f"  (found {ind['short']} by name as {code})")
                         break
             if used is None:
-                print(f"  ! no data for {ind['short']} ({', '.join(ind['codes'])}); skipped", file=sys.stderr)
+                # Keep last month's values rather than dropping the indicator from the dashboard
+                old = prev.get("data", {}).get(ind["id"])
+                if old and ind["id"] in prev.get("indicators", {}):
+                    df = pd.DataFrame([(iso3, y, v) for iso3, pts in old.items() for y, v in pts],
+                                      columns=["iso3", "year", "value"])
+                    df["indicator"] = ind["id"]
+                    frames.append(df)
+                    indicators[ind["id"]] = {**prev["indicators"][ind["id"]], "refreshed": False}
+                    stale.append(ind["short"])
+                    print(f"  ! {ind['short']}: source not reachable; kept values from the previous data file",
+                          file=sys.stderr)
+                else:
+                    print(f"  ! no data for {ind['short']}; skipped", file=sys.stderr)
                 continue
 
             if ind.get("scale"):
                 df["value"] = df["value"] / ind["scale"]
-            official_name, organization = fetch_indicator_name(used, ind["source"])
-            if official_name == used:   # name lookup can fail for renamed codes; try without source
-                official_name, organization = fetch_indicator_name(used, None)
+            if provider == "wb":
+                official_name, organization = fetch_indicator_name(used, ind["source"])
+                if official_name == used:   # name lookup can fail for renamed codes; try without source
+                    official_name, organization = fetch_indicator_name(used, None)
+                source_name = "Worldwide Governance Indicators" if ind["source"] == 3 else "World Development Indicators"
             df["indicator"] = ind["id"]
             frames.append(df)
             indicators[ind["id"]] = {
@@ -358,8 +513,9 @@ def main() -> None:
                 "decimals": ind["decimals"],
                 "direction": ind["direction"],
                 "note": ind["note"],
-                "source": "Worldwide Governance Indicators" if ind["source"] == 3 else "World Development Indicators",
+                "source": source_name,
                 "organization": organization,
+                "refreshed": True,
             }
             print(f"  {ind['short']:<28} {used:<24} {len(df):>5} values, "
                   f"{df['year'].min()}–{df['year'].max()}")
@@ -392,11 +548,13 @@ def main() -> None:
     out = {
         "meta": {
             "title": "Country Conditions",
-            "source": "World Bank, World Development Indicators and Worldwide Governance Indicators",
+            "source": "World Bank, World Development Indicators and Worldwide Governance Indicators; "
+                      "V-Dem Institute (CC BY-SA 4.0); Freedom House, Freedom in the World",
             "generated": datetime.now(timezone.utc).strftime("%Y-%m-%d"),
             "first_year": int(long["year"].min()),
             "last_year": int(long["year"].max()),
             "sample": False,
+            "not_refreshed": stale,
         },
         "regions": [{"id": r["id"], "name": r["name"], "countries": r["countries"]} for r in REGIONS],
         "countries": {c: {"name": names.get(c, c), "region": region_of[c]} for c in countries},
