@@ -2016,6 +2016,2598 @@ current_acct,USA,United States,2022,-3.7320030916597
 current_acct,USA,United States,2023,-3.3489507242629
 current_acct,USA,United States,2024,-4.09115799081665
 current_acct,USA,United States,2025,-3.8254126624569
+excl_econ,ARE,United Arab Emirates,2000,0.404
+excl_econ,ARE,United Arab Emirates,2001,0.404
+excl_econ,ARE,United Arab Emirates,2002,0.404
+excl_econ,ARE,United Arab Emirates,2003,0.404
+excl_econ,ARE,United Arab Emirates,2004,0.438
+excl_econ,ARE,United Arab Emirates,2005,0.365
+excl_econ,ARE,United Arab Emirates,2006,0.365
+excl_econ,ARE,United Arab Emirates,2007,0.365
+excl_econ,ARE,United Arab Emirates,2008,0.365
+excl_econ,ARE,United Arab Emirates,2009,0.365
+excl_econ,ARE,United Arab Emirates,2010,0.35
+excl_econ,ARE,United Arab Emirates,2011,0.308
+excl_econ,ARE,United Arab Emirates,2012,0.308
+excl_econ,ARE,United Arab Emirates,2013,0.308
+excl_econ,ARE,United Arab Emirates,2014,0.308
+excl_econ,ARE,United Arab Emirates,2015,0.308
+excl_econ,ARE,United Arab Emirates,2016,0.308
+excl_econ,ARE,United Arab Emirates,2017,0.308
+excl_econ,ARE,United Arab Emirates,2018,0.308
+excl_econ,ARE,United Arab Emirates,2019,0.309
+excl_econ,ARE,United Arab Emirates,2020,0.38
+excl_econ,ARE,United Arab Emirates,2021,0.407
+excl_econ,ARE,United Arab Emirates,2022,0.391
+excl_econ,ARE,United Arab Emirates,2023,0.411
+excl_econ,ARG,Argentina,2000,0.306
+excl_econ,ARG,Argentina,2001,0.308
+excl_econ,ARG,Argentina,2002,0.318
+excl_econ,ARG,Argentina,2003,0.318
+excl_econ,ARG,Argentina,2004,0.306
+excl_econ,ARG,Argentina,2005,0.306
+excl_econ,ARG,Argentina,2006,0.306
+excl_econ,ARG,Argentina,2007,0.307
+excl_econ,ARG,Argentina,2008,0.307
+excl_econ,ARG,Argentina,2009,0.307
+excl_econ,ARG,Argentina,2010,0.307
+excl_econ,ARG,Argentina,2011,0.307
+excl_econ,ARG,Argentina,2012,0.304
+excl_econ,ARG,Argentina,2013,0.31
+excl_econ,ARG,Argentina,2014,0.31
+excl_econ,ARG,Argentina,2015,0.31
+excl_econ,ARG,Argentina,2016,0.312
+excl_econ,ARG,Argentina,2017,0.328
+excl_econ,ARG,Argentina,2018,0.32
+excl_econ,ARG,Argentina,2019,0.321
+excl_econ,ARG,Argentina,2020,0.346
+excl_econ,ARG,Argentina,2021,0.345
+excl_econ,ARG,Argentina,2022,0.345
+excl_econ,ARG,Argentina,2023,0.333
+excl_econ,BRA,Brazil,2000,0.272
+excl_econ,BRA,Brazil,2001,0.257
+excl_econ,BRA,Brazil,2002,0.205
+excl_econ,BRA,Brazil,2003,0.199
+excl_econ,BRA,Brazil,2004,0.194
+excl_econ,BRA,Brazil,2005,0.194
+excl_econ,BRA,Brazil,2006,0.194
+excl_econ,BRA,Brazil,2007,0.194
+excl_econ,BRA,Brazil,2008,0.194
+excl_econ,BRA,Brazil,2009,0.194
+excl_econ,BRA,Brazil,2010,0.194
+excl_econ,BRA,Brazil,2011,0.194
+excl_econ,BRA,Brazil,2012,0.194
+excl_econ,BRA,Brazil,2013,0.197
+excl_econ,BRA,Brazil,2014,0.197
+excl_econ,BRA,Brazil,2015,0.207
+excl_econ,BRA,Brazil,2016,0.261
+excl_econ,BRA,Brazil,2017,0.266
+excl_econ,BRA,Brazil,2018,0.276
+excl_econ,BRA,Brazil,2019,0.289
+excl_econ,BRA,Brazil,2020,0.312
+excl_econ,BRA,Brazil,2021,0.352
+excl_econ,BRA,Brazil,2022,0.352
+excl_econ,BRA,Brazil,2023,0.293
+excl_econ,CIV,Cote d'Ivoire,2000,0.547
+excl_econ,CIV,Cote d'Ivoire,2001,0.547
+excl_econ,CIV,Cote d'Ivoire,2002,0.527
+excl_econ,CIV,Cote d'Ivoire,2003,0.527
+excl_econ,CIV,Cote d'Ivoire,2004,0.527
+excl_econ,CIV,Cote d'Ivoire,2005,0.527
+excl_econ,CIV,Cote d'Ivoire,2006,0.527
+excl_econ,CIV,Cote d'Ivoire,2007,0.527
+excl_econ,CIV,Cote d'Ivoire,2008,0.527
+excl_econ,CIV,Cote d'Ivoire,2009,0.527
+excl_econ,CIV,Cote d'Ivoire,2010,0.512
+excl_econ,CIV,Cote d'Ivoire,2011,0.472
+excl_econ,CIV,Cote d'Ivoire,2012,0.472
+excl_econ,CIV,Cote d'Ivoire,2013,0.488
+excl_econ,CIV,Cote d'Ivoire,2014,0.488
+excl_econ,CIV,Cote d'Ivoire,2015,0.488
+excl_econ,CIV,Cote d'Ivoire,2016,0.488
+excl_econ,CIV,Cote d'Ivoire,2017,0.471
+excl_econ,CIV,Cote d'Ivoire,2018,0.471
+excl_econ,CIV,Cote d'Ivoire,2019,0.459
+excl_econ,CIV,Cote d'Ivoire,2020,0.462
+excl_econ,CIV,Cote d'Ivoire,2021,0.474
+excl_econ,CIV,Cote d'Ivoire,2022,0.475
+excl_econ,CIV,Cote d'Ivoire,2023,0.463
+excl_econ,COL,Colombia,2000,0.646
+excl_econ,COL,Colombia,2001,0.646
+excl_econ,COL,Colombia,2002,0.646
+excl_econ,COL,Colombia,2003,0.646
+excl_econ,COL,Colombia,2004,0.646
+excl_econ,COL,Colombia,2005,0.646
+excl_econ,COL,Colombia,2006,0.646
+excl_econ,COL,Colombia,2007,0.646
+excl_econ,COL,Colombia,2008,0.646
+excl_econ,COL,Colombia,2009,0.646
+excl_econ,COL,Colombia,2010,0.633
+excl_econ,COL,Colombia,2011,0.631
+excl_econ,COL,Colombia,2012,0.631
+excl_econ,COL,Colombia,2013,0.633
+excl_econ,COL,Colombia,2014,0.633
+excl_econ,COL,Colombia,2015,0.614
+excl_econ,COL,Colombia,2016,0.626
+excl_econ,COL,Colombia,2017,0.625
+excl_econ,COL,Colombia,2018,0.649
+excl_econ,COL,Colombia,2019,0.637
+excl_econ,COL,Colombia,2020,0.72
+excl_econ,COL,Colombia,2021,0.71
+excl_econ,COL,Colombia,2022,0.656
+excl_econ,COL,Colombia,2023,0.623
+excl_econ,CRI,Costa Rica,2000,0.101
+excl_econ,CRI,Costa Rica,2001,0.092
+excl_econ,CRI,Costa Rica,2002,0.092
+excl_econ,CRI,Costa Rica,2003,0.092
+excl_econ,CRI,Costa Rica,2004,0.092
+excl_econ,CRI,Costa Rica,2005,0.092
+excl_econ,CRI,Costa Rica,2006,0.092
+excl_econ,CRI,Costa Rica,2007,0.092
+excl_econ,CRI,Costa Rica,2008,0.092
+excl_econ,CRI,Costa Rica,2009,0.092
+excl_econ,CRI,Costa Rica,2010,0.092
+excl_econ,CRI,Costa Rica,2011,0.092
+excl_econ,CRI,Costa Rica,2012,0.094
+excl_econ,CRI,Costa Rica,2013,0.101
+excl_econ,CRI,Costa Rica,2014,0.101
+excl_econ,CRI,Costa Rica,2015,0.101
+excl_econ,CRI,Costa Rica,2016,0.101
+excl_econ,CRI,Costa Rica,2017,0.101
+excl_econ,CRI,Costa Rica,2018,0.097
+excl_econ,CRI,Costa Rica,2019,0.097
+excl_econ,CRI,Costa Rica,2020,0.097
+excl_econ,CRI,Costa Rica,2021,0.097
+excl_econ,CRI,Costa Rica,2022,0.099
+excl_econ,CRI,Costa Rica,2023,0.133
+excl_econ,DEU,Germany,2000,0.031
+excl_econ,DEU,Germany,2001,0.031
+excl_econ,DEU,Germany,2002,0.031
+excl_econ,DEU,Germany,2003,0.031
+excl_econ,DEU,Germany,2004,0.031
+excl_econ,DEU,Germany,2005,0.021
+excl_econ,DEU,Germany,2006,0.021
+excl_econ,DEU,Germany,2007,0.021
+excl_econ,DEU,Germany,2008,0.021
+excl_econ,DEU,Germany,2009,0.021
+excl_econ,DEU,Germany,2010,0.021
+excl_econ,DEU,Germany,2011,0.021
+excl_econ,DEU,Germany,2012,0.021
+excl_econ,DEU,Germany,2013,0.021
+excl_econ,DEU,Germany,2014,0.021
+excl_econ,DEU,Germany,2015,0.021
+excl_econ,DEU,Germany,2016,0.021
+excl_econ,DEU,Germany,2017,0.021
+excl_econ,DEU,Germany,2018,0.021
+excl_econ,DEU,Germany,2019,0.016
+excl_econ,DEU,Germany,2020,0.029
+excl_econ,DEU,Germany,2021,0.021
+excl_econ,DEU,Germany,2022,0.021
+excl_econ,DEU,Germany,2023,0.021
+excl_econ,ETH,Ethiopia,2000,0.604
+excl_econ,ETH,Ethiopia,2001,0.604
+excl_econ,ETH,Ethiopia,2002,0.604
+excl_econ,ETH,Ethiopia,2003,0.604
+excl_econ,ETH,Ethiopia,2004,0.604
+excl_econ,ETH,Ethiopia,2005,0.604
+excl_econ,ETH,Ethiopia,2006,0.591
+excl_econ,ETH,Ethiopia,2007,0.591
+excl_econ,ETH,Ethiopia,2008,0.591
+excl_econ,ETH,Ethiopia,2009,0.591
+excl_econ,ETH,Ethiopia,2010,0.591
+excl_econ,ETH,Ethiopia,2011,0.591
+excl_econ,ETH,Ethiopia,2012,0.591
+excl_econ,ETH,Ethiopia,2013,0.597
+excl_econ,ETH,Ethiopia,2014,0.597
+excl_econ,ETH,Ethiopia,2015,0.597
+excl_econ,ETH,Ethiopia,2016,0.601
+excl_econ,ETH,Ethiopia,2017,0.593
+excl_econ,ETH,Ethiopia,2018,0.583
+excl_econ,ETH,Ethiopia,2019,0.542
+excl_econ,ETH,Ethiopia,2020,0.488
+excl_econ,ETH,Ethiopia,2021,0.505
+excl_econ,ETH,Ethiopia,2022,0.593
+excl_econ,ETH,Ethiopia,2023,0.608
+excl_econ,GBR,United Kingdom,2000,0.125
+excl_econ,GBR,United Kingdom,2001,0.125
+excl_econ,GBR,United Kingdom,2002,0.125
+excl_econ,GBR,United Kingdom,2003,0.125
+excl_econ,GBR,United Kingdom,2004,0.125
+excl_econ,GBR,United Kingdom,2005,0.125
+excl_econ,GBR,United Kingdom,2006,0.142
+excl_econ,GBR,United Kingdom,2007,0.137
+excl_econ,GBR,United Kingdom,2008,0.137
+excl_econ,GBR,United Kingdom,2009,0.137
+excl_econ,GBR,United Kingdom,2010,0.155
+excl_econ,GBR,United Kingdom,2011,0.158
+excl_econ,GBR,United Kingdom,2012,0.161
+excl_econ,GBR,United Kingdom,2013,0.161
+excl_econ,GBR,United Kingdom,2014,0.161
+excl_econ,GBR,United Kingdom,2015,0.161
+excl_econ,GBR,United Kingdom,2016,0.161
+excl_econ,GBR,United Kingdom,2017,0.149
+excl_econ,GBR,United Kingdom,2018,0.157
+excl_econ,GBR,United Kingdom,2019,0.177
+excl_econ,GBR,United Kingdom,2020,0.205
+excl_econ,GBR,United Kingdom,2021,0.214
+excl_econ,GBR,United Kingdom,2022,0.221
+excl_econ,GBR,United Kingdom,2023,0.219
+excl_econ,GHA,Ghana,2000,0.183
+excl_econ,GHA,Ghana,2001,0.186
+excl_econ,GHA,Ghana,2002,0.18
+excl_econ,GHA,Ghana,2003,0.18
+excl_econ,GHA,Ghana,2004,0.18
+excl_econ,GHA,Ghana,2005,0.18
+excl_econ,GHA,Ghana,2006,0.18
+excl_econ,GHA,Ghana,2007,0.18
+excl_econ,GHA,Ghana,2008,0.18
+excl_econ,GHA,Ghana,2009,0.186
+excl_econ,GHA,Ghana,2010,0.179
+excl_econ,GHA,Ghana,2011,0.179
+excl_econ,GHA,Ghana,2012,0.179
+excl_econ,GHA,Ghana,2013,0.175
+excl_econ,GHA,Ghana,2014,0.175
+excl_econ,GHA,Ghana,2015,0.169
+excl_econ,GHA,Ghana,2016,0.178
+excl_econ,GHA,Ghana,2017,0.182
+excl_econ,GHA,Ghana,2018,0.177
+excl_econ,GHA,Ghana,2019,0.19
+excl_econ,GHA,Ghana,2020,0.179
+excl_econ,GHA,Ghana,2021,0.172
+excl_econ,GHA,Ghana,2022,0.166
+excl_econ,GHA,Ghana,2023,0.162
+excl_econ,GTM,Guatemala,2000,0.871
+excl_econ,GTM,Guatemala,2001,0.871
+excl_econ,GTM,Guatemala,2002,0.871
+excl_econ,GTM,Guatemala,2003,0.871
+excl_econ,GTM,Guatemala,2004,0.871
+excl_econ,GTM,Guatemala,2005,0.871
+excl_econ,GTM,Guatemala,2006,0.871
+excl_econ,GTM,Guatemala,2007,0.871
+excl_econ,GTM,Guatemala,2008,0.871
+excl_econ,GTM,Guatemala,2009,0.871
+excl_econ,GTM,Guatemala,2010,0.871
+excl_econ,GTM,Guatemala,2011,0.871
+excl_econ,GTM,Guatemala,2012,0.869
+excl_econ,GTM,Guatemala,2013,0.875
+excl_econ,GTM,Guatemala,2014,0.875
+excl_econ,GTM,Guatemala,2015,0.874
+excl_econ,GTM,Guatemala,2016,0.874
+excl_econ,GTM,Guatemala,2017,0.874
+excl_econ,GTM,Guatemala,2018,0.865
+excl_econ,GTM,Guatemala,2019,0.819
+excl_econ,GTM,Guatemala,2020,0.821
+excl_econ,GTM,Guatemala,2021,0.829
+excl_econ,GTM,Guatemala,2022,0.826
+excl_econ,GTM,Guatemala,2023,0.826
+excl_econ,HND,Honduras,2000,0.666
+excl_econ,HND,Honduras,2001,0.652
+excl_econ,HND,Honduras,2002,0.634
+excl_econ,HND,Honduras,2003,0.584
+excl_econ,HND,Honduras,2004,0.584
+excl_econ,HND,Honduras,2005,0.584
+excl_econ,HND,Honduras,2006,0.59
+excl_econ,HND,Honduras,2007,0.59
+excl_econ,HND,Honduras,2008,0.59
+excl_econ,HND,Honduras,2009,0.609
+excl_econ,HND,Honduras,2010,0.606
+excl_econ,HND,Honduras,2011,0.616
+excl_econ,HND,Honduras,2012,0.616
+excl_econ,HND,Honduras,2013,0.616
+excl_econ,HND,Honduras,2014,0.616
+excl_econ,HND,Honduras,2015,0.631
+excl_econ,HND,Honduras,2016,0.631
+excl_econ,HND,Honduras,2017,0.631
+excl_econ,HND,Honduras,2018,0.635
+excl_econ,HND,Honduras,2019,0.635
+excl_econ,HND,Honduras,2020,0.635
+excl_econ,HND,Honduras,2021,0.635
+excl_econ,HND,Honduras,2022,0.598
+excl_econ,HND,Honduras,2023,0.583
+excl_econ,HUN,Hungary,2000,0.082
+excl_econ,HUN,Hungary,2001,0.082
+excl_econ,HUN,Hungary,2002,0.082
+excl_econ,HUN,Hungary,2003,0.082
+excl_econ,HUN,Hungary,2004,0.082
+excl_econ,HUN,Hungary,2005,0.082
+excl_econ,HUN,Hungary,2006,0.082
+excl_econ,HUN,Hungary,2007,0.082
+excl_econ,HUN,Hungary,2008,0.082
+excl_econ,HUN,Hungary,2009,0.087
+excl_econ,HUN,Hungary,2010,0.106
+excl_econ,HUN,Hungary,2011,0.106
+excl_econ,HUN,Hungary,2012,0.107
+excl_econ,HUN,Hungary,2013,0.122
+excl_econ,HUN,Hungary,2014,0.123
+excl_econ,HUN,Hungary,2015,0.125
+excl_econ,HUN,Hungary,2016,0.125
+excl_econ,HUN,Hungary,2017,0.123
+excl_econ,HUN,Hungary,2018,0.139
+excl_econ,HUN,Hungary,2019,0.142
+excl_econ,HUN,Hungary,2020,0.144
+excl_econ,HUN,Hungary,2021,0.149
+excl_econ,HUN,Hungary,2022,0.167
+excl_econ,HUN,Hungary,2023,0.229
+excl_econ,JOR,Jordan,2000,0.509
+excl_econ,JOR,Jordan,2001,0.509
+excl_econ,JOR,Jordan,2002,0.509
+excl_econ,JOR,Jordan,2003,0.499
+excl_econ,JOR,Jordan,2004,0.499
+excl_econ,JOR,Jordan,2005,0.499
+excl_econ,JOR,Jordan,2006,0.499
+excl_econ,JOR,Jordan,2007,0.499
+excl_econ,JOR,Jordan,2008,0.499
+excl_econ,JOR,Jordan,2009,0.499
+excl_econ,JOR,Jordan,2010,0.447
+excl_econ,JOR,Jordan,2011,0.427
+excl_econ,JOR,Jordan,2012,0.427
+excl_econ,JOR,Jordan,2013,0.441
+excl_econ,JOR,Jordan,2014,0.441
+excl_econ,JOR,Jordan,2015,0.434
+excl_econ,JOR,Jordan,2016,0.409
+excl_econ,JOR,Jordan,2017,0.4
+excl_econ,JOR,Jordan,2018,0.367
+excl_econ,JOR,Jordan,2019,0.347
+excl_econ,JOR,Jordan,2020,0.354
+excl_econ,JOR,Jordan,2021,0.389
+excl_econ,JOR,Jordan,2022,0.39
+excl_econ,JOR,Jordan,2023,0.258
+excl_econ,KEN,Kenya,2000,0.549
+excl_econ,KEN,Kenya,2001,0.549
+excl_econ,KEN,Kenya,2002,0.549
+excl_econ,KEN,Kenya,2003,0.432
+excl_econ,KEN,Kenya,2004,0.432
+excl_econ,KEN,Kenya,2005,0.432
+excl_econ,KEN,Kenya,2006,0.432
+excl_econ,KEN,Kenya,2007,0.432
+excl_econ,KEN,Kenya,2008,0.432
+excl_econ,KEN,Kenya,2009,0.432
+excl_econ,KEN,Kenya,2010,0.427
+excl_econ,KEN,Kenya,2011,0.427
+excl_econ,KEN,Kenya,2012,0.427
+excl_econ,KEN,Kenya,2013,0.435
+excl_econ,KEN,Kenya,2014,0.435
+excl_econ,KEN,Kenya,2015,0.435
+excl_econ,KEN,Kenya,2016,0.429
+excl_econ,KEN,Kenya,2017,0.435
+excl_econ,KEN,Kenya,2018,0.415
+excl_econ,KEN,Kenya,2019,0.355
+excl_econ,KEN,Kenya,2020,0.352
+excl_econ,KEN,Kenya,2021,0.346
+excl_econ,KEN,Kenya,2022,0.344
+excl_econ,KEN,Kenya,2023,0.345
+excl_econ,MEX,Mexico,2000,0.702
+excl_econ,MEX,Mexico,2001,0.711
+excl_econ,MEX,Mexico,2002,0.711
+excl_econ,MEX,Mexico,2003,0.711
+excl_econ,MEX,Mexico,2004,0.711
+excl_econ,MEX,Mexico,2005,0.711
+excl_econ,MEX,Mexico,2006,0.711
+excl_econ,MEX,Mexico,2007,0.711
+excl_econ,MEX,Mexico,2008,0.711
+excl_econ,MEX,Mexico,2009,0.711
+excl_econ,MEX,Mexico,2010,0.711
+excl_econ,MEX,Mexico,2011,0.711
+excl_econ,MEX,Mexico,2012,0.711
+excl_econ,MEX,Mexico,2013,0.71
+excl_econ,MEX,Mexico,2014,0.71
+excl_econ,MEX,Mexico,2015,0.71
+excl_econ,MEX,Mexico,2016,0.71
+excl_econ,MEX,Mexico,2017,0.727
+excl_econ,MEX,Mexico,2018,0.704
+excl_econ,MEX,Mexico,2019,0.663
+excl_econ,MEX,Mexico,2020,0.685
+excl_econ,MEX,Mexico,2021,0.681
+excl_econ,MEX,Mexico,2022,0.708
+excl_econ,MEX,Mexico,2023,0.696
+excl_econ,NGA,Nigeria,2000,0.674
+excl_econ,NGA,Nigeria,2001,0.674
+excl_econ,NGA,Nigeria,2002,0.674
+excl_econ,NGA,Nigeria,2003,0.674
+excl_econ,NGA,Nigeria,2004,0.674
+excl_econ,NGA,Nigeria,2005,0.674
+excl_econ,NGA,Nigeria,2006,0.674
+excl_econ,NGA,Nigeria,2007,0.674
+excl_econ,NGA,Nigeria,2008,0.674
+excl_econ,NGA,Nigeria,2009,0.674
+excl_econ,NGA,Nigeria,2010,0.674
+excl_econ,NGA,Nigeria,2011,0.674
+excl_econ,NGA,Nigeria,2012,0.674
+excl_econ,NGA,Nigeria,2013,0.666
+excl_econ,NGA,Nigeria,2014,0.666
+excl_econ,NGA,Nigeria,2015,0.669
+excl_econ,NGA,Nigeria,2016,0.669
+excl_econ,NGA,Nigeria,2017,0.666
+excl_econ,NGA,Nigeria,2018,0.661
+excl_econ,NGA,Nigeria,2019,0.661
+excl_econ,NGA,Nigeria,2020,0.669
+excl_econ,NGA,Nigeria,2021,0.676
+excl_econ,NGA,Nigeria,2022,0.682
+excl_econ,NGA,Nigeria,2023,0.67
+excl_econ,POL,Poland,2000,0.079
+excl_econ,POL,Poland,2001,0.079
+excl_econ,POL,Poland,2002,0.079
+excl_econ,POL,Poland,2003,0.079
+excl_econ,POL,Poland,2004,0.079
+excl_econ,POL,Poland,2005,0.079
+excl_econ,POL,Poland,2006,0.079
+excl_econ,POL,Poland,2007,0.079
+excl_econ,POL,Poland,2008,0.079
+excl_econ,POL,Poland,2009,0.079
+excl_econ,POL,Poland,2010,0.079
+excl_econ,POL,Poland,2011,0.081
+excl_econ,POL,Poland,2012,0.081
+excl_econ,POL,Poland,2013,0.074
+excl_econ,POL,Poland,2014,0.074
+excl_econ,POL,Poland,2015,0.074
+excl_econ,POL,Poland,2016,0.073
+excl_econ,POL,Poland,2017,0.072
+excl_econ,POL,Poland,2018,0.072
+excl_econ,POL,Poland,2019,0.065
+excl_econ,POL,Poland,2020,0.074
+excl_econ,POL,Poland,2021,0.09
+excl_econ,POL,Poland,2022,0.072
+excl_econ,POL,Poland,2023,0.075
+excl_econ,ROU,Romania,2000,0.229
+excl_econ,ROU,Romania,2001,0.229
+excl_econ,ROU,Romania,2002,0.229
+excl_econ,ROU,Romania,2003,0.229
+excl_econ,ROU,Romania,2004,0.229
+excl_econ,ROU,Romania,2005,0.204
+excl_econ,ROU,Romania,2006,0.204
+excl_econ,ROU,Romania,2007,0.199
+excl_econ,ROU,Romania,2008,0.199
+excl_econ,ROU,Romania,2009,0.199
+excl_econ,ROU,Romania,2010,0.199
+excl_econ,ROU,Romania,2011,0.199
+excl_econ,ROU,Romania,2012,0.199
+excl_econ,ROU,Romania,2013,0.207
+excl_econ,ROU,Romania,2014,0.207
+excl_econ,ROU,Romania,2015,0.207
+excl_econ,ROU,Romania,2016,0.2
+excl_econ,ROU,Romania,2017,0.2
+excl_econ,ROU,Romania,2018,0.21
+excl_econ,ROU,Romania,2019,0.214
+excl_econ,ROU,Romania,2020,0.21
+excl_econ,ROU,Romania,2021,0.232
+excl_econ,ROU,Romania,2022,0.393
+excl_econ,ROU,Romania,2023,0.416
+excl_econ,SAU,Saudi Arabia,2000,0.565
+excl_econ,SAU,Saudi Arabia,2001,0.565
+excl_econ,SAU,Saudi Arabia,2002,0.577
+excl_econ,SAU,Saudi Arabia,2003,0.574
+excl_econ,SAU,Saudi Arabia,2004,0.574
+excl_econ,SAU,Saudi Arabia,2005,0.54
+excl_econ,SAU,Saudi Arabia,2006,0.54
+excl_econ,SAU,Saudi Arabia,2007,0.54
+excl_econ,SAU,Saudi Arabia,2008,0.54
+excl_econ,SAU,Saudi Arabia,2009,0.54
+excl_econ,SAU,Saudi Arabia,2010,0.54
+excl_econ,SAU,Saudi Arabia,2011,0.54
+excl_econ,SAU,Saudi Arabia,2012,0.54
+excl_econ,SAU,Saudi Arabia,2013,0.545
+excl_econ,SAU,Saudi Arabia,2014,0.545
+excl_econ,SAU,Saudi Arabia,2015,0.551
+excl_econ,SAU,Saudi Arabia,2016,0.516
+excl_econ,SAU,Saudi Arabia,2017,0.5
+excl_econ,SAU,Saudi Arabia,2018,0.516
+excl_econ,SAU,Saudi Arabia,2019,0.516
+excl_econ,SAU,Saudi Arabia,2020,0.516
+excl_econ,SAU,Saudi Arabia,2021,0.525
+excl_econ,SAU,Saudi Arabia,2022,0.463
+excl_econ,SAU,Saudi Arabia,2023,0.453
+excl_econ,SEN,Senegal,2000,0.251
+excl_econ,SEN,Senegal,2001,0.261
+excl_econ,SEN,Senegal,2002,0.261
+excl_econ,SEN,Senegal,2003,0.261
+excl_econ,SEN,Senegal,2004,0.261
+excl_econ,SEN,Senegal,2005,0.261
+excl_econ,SEN,Senegal,2006,0.261
+excl_econ,SEN,Senegal,2007,0.261
+excl_econ,SEN,Senegal,2008,0.261
+excl_econ,SEN,Senegal,2009,0.261
+excl_econ,SEN,Senegal,2010,0.247
+excl_econ,SEN,Senegal,2011,0.247
+excl_econ,SEN,Senegal,2012,0.247
+excl_econ,SEN,Senegal,2013,0.247
+excl_econ,SEN,Senegal,2014,0.247
+excl_econ,SEN,Senegal,2015,0.247
+excl_econ,SEN,Senegal,2016,0.243
+excl_econ,SEN,Senegal,2017,0.248
+excl_econ,SEN,Senegal,2018,0.254
+excl_econ,SEN,Senegal,2019,0.266
+excl_econ,SEN,Senegal,2020,0.253
+excl_econ,SEN,Senegal,2021,0.246
+excl_econ,SEN,Senegal,2022,0.282
+excl_econ,SEN,Senegal,2023,0.318
+excl_econ,SLV,El Salvador,2000,0.879
+excl_econ,SLV,El Salvador,2001,0.879
+excl_econ,SLV,El Salvador,2002,0.879
+excl_econ,SLV,El Salvador,2003,0.879
+excl_econ,SLV,El Salvador,2004,0.879
+excl_econ,SLV,El Salvador,2005,0.879
+excl_econ,SLV,El Salvador,2006,0.879
+excl_econ,SLV,El Salvador,2007,0.879
+excl_econ,SLV,El Salvador,2008,0.879
+excl_econ,SLV,El Salvador,2009,0.865
+excl_econ,SLV,El Salvador,2010,0.865
+excl_econ,SLV,El Salvador,2011,0.865
+excl_econ,SLV,El Salvador,2012,0.865
+excl_econ,SLV,El Salvador,2013,0.865
+excl_econ,SLV,El Salvador,2014,0.861
+excl_econ,SLV,El Salvador,2015,0.861
+excl_econ,SLV,El Salvador,2016,0.861
+excl_econ,SLV,El Salvador,2017,0.861
+excl_econ,SLV,El Salvador,2018,0.864
+excl_econ,SLV,El Salvador,2019,0.839
+excl_econ,SLV,El Salvador,2020,0.831
+excl_econ,SLV,El Salvador,2021,0.838
+excl_econ,SLV,El Salvador,2022,0.858
+excl_econ,SLV,El Salvador,2023,0.837
+excl_econ,TUR,Turkiye,2000,0.294
+excl_econ,TUR,Turkiye,2001,0.294
+excl_econ,TUR,Turkiye,2002,0.294
+excl_econ,TUR,Turkiye,2003,0.271
+excl_econ,TUR,Turkiye,2004,0.272
+excl_econ,TUR,Turkiye,2005,0.272
+excl_econ,TUR,Turkiye,2006,0.272
+excl_econ,TUR,Turkiye,2007,0.266
+excl_econ,TUR,Turkiye,2008,0.259
+excl_econ,TUR,Turkiye,2009,0.256
+excl_econ,TUR,Turkiye,2010,0.269
+excl_econ,TUR,Turkiye,2011,0.269
+excl_econ,TUR,Turkiye,2012,0.269
+excl_econ,TUR,Turkiye,2013,0.275
+excl_econ,TUR,Turkiye,2014,0.278
+excl_econ,TUR,Turkiye,2015,0.273
+excl_econ,TUR,Turkiye,2016,0.293
+excl_econ,TUR,Turkiye,2017,0.288
+excl_econ,TUR,Turkiye,2018,0.294
+excl_econ,TUR,Turkiye,2019,0.35
+excl_econ,TUR,Turkiye,2020,0.347
+excl_econ,TUR,Turkiye,2021,0.364
+excl_econ,TUR,Turkiye,2022,0.367
+excl_econ,TUR,Turkiye,2023,0.337
+excl_econ,TZA,Tanzania,2000,0.328
+excl_econ,TZA,Tanzania,2001,0.328
+excl_econ,TZA,Tanzania,2002,0.328
+excl_econ,TZA,Tanzania,2003,0.328
+excl_econ,TZA,Tanzania,2004,0.328
+excl_econ,TZA,Tanzania,2005,0.328
+excl_econ,TZA,Tanzania,2006,0.328
+excl_econ,TZA,Tanzania,2007,0.328
+excl_econ,TZA,Tanzania,2008,0.328
+excl_econ,TZA,Tanzania,2009,0.328
+excl_econ,TZA,Tanzania,2010,0.328
+excl_econ,TZA,Tanzania,2011,0.325
+excl_econ,TZA,Tanzania,2012,0.325
+excl_econ,TZA,Tanzania,2013,0.325
+excl_econ,TZA,Tanzania,2014,0.325
+excl_econ,TZA,Tanzania,2015,0.32
+excl_econ,TZA,Tanzania,2016,0.285
+excl_econ,TZA,Tanzania,2017,0.286
+excl_econ,TZA,Tanzania,2018,0.286
+excl_econ,TZA,Tanzania,2019,0.267
+excl_econ,TZA,Tanzania,2020,0.263
+excl_econ,TZA,Tanzania,2021,0.245
+excl_econ,TZA,Tanzania,2022,0.262
+excl_econ,TZA,Tanzania,2023,0.358
+excl_econ,UGA,Uganda,2000,0.57
+excl_econ,UGA,Uganda,2001,0.575
+excl_econ,UGA,Uganda,2002,0.575
+excl_econ,UGA,Uganda,2003,0.575
+excl_econ,UGA,Uganda,2004,0.575
+excl_econ,UGA,Uganda,2005,0.575
+excl_econ,UGA,Uganda,2006,0.573
+excl_econ,UGA,Uganda,2007,0.573
+excl_econ,UGA,Uganda,2008,0.576
+excl_econ,UGA,Uganda,2009,0.59
+excl_econ,UGA,Uganda,2010,0.579
+excl_econ,UGA,Uganda,2011,0.579
+excl_econ,UGA,Uganda,2012,0.579
+excl_econ,UGA,Uganda,2013,0.577
+excl_econ,UGA,Uganda,2014,0.577
+excl_econ,UGA,Uganda,2015,0.59
+excl_econ,UGA,Uganda,2016,0.61
+excl_econ,UGA,Uganda,2017,0.61
+excl_econ,UGA,Uganda,2018,0.623
+excl_econ,UGA,Uganda,2019,0.621
+excl_econ,UGA,Uganda,2020,0.658
+excl_econ,UGA,Uganda,2021,0.69
+excl_econ,UGA,Uganda,2022,0.692
+excl_econ,UGA,Uganda,2023,0.714
+excl_econ,UKR,Ukraine,2000,0.397
+excl_econ,UKR,Ukraine,2001,0.397
+excl_econ,UKR,Ukraine,2002,0.378
+excl_econ,UKR,Ukraine,2003,0.388
+excl_econ,UKR,Ukraine,2004,0.349
+excl_econ,UKR,Ukraine,2005,0.36
+excl_econ,UKR,Ukraine,2006,0.346
+excl_econ,UKR,Ukraine,2007,0.365
+excl_econ,UKR,Ukraine,2008,0.362
+excl_econ,UKR,Ukraine,2009,0.362
+excl_econ,UKR,Ukraine,2010,0.367
+excl_econ,UKR,Ukraine,2011,0.377
+excl_econ,UKR,Ukraine,2012,0.372
+excl_econ,UKR,Ukraine,2013,0.364
+excl_econ,UKR,Ukraine,2014,0.359
+excl_econ,UKR,Ukraine,2015,0.361
+excl_econ,UKR,Ukraine,2016,0.371
+excl_econ,UKR,Ukraine,2017,0.363
+excl_econ,UKR,Ukraine,2018,0.35
+excl_econ,UKR,Ukraine,2019,0.328
+excl_econ,UKR,Ukraine,2020,0.385
+excl_econ,UKR,Ukraine,2021,0.351
+excl_econ,UKR,Ukraine,2022,0.314
+excl_econ,UKR,Ukraine,2023,0.328
+excl_econ,USA,United States,2000,0.099
+excl_econ,USA,United States,2001,0.098
+excl_econ,USA,United States,2002,0.098
+excl_econ,USA,United States,2003,0.098
+excl_econ,USA,United States,2004,0.098
+excl_econ,USA,United States,2005,0.098
+excl_econ,USA,United States,2006,0.098
+excl_econ,USA,United States,2007,0.098
+excl_econ,USA,United States,2008,0.097
+excl_econ,USA,United States,2009,0.102
+excl_econ,USA,United States,2010,0.096
+excl_econ,USA,United States,2011,0.096
+excl_econ,USA,United States,2012,0.101
+excl_econ,USA,United States,2013,0.101
+excl_econ,USA,United States,2014,0.101
+excl_econ,USA,United States,2015,0.101
+excl_econ,USA,United States,2016,0.101
+excl_econ,USA,United States,2017,0.107
+excl_econ,USA,United States,2018,0.107
+excl_econ,USA,United States,2019,0.117
+excl_econ,USA,United States,2020,0.114
+excl_econ,USA,United States,2021,0.213
+excl_econ,USA,United States,2022,0.209
+excl_econ,USA,United States,2023,0.194
+excl_gender,ARE,United Arab Emirates,2000,0.579
+excl_gender,ARE,United Arab Emirates,2001,0.56
+excl_gender,ARE,United Arab Emirates,2002,0.56
+excl_gender,ARE,United Arab Emirates,2003,0.56
+excl_gender,ARE,United Arab Emirates,2004,0.553
+excl_gender,ARE,United Arab Emirates,2005,0.467
+excl_gender,ARE,United Arab Emirates,2006,0.467
+excl_gender,ARE,United Arab Emirates,2007,0.467
+excl_gender,ARE,United Arab Emirates,2008,0.456
+excl_gender,ARE,United Arab Emirates,2009,0.456
+excl_gender,ARE,United Arab Emirates,2010,0.408
+excl_gender,ARE,United Arab Emirates,2011,0.408
+excl_gender,ARE,United Arab Emirates,2012,0.408
+excl_gender,ARE,United Arab Emirates,2013,0.408
+excl_gender,ARE,United Arab Emirates,2014,0.408
+excl_gender,ARE,United Arab Emirates,2015,0.408
+excl_gender,ARE,United Arab Emirates,2016,0.408
+excl_gender,ARE,United Arab Emirates,2017,0.388
+excl_gender,ARE,United Arab Emirates,2018,0.388
+excl_gender,ARE,United Arab Emirates,2019,0.366
+excl_gender,ARE,United Arab Emirates,2020,0.354
+excl_gender,ARE,United Arab Emirates,2021,0.357
+excl_gender,ARE,United Arab Emirates,2022,0.384
+excl_gender,ARE,United Arab Emirates,2023,0.436
+excl_gender,ARG,Argentina,2000,0.095
+excl_gender,ARG,Argentina,2001,0.095
+excl_gender,ARG,Argentina,2002,0.095
+excl_gender,ARG,Argentina,2003,0.102
+excl_gender,ARG,Argentina,2004,0.102
+excl_gender,ARG,Argentina,2005,0.102
+excl_gender,ARG,Argentina,2006,0.1
+excl_gender,ARG,Argentina,2007,0.096
+excl_gender,ARG,Argentina,2008,0.093
+excl_gender,ARG,Argentina,2009,0.093
+excl_gender,ARG,Argentina,2010,0.09
+excl_gender,ARG,Argentina,2011,0.09
+excl_gender,ARG,Argentina,2012,0.09
+excl_gender,ARG,Argentina,2013,0.098
+excl_gender,ARG,Argentina,2014,0.098
+excl_gender,ARG,Argentina,2015,0.098
+excl_gender,ARG,Argentina,2016,0.097
+excl_gender,ARG,Argentina,2017,0.099
+excl_gender,ARG,Argentina,2018,0.099
+excl_gender,ARG,Argentina,2019,0.098
+excl_gender,ARG,Argentina,2020,0.082
+excl_gender,ARG,Argentina,2021,0.082
+excl_gender,ARG,Argentina,2022,0.084
+excl_gender,ARG,Argentina,2023,0.086
+excl_gender,BRA,Brazil,2000,0.087
+excl_gender,BRA,Brazil,2001,0.087
+excl_gender,BRA,Brazil,2002,0.063
+excl_gender,BRA,Brazil,2003,0.059
+excl_gender,BRA,Brazil,2004,0.059
+excl_gender,BRA,Brazil,2005,0.059
+excl_gender,BRA,Brazil,2006,0.059
+excl_gender,BRA,Brazil,2007,0.059
+excl_gender,BRA,Brazil,2008,0.059
+excl_gender,BRA,Brazil,2009,0.059
+excl_gender,BRA,Brazil,2010,0.054
+excl_gender,BRA,Brazil,2011,0.054
+excl_gender,BRA,Brazil,2012,0.054
+excl_gender,BRA,Brazil,2013,0.054
+excl_gender,BRA,Brazil,2014,0.054
+excl_gender,BRA,Brazil,2015,0.054
+excl_gender,BRA,Brazil,2016,0.076
+excl_gender,BRA,Brazil,2017,0.075
+excl_gender,BRA,Brazil,2018,0.079
+excl_gender,BRA,Brazil,2019,0.077
+excl_gender,BRA,Brazil,2020,0.077
+excl_gender,BRA,Brazil,2021,0.114
+excl_gender,BRA,Brazil,2022,0.114
+excl_gender,BRA,Brazil,2023,0.111
+excl_gender,CIV,Cote d'Ivoire,2000,0.343
+excl_gender,CIV,Cote d'Ivoire,2001,0.343
+excl_gender,CIV,Cote d'Ivoire,2002,0.343
+excl_gender,CIV,Cote d'Ivoire,2003,0.343
+excl_gender,CIV,Cote d'Ivoire,2004,0.343
+excl_gender,CIV,Cote d'Ivoire,2005,0.343
+excl_gender,CIV,Cote d'Ivoire,2006,0.343
+excl_gender,CIV,Cote d'Ivoire,2007,0.343
+excl_gender,CIV,Cote d'Ivoire,2008,0.343
+excl_gender,CIV,Cote d'Ivoire,2009,0.343
+excl_gender,CIV,Cote d'Ivoire,2010,0.349
+excl_gender,CIV,Cote d'Ivoire,2011,0.268
+excl_gender,CIV,Cote d'Ivoire,2012,0.265
+excl_gender,CIV,Cote d'Ivoire,2013,0.273
+excl_gender,CIV,Cote d'Ivoire,2014,0.273
+excl_gender,CIV,Cote d'Ivoire,2015,0.273
+excl_gender,CIV,Cote d'Ivoire,2016,0.273
+excl_gender,CIV,Cote d'Ivoire,2017,0.279
+excl_gender,CIV,Cote d'Ivoire,2018,0.279
+excl_gender,CIV,Cote d'Ivoire,2019,0.279
+excl_gender,CIV,Cote d'Ivoire,2020,0.294
+excl_gender,CIV,Cote d'Ivoire,2021,0.294
+excl_gender,CIV,Cote d'Ivoire,2022,0.299
+excl_gender,CIV,Cote d'Ivoire,2023,0.287
+excl_gender,COL,Colombia,2000,0.544
+excl_gender,COL,Colombia,2001,0.531
+excl_gender,COL,Colombia,2002,0.531
+excl_gender,COL,Colombia,2003,0.531
+excl_gender,COL,Colombia,2004,0.531
+excl_gender,COL,Colombia,2005,0.531
+excl_gender,COL,Colombia,2006,0.538
+excl_gender,COL,Colombia,2007,0.525
+excl_gender,COL,Colombia,2008,0.525
+excl_gender,COL,Colombia,2009,0.525
+excl_gender,COL,Colombia,2010,0.516
+excl_gender,COL,Colombia,2011,0.513
+excl_gender,COL,Colombia,2012,0.513
+excl_gender,COL,Colombia,2013,0.513
+excl_gender,COL,Colombia,2014,0.513
+excl_gender,COL,Colombia,2015,0.513
+excl_gender,COL,Colombia,2016,0.515
+excl_gender,COL,Colombia,2017,0.515
+excl_gender,COL,Colombia,2018,0.522
+excl_gender,COL,Colombia,2019,0.522
+excl_gender,COL,Colombia,2020,0.549
+excl_gender,COL,Colombia,2021,0.542
+excl_gender,COL,Colombia,2022,0.548
+excl_gender,COL,Colombia,2023,0.568
+excl_gender,CRI,Costa Rica,2000,0.107
+excl_gender,CRI,Costa Rica,2001,0.107
+excl_gender,CRI,Costa Rica,2002,0.107
+excl_gender,CRI,Costa Rica,2003,0.107
+excl_gender,CRI,Costa Rica,2004,0.107
+excl_gender,CRI,Costa Rica,2005,0.107
+excl_gender,CRI,Costa Rica,2006,0.107
+excl_gender,CRI,Costa Rica,2007,0.107
+excl_gender,CRI,Costa Rica,2008,0.107
+excl_gender,CRI,Costa Rica,2009,0.104
+excl_gender,CRI,Costa Rica,2010,0.09
+excl_gender,CRI,Costa Rica,2011,0.09
+excl_gender,CRI,Costa Rica,2012,0.09
+excl_gender,CRI,Costa Rica,2013,0.094
+excl_gender,CRI,Costa Rica,2014,0.094
+excl_gender,CRI,Costa Rica,2015,0.094
+excl_gender,CRI,Costa Rica,2016,0.094
+excl_gender,CRI,Costa Rica,2017,0.094
+excl_gender,CRI,Costa Rica,2018,0.094
+excl_gender,CRI,Costa Rica,2019,0.094
+excl_gender,CRI,Costa Rica,2020,0.094
+excl_gender,CRI,Costa Rica,2021,0.057
+excl_gender,CRI,Costa Rica,2022,0.039
+excl_gender,CRI,Costa Rica,2023,0.035
+excl_gender,DEU,Germany,2000,0.05
+excl_gender,DEU,Germany,2001,0.05
+excl_gender,DEU,Germany,2002,0.05
+excl_gender,DEU,Germany,2003,0.05
+excl_gender,DEU,Germany,2004,0.051
+excl_gender,DEU,Germany,2005,0.048
+excl_gender,DEU,Germany,2006,0.048
+excl_gender,DEU,Germany,2007,0.048
+excl_gender,DEU,Germany,2008,0.048
+excl_gender,DEU,Germany,2009,0.048
+excl_gender,DEU,Germany,2010,0.048
+excl_gender,DEU,Germany,2011,0.048
+excl_gender,DEU,Germany,2012,0.048
+excl_gender,DEU,Germany,2013,0.048
+excl_gender,DEU,Germany,2014,0.048
+excl_gender,DEU,Germany,2015,0.044
+excl_gender,DEU,Germany,2016,0.044
+excl_gender,DEU,Germany,2017,0.044
+excl_gender,DEU,Germany,2018,0.044
+excl_gender,DEU,Germany,2019,0.034
+excl_gender,DEU,Germany,2020,0.044
+excl_gender,DEU,Germany,2021,0.037
+excl_gender,DEU,Germany,2022,0.037
+excl_gender,DEU,Germany,2023,0.028
+excl_gender,ETH,Ethiopia,2000,0.707
+excl_gender,ETH,Ethiopia,2001,0.707
+excl_gender,ETH,Ethiopia,2002,0.707
+excl_gender,ETH,Ethiopia,2003,0.702
+excl_gender,ETH,Ethiopia,2004,0.702
+excl_gender,ETH,Ethiopia,2005,0.702
+excl_gender,ETH,Ethiopia,2006,0.702
+excl_gender,ETH,Ethiopia,2007,0.702
+excl_gender,ETH,Ethiopia,2008,0.702
+excl_gender,ETH,Ethiopia,2009,0.702
+excl_gender,ETH,Ethiopia,2010,0.702
+excl_gender,ETH,Ethiopia,2011,0.702
+excl_gender,ETH,Ethiopia,2012,0.702
+excl_gender,ETH,Ethiopia,2013,0.702
+excl_gender,ETH,Ethiopia,2014,0.699
+excl_gender,ETH,Ethiopia,2015,0.699
+excl_gender,ETH,Ethiopia,2016,0.686
+excl_gender,ETH,Ethiopia,2017,0.701
+excl_gender,ETH,Ethiopia,2018,0.654
+excl_gender,ETH,Ethiopia,2019,0.66
+excl_gender,ETH,Ethiopia,2020,0.422
+excl_gender,ETH,Ethiopia,2021,0.422
+excl_gender,ETH,Ethiopia,2022,0.587
+excl_gender,ETH,Ethiopia,2023,0.571
+excl_gender,GBR,United Kingdom,2000,0.178
+excl_gender,GBR,United Kingdom,2001,0.178
+excl_gender,GBR,United Kingdom,2002,0.178
+excl_gender,GBR,United Kingdom,2003,0.178
+excl_gender,GBR,United Kingdom,2004,0.178
+excl_gender,GBR,United Kingdom,2005,0.167
+excl_gender,GBR,United Kingdom,2006,0.167
+excl_gender,GBR,United Kingdom,2007,0.167
+excl_gender,GBR,United Kingdom,2008,0.167
+excl_gender,GBR,United Kingdom,2009,0.167
+excl_gender,GBR,United Kingdom,2010,0.131
+excl_gender,GBR,United Kingdom,2011,0.131
+excl_gender,GBR,United Kingdom,2012,0.123
+excl_gender,GBR,United Kingdom,2013,0.123
+excl_gender,GBR,United Kingdom,2014,0.123
+excl_gender,GBR,United Kingdom,2015,0.123
+excl_gender,GBR,United Kingdom,2016,0.123
+excl_gender,GBR,United Kingdom,2017,0.123
+excl_gender,GBR,United Kingdom,2018,0.123
+excl_gender,GBR,United Kingdom,2019,0.166
+excl_gender,GBR,United Kingdom,2020,0.168
+excl_gender,GBR,United Kingdom,2021,0.118
+excl_gender,GBR,United Kingdom,2022,0.146
+excl_gender,GBR,United Kingdom,2023,0.121
+excl_gender,GHA,Ghana,2000,0.11
+excl_gender,GHA,Ghana,2001,0.112
+excl_gender,GHA,Ghana,2002,0.112
+excl_gender,GHA,Ghana,2003,0.112
+excl_gender,GHA,Ghana,2004,0.112
+excl_gender,GHA,Ghana,2005,0.112
+excl_gender,GHA,Ghana,2006,0.112
+excl_gender,GHA,Ghana,2007,0.112
+excl_gender,GHA,Ghana,2008,0.108
+excl_gender,GHA,Ghana,2009,0.108
+excl_gender,GHA,Ghana,2010,0.108
+excl_gender,GHA,Ghana,2011,0.108
+excl_gender,GHA,Ghana,2012,0.104
+excl_gender,GHA,Ghana,2013,0.108
+excl_gender,GHA,Ghana,2014,0.106
+excl_gender,GHA,Ghana,2015,0.108
+excl_gender,GHA,Ghana,2016,0.108
+excl_gender,GHA,Ghana,2017,0.101
+excl_gender,GHA,Ghana,2018,0.101
+excl_gender,GHA,Ghana,2019,0.117
+excl_gender,GHA,Ghana,2020,0.113
+excl_gender,GHA,Ghana,2021,0.099
+excl_gender,GHA,Ghana,2022,0.099
+excl_gender,GHA,Ghana,2023,0.087
+excl_gender,GTM,Guatemala,2000,0.61
+excl_gender,GTM,Guatemala,2001,0.61
+excl_gender,GTM,Guatemala,2002,0.61
+excl_gender,GTM,Guatemala,2003,0.61
+excl_gender,GTM,Guatemala,2004,0.61
+excl_gender,GTM,Guatemala,2005,0.596
+excl_gender,GTM,Guatemala,2006,0.596
+excl_gender,GTM,Guatemala,2007,0.596
+excl_gender,GTM,Guatemala,2008,0.585
+excl_gender,GTM,Guatemala,2009,0.585
+excl_gender,GTM,Guatemala,2010,0.585
+excl_gender,GTM,Guatemala,2011,0.565
+excl_gender,GTM,Guatemala,2012,0.565
+excl_gender,GTM,Guatemala,2013,0.556
+excl_gender,GTM,Guatemala,2014,0.55
+excl_gender,GTM,Guatemala,2015,0.55
+excl_gender,GTM,Guatemala,2016,0.55
+excl_gender,GTM,Guatemala,2017,0.55
+excl_gender,GTM,Guatemala,2018,0.557
+excl_gender,GTM,Guatemala,2019,0.589
+excl_gender,GTM,Guatemala,2020,0.624
+excl_gender,GTM,Guatemala,2021,0.583
+excl_gender,GTM,Guatemala,2022,0.646
+excl_gender,GTM,Guatemala,2023,0.608
+excl_gender,HND,Honduras,2000,0.446
+excl_gender,HND,Honduras,2001,0.446
+excl_gender,HND,Honduras,2002,0.446
+excl_gender,HND,Honduras,2003,0.446
+excl_gender,HND,Honduras,2004,0.446
+excl_gender,HND,Honduras,2005,0.446
+excl_gender,HND,Honduras,2006,0.434
+excl_gender,HND,Honduras,2007,0.434
+excl_gender,HND,Honduras,2008,0.434
+excl_gender,HND,Honduras,2009,0.449
+excl_gender,HND,Honduras,2010,0.454
+excl_gender,HND,Honduras,2011,0.439
+excl_gender,HND,Honduras,2012,0.439
+excl_gender,HND,Honduras,2013,0.439
+excl_gender,HND,Honduras,2014,0.446
+excl_gender,HND,Honduras,2015,0.446
+excl_gender,HND,Honduras,2016,0.446
+excl_gender,HND,Honduras,2017,0.446
+excl_gender,HND,Honduras,2018,0.446
+excl_gender,HND,Honduras,2019,0.443
+excl_gender,HND,Honduras,2020,0.44
+excl_gender,HND,Honduras,2021,0.391
+excl_gender,HND,Honduras,2022,0.357
+excl_gender,HND,Honduras,2023,0.369
+excl_gender,HUN,Hungary,2000,0.042
+excl_gender,HUN,Hungary,2001,0.042
+excl_gender,HUN,Hungary,2002,0.042
+excl_gender,HUN,Hungary,2003,0.042
+excl_gender,HUN,Hungary,2004,0.042
+excl_gender,HUN,Hungary,2005,0.042
+excl_gender,HUN,Hungary,2006,0.042
+excl_gender,HUN,Hungary,2007,0.042
+excl_gender,HUN,Hungary,2008,0.042
+excl_gender,HUN,Hungary,2009,0.042
+excl_gender,HUN,Hungary,2010,0.046
+excl_gender,HUN,Hungary,2011,0.046
+excl_gender,HUN,Hungary,2012,0.046
+excl_gender,HUN,Hungary,2013,0.044
+excl_gender,HUN,Hungary,2014,0.044
+excl_gender,HUN,Hungary,2015,0.044
+excl_gender,HUN,Hungary,2016,0.044
+excl_gender,HUN,Hungary,2017,0.044
+excl_gender,HUN,Hungary,2018,0.048
+excl_gender,HUN,Hungary,2019,0.049
+excl_gender,HUN,Hungary,2020,0.049
+excl_gender,HUN,Hungary,2021,0.049
+excl_gender,HUN,Hungary,2022,0.051
+excl_gender,HUN,Hungary,2023,0.054
+excl_gender,JOR,Jordan,2000,0.354
+excl_gender,JOR,Jordan,2001,0.354
+excl_gender,JOR,Jordan,2002,0.354
+excl_gender,JOR,Jordan,2003,0.354
+excl_gender,JOR,Jordan,2004,0.354
+excl_gender,JOR,Jordan,2005,0.354
+excl_gender,JOR,Jordan,2006,0.354
+excl_gender,JOR,Jordan,2007,0.354
+excl_gender,JOR,Jordan,2008,0.354
+excl_gender,JOR,Jordan,2009,0.354
+excl_gender,JOR,Jordan,2010,0.352
+excl_gender,JOR,Jordan,2011,0.347
+excl_gender,JOR,Jordan,2012,0.347
+excl_gender,JOR,Jordan,2013,0.339
+excl_gender,JOR,Jordan,2014,0.339
+excl_gender,JOR,Jordan,2015,0.339
+excl_gender,JOR,Jordan,2016,0.337
+excl_gender,JOR,Jordan,2017,0.334
+excl_gender,JOR,Jordan,2018,0.334
+excl_gender,JOR,Jordan,2019,0.349
+excl_gender,JOR,Jordan,2020,0.315
+excl_gender,JOR,Jordan,2021,0.328
+excl_gender,JOR,Jordan,2022,0.325
+excl_gender,JOR,Jordan,2023,0.206
+excl_gender,KEN,Kenya,2000,0.62
+excl_gender,KEN,Kenya,2001,0.62
+excl_gender,KEN,Kenya,2002,0.62
+excl_gender,KEN,Kenya,2003,0.494
+excl_gender,KEN,Kenya,2004,0.494
+excl_gender,KEN,Kenya,2005,0.478
+excl_gender,KEN,Kenya,2006,0.478
+excl_gender,KEN,Kenya,2007,0.478
+excl_gender,KEN,Kenya,2008,0.478
+excl_gender,KEN,Kenya,2009,0.478
+excl_gender,KEN,Kenya,2010,0.424
+excl_gender,KEN,Kenya,2011,0.424
+excl_gender,KEN,Kenya,2012,0.424
+excl_gender,KEN,Kenya,2013,0.432
+excl_gender,KEN,Kenya,2014,0.432
+excl_gender,KEN,Kenya,2015,0.432
+excl_gender,KEN,Kenya,2016,0.432
+excl_gender,KEN,Kenya,2017,0.432
+excl_gender,KEN,Kenya,2018,0.432
+excl_gender,KEN,Kenya,2019,0.361
+excl_gender,KEN,Kenya,2020,0.324
+excl_gender,KEN,Kenya,2021,0.324
+excl_gender,KEN,Kenya,2022,0.307
+excl_gender,KEN,Kenya,2023,0.32
+excl_gender,MEX,Mexico,2000,0.57
+excl_gender,MEX,Mexico,2001,0.565
+excl_gender,MEX,Mexico,2002,0.551
+excl_gender,MEX,Mexico,2003,0.551
+excl_gender,MEX,Mexico,2004,0.551
+excl_gender,MEX,Mexico,2005,0.551
+excl_gender,MEX,Mexico,2006,0.54
+excl_gender,MEX,Mexico,2007,0.529
+excl_gender,MEX,Mexico,2008,0.529
+excl_gender,MEX,Mexico,2009,0.529
+excl_gender,MEX,Mexico,2010,0.514
+excl_gender,MEX,Mexico,2011,0.514
+excl_gender,MEX,Mexico,2012,0.514
+excl_gender,MEX,Mexico,2013,0.524
+excl_gender,MEX,Mexico,2014,0.524
+excl_gender,MEX,Mexico,2015,0.524
+excl_gender,MEX,Mexico,2016,0.524
+excl_gender,MEX,Mexico,2017,0.529
+excl_gender,MEX,Mexico,2018,0.512
+excl_gender,MEX,Mexico,2019,0.49
+excl_gender,MEX,Mexico,2020,0.49
+excl_gender,MEX,Mexico,2021,0.49
+excl_gender,MEX,Mexico,2022,0.537
+excl_gender,MEX,Mexico,2023,0.535
+excl_gender,NGA,Nigeria,2000,0.611
+excl_gender,NGA,Nigeria,2001,0.611
+excl_gender,NGA,Nigeria,2002,0.611
+excl_gender,NGA,Nigeria,2003,0.611
+excl_gender,NGA,Nigeria,2004,0.611
+excl_gender,NGA,Nigeria,2005,0.628
+excl_gender,NGA,Nigeria,2006,0.628
+excl_gender,NGA,Nigeria,2007,0.628
+excl_gender,NGA,Nigeria,2008,0.628
+excl_gender,NGA,Nigeria,2009,0.628
+excl_gender,NGA,Nigeria,2010,0.622
+excl_gender,NGA,Nigeria,2011,0.622
+excl_gender,NGA,Nigeria,2012,0.622
+excl_gender,NGA,Nigeria,2013,0.622
+excl_gender,NGA,Nigeria,2014,0.622
+excl_gender,NGA,Nigeria,2015,0.615
+excl_gender,NGA,Nigeria,2016,0.615
+excl_gender,NGA,Nigeria,2017,0.615
+excl_gender,NGA,Nigeria,2018,0.615
+excl_gender,NGA,Nigeria,2019,0.608
+excl_gender,NGA,Nigeria,2020,0.608
+excl_gender,NGA,Nigeria,2021,0.625
+excl_gender,NGA,Nigeria,2022,0.625
+excl_gender,NGA,Nigeria,2023,0.611
+excl_gender,POL,Poland,2000,0.088
+excl_gender,POL,Poland,2001,0.081
+excl_gender,POL,Poland,2002,0.081
+excl_gender,POL,Poland,2003,0.081
+excl_gender,POL,Poland,2004,0.081
+excl_gender,POL,Poland,2005,0.081
+excl_gender,POL,Poland,2006,0.081
+excl_gender,POL,Poland,2007,0.081
+excl_gender,POL,Poland,2008,0.081
+excl_gender,POL,Poland,2009,0.081
+excl_gender,POL,Poland,2010,0.081
+excl_gender,POL,Poland,2011,0.081
+excl_gender,POL,Poland,2012,0.081
+excl_gender,POL,Poland,2013,0.081
+excl_gender,POL,Poland,2014,0.079
+excl_gender,POL,Poland,2015,0.079
+excl_gender,POL,Poland,2016,0.097
+excl_gender,POL,Poland,2017,0.103
+excl_gender,POL,Poland,2018,0.103
+excl_gender,POL,Poland,2019,0.103
+excl_gender,POL,Poland,2020,0.115
+excl_gender,POL,Poland,2021,0.143
+excl_gender,POL,Poland,2022,0.143
+excl_gender,POL,Poland,2023,0.135
+excl_gender,ROU,Romania,2000,0.131
+excl_gender,ROU,Romania,2001,0.131
+excl_gender,ROU,Romania,2002,0.131
+excl_gender,ROU,Romania,2003,0.131
+excl_gender,ROU,Romania,2004,0.131
+excl_gender,ROU,Romania,2005,0.131
+excl_gender,ROU,Romania,2006,0.121
+excl_gender,ROU,Romania,2007,0.121
+excl_gender,ROU,Romania,2008,0.121
+excl_gender,ROU,Romania,2009,0.126
+excl_gender,ROU,Romania,2010,0.126
+excl_gender,ROU,Romania,2011,0.126
+excl_gender,ROU,Romania,2012,0.126
+excl_gender,ROU,Romania,2013,0.124
+excl_gender,ROU,Romania,2014,0.124
+excl_gender,ROU,Romania,2015,0.124
+excl_gender,ROU,Romania,2016,0.124
+excl_gender,ROU,Romania,2017,0.122
+excl_gender,ROU,Romania,2018,0.117
+excl_gender,ROU,Romania,2019,0.083
+excl_gender,ROU,Romania,2020,0.092
+excl_gender,ROU,Romania,2021,0.096
+excl_gender,ROU,Romania,2022,0.125
+excl_gender,ROU,Romania,2023,0.125
+excl_gender,SAU,Saudi Arabia,2000,0.967
+excl_gender,SAU,Saudi Arabia,2001,0.967
+excl_gender,SAU,Saudi Arabia,2002,0.951
+excl_gender,SAU,Saudi Arabia,2003,0.945
+excl_gender,SAU,Saudi Arabia,2004,0.945
+excl_gender,SAU,Saudi Arabia,2005,0.917
+excl_gender,SAU,Saudi Arabia,2006,0.917
+excl_gender,SAU,Saudi Arabia,2007,0.917
+excl_gender,SAU,Saudi Arabia,2008,0.917
+excl_gender,SAU,Saudi Arabia,2009,0.917
+excl_gender,SAU,Saudi Arabia,2010,0.917
+excl_gender,SAU,Saudi Arabia,2011,0.917
+excl_gender,SAU,Saudi Arabia,2012,0.917
+excl_gender,SAU,Saudi Arabia,2013,0.917
+excl_gender,SAU,Saudi Arabia,2014,0.917
+excl_gender,SAU,Saudi Arabia,2015,0.917
+excl_gender,SAU,Saudi Arabia,2016,0.907
+excl_gender,SAU,Saudi Arabia,2017,0.892
+excl_gender,SAU,Saudi Arabia,2018,0.862
+excl_gender,SAU,Saudi Arabia,2019,0.823
+excl_gender,SAU,Saudi Arabia,2020,0.812
+excl_gender,SAU,Saudi Arabia,2021,0.792
+excl_gender,SAU,Saudi Arabia,2022,0.721
+excl_gender,SAU,Saudi Arabia,2023,0.736
+excl_gender,SEN,Senegal,2000,0.345
+excl_gender,SEN,Senegal,2001,0.331
+excl_gender,SEN,Senegal,2002,0.331
+excl_gender,SEN,Senegal,2003,0.336
+excl_gender,SEN,Senegal,2004,0.336
+excl_gender,SEN,Senegal,2005,0.336
+excl_gender,SEN,Senegal,2006,0.336
+excl_gender,SEN,Senegal,2007,0.336
+excl_gender,SEN,Senegal,2008,0.336
+excl_gender,SEN,Senegal,2009,0.336
+excl_gender,SEN,Senegal,2010,0.318
+excl_gender,SEN,Senegal,2011,0.318
+excl_gender,SEN,Senegal,2012,0.307
+excl_gender,SEN,Senegal,2013,0.307
+excl_gender,SEN,Senegal,2014,0.307
+excl_gender,SEN,Senegal,2015,0.307
+excl_gender,SEN,Senegal,2016,0.307
+excl_gender,SEN,Senegal,2017,0.306
+excl_gender,SEN,Senegal,2018,0.306
+excl_gender,SEN,Senegal,2019,0.31
+excl_gender,SEN,Senegal,2020,0.294
+excl_gender,SEN,Senegal,2021,0.276
+excl_gender,SEN,Senegal,2022,0.291
+excl_gender,SEN,Senegal,2023,0.291
+excl_gender,SLV,El Salvador,2000,0.682
+excl_gender,SLV,El Salvador,2001,0.682
+excl_gender,SLV,El Salvador,2002,0.682
+excl_gender,SLV,El Salvador,2003,0.682
+excl_gender,SLV,El Salvador,2004,0.682
+excl_gender,SLV,El Salvador,2005,0.682
+excl_gender,SLV,El Salvador,2006,0.682
+excl_gender,SLV,El Salvador,2007,0.682
+excl_gender,SLV,El Salvador,2008,0.682
+excl_gender,SLV,El Salvador,2009,0.671
+excl_gender,SLV,El Salvador,2010,0.671
+excl_gender,SLV,El Salvador,2011,0.656
+excl_gender,SLV,El Salvador,2012,0.656
+excl_gender,SLV,El Salvador,2013,0.656
+excl_gender,SLV,El Salvador,2014,0.656
+excl_gender,SLV,El Salvador,2015,0.656
+excl_gender,SLV,El Salvador,2016,0.656
+excl_gender,SLV,El Salvador,2017,0.656
+excl_gender,SLV,El Salvador,2018,0.664
+excl_gender,SLV,El Salvador,2019,0.697
+excl_gender,SLV,El Salvador,2020,0.681
+excl_gender,SLV,El Salvador,2021,0.695
+excl_gender,SLV,El Salvador,2022,0.737
+excl_gender,SLV,El Salvador,2023,0.722
+excl_gender,TUR,Turkiye,2000,0.52
+excl_gender,TUR,Turkiye,2001,0.52
+excl_gender,TUR,Turkiye,2002,0.52
+excl_gender,TUR,Turkiye,2003,0.509
+excl_gender,TUR,Turkiye,2004,0.509
+excl_gender,TUR,Turkiye,2005,0.509
+excl_gender,TUR,Turkiye,2006,0.509
+excl_gender,TUR,Turkiye,2007,0.512
+excl_gender,TUR,Turkiye,2008,0.523
+excl_gender,TUR,Turkiye,2009,0.523
+excl_gender,TUR,Turkiye,2010,0.52
+excl_gender,TUR,Turkiye,2011,0.525
+excl_gender,TUR,Turkiye,2012,0.525
+excl_gender,TUR,Turkiye,2013,0.533
+excl_gender,TUR,Turkiye,2014,0.533
+excl_gender,TUR,Turkiye,2015,0.533
+excl_gender,TUR,Turkiye,2016,0.538
+excl_gender,TUR,Turkiye,2017,0.54
+excl_gender,TUR,Turkiye,2018,0.537
+excl_gender,TUR,Turkiye,2019,0.538
+excl_gender,TUR,Turkiye,2020,0.541
+excl_gender,TUR,Turkiye,2021,0.554
+excl_gender,TUR,Turkiye,2022,0.536
+excl_gender,TUR,Turkiye,2023,0.554
+excl_gender,TZA,Tanzania,2000,0.404
+excl_gender,TZA,Tanzania,2001,0.396
+excl_gender,TZA,Tanzania,2002,0.396
+excl_gender,TZA,Tanzania,2003,0.396
+excl_gender,TZA,Tanzania,2004,0.396
+excl_gender,TZA,Tanzania,2005,0.366
+excl_gender,TZA,Tanzania,2006,0.366
+excl_gender,TZA,Tanzania,2007,0.366
+excl_gender,TZA,Tanzania,2008,0.366
+excl_gender,TZA,Tanzania,2009,0.366
+excl_gender,TZA,Tanzania,2010,0.36
+excl_gender,TZA,Tanzania,2011,0.343
+excl_gender,TZA,Tanzania,2012,0.343
+excl_gender,TZA,Tanzania,2013,0.346
+excl_gender,TZA,Tanzania,2014,0.341
+excl_gender,TZA,Tanzania,2015,0.318
+excl_gender,TZA,Tanzania,2016,0.321
+excl_gender,TZA,Tanzania,2017,0.324
+excl_gender,TZA,Tanzania,2018,0.333
+excl_gender,TZA,Tanzania,2019,0.328
+excl_gender,TZA,Tanzania,2020,0.316
+excl_gender,TZA,Tanzania,2021,0.291
+excl_gender,TZA,Tanzania,2022,0.273
+excl_gender,TZA,Tanzania,2023,0.336
+excl_gender,UGA,Uganda,2000,0.464
+excl_gender,UGA,Uganda,2001,0.464
+excl_gender,UGA,Uganda,2002,0.464
+excl_gender,UGA,Uganda,2003,0.464
+excl_gender,UGA,Uganda,2004,0.447
+excl_gender,UGA,Uganda,2005,0.447
+excl_gender,UGA,Uganda,2006,0.438
+excl_gender,UGA,Uganda,2007,0.438
+excl_gender,UGA,Uganda,2008,0.434
+excl_gender,UGA,Uganda,2009,0.434
+excl_gender,UGA,Uganda,2010,0.42
+excl_gender,UGA,Uganda,2011,0.42
+excl_gender,UGA,Uganda,2012,0.424
+excl_gender,UGA,Uganda,2013,0.424
+excl_gender,UGA,Uganda,2014,0.424
+excl_gender,UGA,Uganda,2015,0.425
+excl_gender,UGA,Uganda,2016,0.425
+excl_gender,UGA,Uganda,2017,0.441
+excl_gender,UGA,Uganda,2018,0.441
+excl_gender,UGA,Uganda,2019,0.441
+excl_gender,UGA,Uganda,2020,0.399
+excl_gender,UGA,Uganda,2021,0.472
+excl_gender,UGA,Uganda,2022,0.44
+excl_gender,UGA,Uganda,2023,0.445
+excl_gender,UKR,Ukraine,2000,0.141
+excl_gender,UKR,Ukraine,2001,0.141
+excl_gender,UKR,Ukraine,2002,0.141
+excl_gender,UKR,Ukraine,2003,0.125
+excl_gender,UKR,Ukraine,2004,0.109
+excl_gender,UKR,Ukraine,2005,0.107
+excl_gender,UKR,Ukraine,2006,0.107
+excl_gender,UKR,Ukraine,2007,0.107
+excl_gender,UKR,Ukraine,2008,0.107
+excl_gender,UKR,Ukraine,2009,0.107
+excl_gender,UKR,Ukraine,2010,0.109
+excl_gender,UKR,Ukraine,2011,0.108
+excl_gender,UKR,Ukraine,2012,0.1
+excl_gender,UKR,Ukraine,2013,0.092
+excl_gender,UKR,Ukraine,2014,0.098
+excl_gender,UKR,Ukraine,2015,0.099
+excl_gender,UKR,Ukraine,2016,0.088
+excl_gender,UKR,Ukraine,2017,0.087
+excl_gender,UKR,Ukraine,2018,0.097
+excl_gender,UKR,Ukraine,2019,0.087
+excl_gender,UKR,Ukraine,2020,0.086
+excl_gender,UKR,Ukraine,2021,0.105
+excl_gender,UKR,Ukraine,2022,0.09
+excl_gender,UKR,Ukraine,2023,0.086
+excl_gender,USA,United States,2000,0.076
+excl_gender,USA,United States,2001,0.079
+excl_gender,USA,United States,2002,0.079
+excl_gender,USA,United States,2003,0.079
+excl_gender,USA,United States,2004,0.079
+excl_gender,USA,United States,2005,0.079
+excl_gender,USA,United States,2006,0.079
+excl_gender,USA,United States,2007,0.079
+excl_gender,USA,United States,2008,0.078
+excl_gender,USA,United States,2009,0.074
+excl_gender,USA,United States,2010,0.073
+excl_gender,USA,United States,2011,0.073
+excl_gender,USA,United States,2012,0.073
+excl_gender,USA,United States,2013,0.073
+excl_gender,USA,United States,2014,0.074
+excl_gender,USA,United States,2015,0.072
+excl_gender,USA,United States,2016,0.064
+excl_gender,USA,United States,2017,0.067
+excl_gender,USA,United States,2018,0.067
+excl_gender,USA,United States,2019,0.081
+excl_gender,USA,United States,2020,0.071
+excl_gender,USA,United States,2021,0.095
+excl_gender,USA,United States,2022,0.085
+excl_gender,USA,United States,2023,0.119
+excl_place,ARE,United Arab Emirates,2000,0.303
+excl_place,ARE,United Arab Emirates,2001,0.303
+excl_place,ARE,United Arab Emirates,2002,0.303
+excl_place,ARE,United Arab Emirates,2003,0.303
+excl_place,ARE,United Arab Emirates,2004,0.303
+excl_place,ARE,United Arab Emirates,2005,0.2
+excl_place,ARE,United Arab Emirates,2006,0.2
+excl_place,ARE,United Arab Emirates,2007,0.2
+excl_place,ARE,United Arab Emirates,2008,0.2
+excl_place,ARE,United Arab Emirates,2009,0.2
+excl_place,ARE,United Arab Emirates,2010,0.175
+excl_place,ARE,United Arab Emirates,2011,0.161
+excl_place,ARE,United Arab Emirates,2012,0.161
+excl_place,ARE,United Arab Emirates,2013,0.161
+excl_place,ARE,United Arab Emirates,2014,0.161
+excl_place,ARE,United Arab Emirates,2015,0.161
+excl_place,ARE,United Arab Emirates,2016,0.161
+excl_place,ARE,United Arab Emirates,2017,0.161
+excl_place,ARE,United Arab Emirates,2018,0.161
+excl_place,ARE,United Arab Emirates,2019,0.161
+excl_place,ARE,United Arab Emirates,2020,0.147
+excl_place,ARE,United Arab Emirates,2021,0.158
+excl_place,ARE,United Arab Emirates,2022,0.158
+excl_place,ARE,United Arab Emirates,2023,0.158
+excl_place,ARG,Argentina,2000,0.179
+excl_place,ARG,Argentina,2001,0.166
+excl_place,ARG,Argentina,2002,0.19
+excl_place,ARG,Argentina,2003,0.19
+excl_place,ARG,Argentina,2004,0.19
+excl_place,ARG,Argentina,2005,0.19
+excl_place,ARG,Argentina,2006,0.19
+excl_place,ARG,Argentina,2007,0.19
+excl_place,ARG,Argentina,2008,0.19
+excl_place,ARG,Argentina,2009,0.19
+excl_place,ARG,Argentina,2010,0.19
+excl_place,ARG,Argentina,2011,0.19
+excl_place,ARG,Argentina,2012,0.19
+excl_place,ARG,Argentina,2013,0.19
+excl_place,ARG,Argentina,2014,0.19
+excl_place,ARG,Argentina,2015,0.19
+excl_place,ARG,Argentina,2016,0.19
+excl_place,ARG,Argentina,2017,0.19
+excl_place,ARG,Argentina,2018,0.19
+excl_place,ARG,Argentina,2019,0.2
+excl_place,ARG,Argentina,2020,0.186
+excl_place,ARG,Argentina,2021,0.186
+excl_place,ARG,Argentina,2022,0.186
+excl_place,ARG,Argentina,2023,0.187
+excl_place,BRA,Brazil,2000,0.156
+excl_place,BRA,Brazil,2001,0.156
+excl_place,BRA,Brazil,2002,0.109
+excl_place,BRA,Brazil,2003,0.101
+excl_place,BRA,Brazil,2004,0.097
+excl_place,BRA,Brazil,2005,0.097
+excl_place,BRA,Brazil,2006,0.097
+excl_place,BRA,Brazil,2007,0.097
+excl_place,BRA,Brazil,2008,0.097
+excl_place,BRA,Brazil,2009,0.097
+excl_place,BRA,Brazil,2010,0.097
+excl_place,BRA,Brazil,2011,0.097
+excl_place,BRA,Brazil,2012,0.097
+excl_place,BRA,Brazil,2013,0.097
+excl_place,BRA,Brazil,2014,0.097
+excl_place,BRA,Brazil,2015,0.099
+excl_place,BRA,Brazil,2016,0.114
+excl_place,BRA,Brazil,2017,0.114
+excl_place,BRA,Brazil,2018,0.114
+excl_place,BRA,Brazil,2019,0.116
+excl_place,BRA,Brazil,2020,0.119
+excl_place,BRA,Brazil,2021,0.116
+excl_place,BRA,Brazil,2022,0.12
+excl_place,BRA,Brazil,2023,0.103
+excl_place,CIV,Cote d'Ivoire,2000,0.678
+excl_place,CIV,Cote d'Ivoire,2001,0.678
+excl_place,CIV,Cote d'Ivoire,2002,0.678
+excl_place,CIV,Cote d'Ivoire,2003,0.678
+excl_place,CIV,Cote d'Ivoire,2004,0.678
+excl_place,CIV,Cote d'Ivoire,2005,0.678
+excl_place,CIV,Cote d'Ivoire,2006,0.678
+excl_place,CIV,Cote d'Ivoire,2007,0.678
+excl_place,CIV,Cote d'Ivoire,2008,0.678
+excl_place,CIV,Cote d'Ivoire,2009,0.678
+excl_place,CIV,Cote d'Ivoire,2010,0.672
+excl_place,CIV,Cote d'Ivoire,2011,0.581
+excl_place,CIV,Cote d'Ivoire,2012,0.581
+excl_place,CIV,Cote d'Ivoire,2013,0.581
+excl_place,CIV,Cote d'Ivoire,2014,0.581
+excl_place,CIV,Cote d'Ivoire,2015,0.581
+excl_place,CIV,Cote d'Ivoire,2016,0.581
+excl_place,CIV,Cote d'Ivoire,2017,0.581
+excl_place,CIV,Cote d'Ivoire,2018,0.581
+excl_place,CIV,Cote d'Ivoire,2019,0.572
+excl_place,CIV,Cote d'Ivoire,2020,0.572
+excl_place,CIV,Cote d'Ivoire,2021,0.568
+excl_place,CIV,Cote d'Ivoire,2022,0.579
+excl_place,CIV,Cote d'Ivoire,2023,0.579
+excl_place,COL,Colombia,2000,0.612
+excl_place,COL,Colombia,2001,0.612
+excl_place,COL,Colombia,2002,0.612
+excl_place,COL,Colombia,2003,0.619
+excl_place,COL,Colombia,2004,0.619
+excl_place,COL,Colombia,2005,0.619
+excl_place,COL,Colombia,2006,0.619
+excl_place,COL,Colombia,2007,0.624
+excl_place,COL,Colombia,2008,0.624
+excl_place,COL,Colombia,2009,0.624
+excl_place,COL,Colombia,2010,0.617
+excl_place,COL,Colombia,2011,0.617
+excl_place,COL,Colombia,2012,0.617
+excl_place,COL,Colombia,2013,0.617
+excl_place,COL,Colombia,2014,0.617
+excl_place,COL,Colombia,2015,0.617
+excl_place,COL,Colombia,2016,0.617
+excl_place,COL,Colombia,2017,0.622
+excl_place,COL,Colombia,2018,0.622
+excl_place,COL,Colombia,2019,0.619
+excl_place,COL,Colombia,2020,0.653
+excl_place,COL,Colombia,2021,0.658
+excl_place,COL,Colombia,2022,0.655
+excl_place,COL,Colombia,2023,0.65
+excl_place,CRI,Costa Rica,2000,0.147
+excl_place,CRI,Costa Rica,2001,0.147
+excl_place,CRI,Costa Rica,2002,0.147
+excl_place,CRI,Costa Rica,2003,0.147
+excl_place,CRI,Costa Rica,2004,0.147
+excl_place,CRI,Costa Rica,2005,0.147
+excl_place,CRI,Costa Rica,2006,0.147
+excl_place,CRI,Costa Rica,2007,0.147
+excl_place,CRI,Costa Rica,2008,0.147
+excl_place,CRI,Costa Rica,2009,0.147
+excl_place,CRI,Costa Rica,2010,0.127
+excl_place,CRI,Costa Rica,2011,0.125
+excl_place,CRI,Costa Rica,2012,0.125
+excl_place,CRI,Costa Rica,2013,0.125
+excl_place,CRI,Costa Rica,2014,0.125
+excl_place,CRI,Costa Rica,2015,0.125
+excl_place,CRI,Costa Rica,2016,0.125
+excl_place,CRI,Costa Rica,2017,0.125
+excl_place,CRI,Costa Rica,2018,0.125
+excl_place,CRI,Costa Rica,2019,0.125
+excl_place,CRI,Costa Rica,2020,0.125
+excl_place,CRI,Costa Rica,2021,0.127
+excl_place,CRI,Costa Rica,2022,0.132
+excl_place,CRI,Costa Rica,2023,0.122
+excl_place,DEU,Germany,2000,0.048
+excl_place,DEU,Germany,2001,0.048
+excl_place,DEU,Germany,2002,0.048
+excl_place,DEU,Germany,2003,0.048
+excl_place,DEU,Germany,2004,0.048
+excl_place,DEU,Germany,2005,0.048
+excl_place,DEU,Germany,2006,0.048
+excl_place,DEU,Germany,2007,0.048
+excl_place,DEU,Germany,2008,0.048
+excl_place,DEU,Germany,2009,0.048
+excl_place,DEU,Germany,2010,0.048
+excl_place,DEU,Germany,2011,0.048
+excl_place,DEU,Germany,2012,0.048
+excl_place,DEU,Germany,2013,0.048
+excl_place,DEU,Germany,2014,0.048
+excl_place,DEU,Germany,2015,0.048
+excl_place,DEU,Germany,2016,0.048
+excl_place,DEU,Germany,2017,0.048
+excl_place,DEU,Germany,2018,0.048
+excl_place,DEU,Germany,2019,0.047
+excl_place,DEU,Germany,2020,0.048
+excl_place,DEU,Germany,2021,0.048
+excl_place,DEU,Germany,2022,0.048
+excl_place,DEU,Germany,2023,0.051
+excl_place,ETH,Ethiopia,2000,0.791
+excl_place,ETH,Ethiopia,2001,0.791
+excl_place,ETH,Ethiopia,2002,0.79
+excl_place,ETH,Ethiopia,2003,0.79
+excl_place,ETH,Ethiopia,2004,0.79
+excl_place,ETH,Ethiopia,2005,0.79
+excl_place,ETH,Ethiopia,2006,0.79
+excl_place,ETH,Ethiopia,2007,0.79
+excl_place,ETH,Ethiopia,2008,0.79
+excl_place,ETH,Ethiopia,2009,0.79
+excl_place,ETH,Ethiopia,2010,0.79
+excl_place,ETH,Ethiopia,2011,0.79
+excl_place,ETH,Ethiopia,2012,0.79
+excl_place,ETH,Ethiopia,2013,0.79
+excl_place,ETH,Ethiopia,2014,0.79
+excl_place,ETH,Ethiopia,2015,0.79
+excl_place,ETH,Ethiopia,2016,0.791
+excl_place,ETH,Ethiopia,2017,0.791
+excl_place,ETH,Ethiopia,2018,0.777
+excl_place,ETH,Ethiopia,2019,0.756
+excl_place,ETH,Ethiopia,2020,0.689
+excl_place,ETH,Ethiopia,2021,0.659
+excl_place,ETH,Ethiopia,2022,0.741
+excl_place,ETH,Ethiopia,2023,0.702
+excl_place,GBR,United Kingdom,2000,0.095
+excl_place,GBR,United Kingdom,2001,0.095
+excl_place,GBR,United Kingdom,2002,0.095
+excl_place,GBR,United Kingdom,2003,0.095
+excl_place,GBR,United Kingdom,2004,0.095
+excl_place,GBR,United Kingdom,2005,0.095
+excl_place,GBR,United Kingdom,2006,0.095
+excl_place,GBR,United Kingdom,2007,0.095
+excl_place,GBR,United Kingdom,2008,0.095
+excl_place,GBR,United Kingdom,2009,0.095
+excl_place,GBR,United Kingdom,2010,0.095
+excl_place,GBR,United Kingdom,2011,0.095
+excl_place,GBR,United Kingdom,2012,0.095
+excl_place,GBR,United Kingdom,2013,0.095
+excl_place,GBR,United Kingdom,2014,0.095
+excl_place,GBR,United Kingdom,2015,0.095
+excl_place,GBR,United Kingdom,2016,0.095
+excl_place,GBR,United Kingdom,2017,0.095
+excl_place,GBR,United Kingdom,2018,0.095
+excl_place,GBR,United Kingdom,2019,0.101
+excl_place,GBR,United Kingdom,2020,0.112
+excl_place,GBR,United Kingdom,2021,0.105
+excl_place,GBR,United Kingdom,2022,0.134
+excl_place,GBR,United Kingdom,2023,0.107
+excl_place,GHA,Ghana,2000,0.47
+excl_place,GHA,Ghana,2001,0.47
+excl_place,GHA,Ghana,2002,0.47
+excl_place,GHA,Ghana,2003,0.47
+excl_place,GHA,Ghana,2004,0.47
+excl_place,GHA,Ghana,2005,0.47
+excl_place,GHA,Ghana,2006,0.47
+excl_place,GHA,Ghana,2007,0.47
+excl_place,GHA,Ghana,2008,0.47
+excl_place,GHA,Ghana,2009,0.47
+excl_place,GHA,Ghana,2010,0.466
+excl_place,GHA,Ghana,2011,0.466
+excl_place,GHA,Ghana,2012,0.466
+excl_place,GHA,Ghana,2013,0.466
+excl_place,GHA,Ghana,2014,0.466
+excl_place,GHA,Ghana,2015,0.466
+excl_place,GHA,Ghana,2016,0.466
+excl_place,GHA,Ghana,2017,0.466
+excl_place,GHA,Ghana,2018,0.466
+excl_place,GHA,Ghana,2019,0.414
+excl_place,GHA,Ghana,2020,0.414
+excl_place,GHA,Ghana,2021,0.414
+excl_place,GHA,Ghana,2022,0.422
+excl_place,GHA,Ghana,2023,0.394
+excl_place,GTM,Guatemala,2000,0.692
+excl_place,GTM,Guatemala,2001,0.692
+excl_place,GTM,Guatemala,2002,0.692
+excl_place,GTM,Guatemala,2003,0.701
+excl_place,GTM,Guatemala,2004,0.688
+excl_place,GTM,Guatemala,2005,0.688
+excl_place,GTM,Guatemala,2006,0.686
+excl_place,GTM,Guatemala,2007,0.687
+excl_place,GTM,Guatemala,2008,0.687
+excl_place,GTM,Guatemala,2009,0.687
+excl_place,GTM,Guatemala,2010,0.687
+excl_place,GTM,Guatemala,2011,0.687
+excl_place,GTM,Guatemala,2012,0.687
+excl_place,GTM,Guatemala,2013,0.687
+excl_place,GTM,Guatemala,2014,0.687
+excl_place,GTM,Guatemala,2015,0.687
+excl_place,GTM,Guatemala,2016,0.687
+excl_place,GTM,Guatemala,2017,0.687
+excl_place,GTM,Guatemala,2018,0.687
+excl_place,GTM,Guatemala,2019,0.628
+excl_place,GTM,Guatemala,2020,0.664
+excl_place,GTM,Guatemala,2021,0.69
+excl_place,GTM,Guatemala,2022,0.695
+excl_place,GTM,Guatemala,2023,0.643
+excl_place,HND,Honduras,2000,0.39
+excl_place,HND,Honduras,2001,0.39
+excl_place,HND,Honduras,2002,0.39
+excl_place,HND,Honduras,2003,0.39
+excl_place,HND,Honduras,2004,0.39
+excl_place,HND,Honduras,2005,0.414
+excl_place,HND,Honduras,2006,0.378
+excl_place,HND,Honduras,2007,0.378
+excl_place,HND,Honduras,2008,0.378
+excl_place,HND,Honduras,2009,0.396
+excl_place,HND,Honduras,2010,0.363
+excl_place,HND,Honduras,2011,0.373
+excl_place,HND,Honduras,2012,0.373
+excl_place,HND,Honduras,2013,0.382
+excl_place,HND,Honduras,2014,0.382
+excl_place,HND,Honduras,2015,0.382
+excl_place,HND,Honduras,2016,0.387
+excl_place,HND,Honduras,2017,0.386
+excl_place,HND,Honduras,2018,0.385
+excl_place,HND,Honduras,2019,0.384
+excl_place,HND,Honduras,2020,0.387
+excl_place,HND,Honduras,2021,0.373
+excl_place,HND,Honduras,2022,0.381
+excl_place,HND,Honduras,2023,0.5
+excl_place,HUN,Hungary,2000,0.075
+excl_place,HUN,Hungary,2001,0.075
+excl_place,HUN,Hungary,2002,0.075
+excl_place,HUN,Hungary,2003,0.075
+excl_place,HUN,Hungary,2004,0.075
+excl_place,HUN,Hungary,2005,0.075
+excl_place,HUN,Hungary,2006,0.075
+excl_place,HUN,Hungary,2007,0.075
+excl_place,HUN,Hungary,2008,0.075
+excl_place,HUN,Hungary,2009,0.075
+excl_place,HUN,Hungary,2010,0.078
+excl_place,HUN,Hungary,2011,0.078
+excl_place,HUN,Hungary,2012,0.078
+excl_place,HUN,Hungary,2013,0.077
+excl_place,HUN,Hungary,2014,0.077
+excl_place,HUN,Hungary,2015,0.077
+excl_place,HUN,Hungary,2016,0.077
+excl_place,HUN,Hungary,2017,0.077
+excl_place,HUN,Hungary,2018,0.077
+excl_place,HUN,Hungary,2019,0.077
+excl_place,HUN,Hungary,2020,0.077
+excl_place,HUN,Hungary,2021,0.082
+excl_place,HUN,Hungary,2022,0.091
+excl_place,HUN,Hungary,2023,0.107
+excl_place,JOR,Jordan,2000,0.374
+excl_place,JOR,Jordan,2001,0.374
+excl_place,JOR,Jordan,2002,0.374
+excl_place,JOR,Jordan,2003,0.374
+excl_place,JOR,Jordan,2004,0.374
+excl_place,JOR,Jordan,2005,0.374
+excl_place,JOR,Jordan,2006,0.374
+excl_place,JOR,Jordan,2007,0.374
+excl_place,JOR,Jordan,2008,0.374
+excl_place,JOR,Jordan,2009,0.374
+excl_place,JOR,Jordan,2010,0.374
+excl_place,JOR,Jordan,2011,0.369
+excl_place,JOR,Jordan,2012,0.369
+excl_place,JOR,Jordan,2013,0.369
+excl_place,JOR,Jordan,2014,0.369
+excl_place,JOR,Jordan,2015,0.369
+excl_place,JOR,Jordan,2016,0.369
+excl_place,JOR,Jordan,2017,0.369
+excl_place,JOR,Jordan,2018,0.369
+excl_place,JOR,Jordan,2019,0.355
+excl_place,JOR,Jordan,2020,0.355
+excl_place,JOR,Jordan,2021,0.373
+excl_place,JOR,Jordan,2022,0.373
+excl_place,JOR,Jordan,2023,0.188
+excl_place,KEN,Kenya,2000,0.489
+excl_place,KEN,Kenya,2001,0.489
+excl_place,KEN,Kenya,2002,0.489
+excl_place,KEN,Kenya,2003,0.482
+excl_place,KEN,Kenya,2004,0.482
+excl_place,KEN,Kenya,2005,0.449
+excl_place,KEN,Kenya,2006,0.443
+excl_place,KEN,Kenya,2007,0.433
+excl_place,KEN,Kenya,2008,0.425
+excl_place,KEN,Kenya,2009,0.425
+excl_place,KEN,Kenya,2010,0.419
+excl_place,KEN,Kenya,2011,0.419
+excl_place,KEN,Kenya,2012,0.419
+excl_place,KEN,Kenya,2013,0.414
+excl_place,KEN,Kenya,2014,0.417
+excl_place,KEN,Kenya,2015,0.417
+excl_place,KEN,Kenya,2016,0.417
+excl_place,KEN,Kenya,2017,0.417
+excl_place,KEN,Kenya,2018,0.417
+excl_place,KEN,Kenya,2019,0.424
+excl_place,KEN,Kenya,2020,0.461
+excl_place,KEN,Kenya,2021,0.422
+excl_place,KEN,Kenya,2022,0.419
+excl_place,KEN,Kenya,2023,0.419
+excl_place,MEX,Mexico,2000,0.545
+excl_place,MEX,Mexico,2001,0.529
+excl_place,MEX,Mexico,2002,0.529
+excl_place,MEX,Mexico,2003,0.529
+excl_place,MEX,Mexico,2004,0.529
+excl_place,MEX,Mexico,2005,0.529
+excl_place,MEX,Mexico,2006,0.529
+excl_place,MEX,Mexico,2007,0.532
+excl_place,MEX,Mexico,2008,0.532
+excl_place,MEX,Mexico,2009,0.532
+excl_place,MEX,Mexico,2010,0.532
+excl_place,MEX,Mexico,2011,0.532
+excl_place,MEX,Mexico,2012,0.519
+excl_place,MEX,Mexico,2013,0.519
+excl_place,MEX,Mexico,2014,0.519
+excl_place,MEX,Mexico,2015,0.519
+excl_place,MEX,Mexico,2016,0.519
+excl_place,MEX,Mexico,2017,0.519
+excl_place,MEX,Mexico,2018,0.519
+excl_place,MEX,Mexico,2019,0.519
+excl_place,MEX,Mexico,2020,0.519
+excl_place,MEX,Mexico,2021,0.507
+excl_place,MEX,Mexico,2022,0.552
+excl_place,MEX,Mexico,2023,0.552
+excl_place,NGA,Nigeria,2000,0.675
+excl_place,NGA,Nigeria,2001,0.675
+excl_place,NGA,Nigeria,2002,0.675
+excl_place,NGA,Nigeria,2003,0.675
+excl_place,NGA,Nigeria,2004,0.675
+excl_place,NGA,Nigeria,2005,0.678
+excl_place,NGA,Nigeria,2006,0.667
+excl_place,NGA,Nigeria,2007,0.667
+excl_place,NGA,Nigeria,2008,0.667
+excl_place,NGA,Nigeria,2009,0.672
+excl_place,NGA,Nigeria,2010,0.672
+excl_place,NGA,Nigeria,2011,0.672
+excl_place,NGA,Nigeria,2012,0.672
+excl_place,NGA,Nigeria,2013,0.672
+excl_place,NGA,Nigeria,2014,0.672
+excl_place,NGA,Nigeria,2015,0.672
+excl_place,NGA,Nigeria,2016,0.672
+excl_place,NGA,Nigeria,2017,0.672
+excl_place,NGA,Nigeria,2018,0.672
+excl_place,NGA,Nigeria,2019,0.661
+excl_place,NGA,Nigeria,2020,0.667
+excl_place,NGA,Nigeria,2021,0.674
+excl_place,NGA,Nigeria,2022,0.661
+excl_place,NGA,Nigeria,2023,0.632
+excl_place,POL,Poland,2000,0.107
+excl_place,POL,Poland,2001,0.107
+excl_place,POL,Poland,2002,0.101
+excl_place,POL,Poland,2003,0.101
+excl_place,POL,Poland,2004,0.108
+excl_place,POL,Poland,2005,0.106
+excl_place,POL,Poland,2006,0.109
+excl_place,POL,Poland,2007,0.106
+excl_place,POL,Poland,2008,0.11
+excl_place,POL,Poland,2009,0.108
+excl_place,POL,Poland,2010,0.105
+excl_place,POL,Poland,2011,0.105
+excl_place,POL,Poland,2012,0.105
+excl_place,POL,Poland,2013,0.105
+excl_place,POL,Poland,2014,0.105
+excl_place,POL,Poland,2015,0.103
+excl_place,POL,Poland,2016,0.106
+excl_place,POL,Poland,2017,0.105
+excl_place,POL,Poland,2018,0.105
+excl_place,POL,Poland,2019,0.102
+excl_place,POL,Poland,2020,0.109
+excl_place,POL,Poland,2021,0.107
+excl_place,POL,Poland,2022,0.107
+excl_place,POL,Poland,2023,0.1
+excl_place,ROU,Romania,2000,0.184
+excl_place,ROU,Romania,2001,0.184
+excl_place,ROU,Romania,2002,0.184
+excl_place,ROU,Romania,2003,0.184
+excl_place,ROU,Romania,2004,0.184
+excl_place,ROU,Romania,2005,0.174
+excl_place,ROU,Romania,2006,0.174
+excl_place,ROU,Romania,2007,0.174
+excl_place,ROU,Romania,2008,0.174
+excl_place,ROU,Romania,2009,0.174
+excl_place,ROU,Romania,2010,0.174
+excl_place,ROU,Romania,2011,0.174
+excl_place,ROU,Romania,2012,0.174
+excl_place,ROU,Romania,2013,0.174
+excl_place,ROU,Romania,2014,0.174
+excl_place,ROU,Romania,2015,0.174
+excl_place,ROU,Romania,2016,0.174
+excl_place,ROU,Romania,2017,0.174
+excl_place,ROU,Romania,2018,0.174
+excl_place,ROU,Romania,2019,0.164
+excl_place,ROU,Romania,2020,0.162
+excl_place,ROU,Romania,2021,0.189
+excl_place,ROU,Romania,2022,0.242
+excl_place,ROU,Romania,2023,0.157
+excl_place,SAU,Saudi Arabia,2000,0.508
+excl_place,SAU,Saudi Arabia,2001,0.508
+excl_place,SAU,Saudi Arabia,2002,0.508
+excl_place,SAU,Saudi Arabia,2003,0.478
+excl_place,SAU,Saudi Arabia,2004,0.441
+excl_place,SAU,Saudi Arabia,2005,0.347
+excl_place,SAU,Saudi Arabia,2006,0.347
+excl_place,SAU,Saudi Arabia,2007,0.347
+excl_place,SAU,Saudi Arabia,2008,0.327
+excl_place,SAU,Saudi Arabia,2009,0.327
+excl_place,SAU,Saudi Arabia,2010,0.327
+excl_place,SAU,Saudi Arabia,2011,0.327
+excl_place,SAU,Saudi Arabia,2012,0.327
+excl_place,SAU,Saudi Arabia,2013,0.327
+excl_place,SAU,Saudi Arabia,2014,0.327
+excl_place,SAU,Saudi Arabia,2015,0.327
+excl_place,SAU,Saudi Arabia,2016,0.327
+excl_place,SAU,Saudi Arabia,2017,0.327
+excl_place,SAU,Saudi Arabia,2018,0.327
+excl_place,SAU,Saudi Arabia,2019,0.327
+excl_place,SAU,Saudi Arabia,2020,0.327
+excl_place,SAU,Saudi Arabia,2021,0.327
+excl_place,SAU,Saudi Arabia,2022,0.298
+excl_place,SAU,Saudi Arabia,2023,0.298
+excl_place,SEN,Senegal,2000,0.216
+excl_place,SEN,Senegal,2001,0.216
+excl_place,SEN,Senegal,2002,0.216
+excl_place,SEN,Senegal,2003,0.216
+excl_place,SEN,Senegal,2004,0.216
+excl_place,SEN,Senegal,2005,0.216
+excl_place,SEN,Senegal,2006,0.221
+excl_place,SEN,Senegal,2007,0.221
+excl_place,SEN,Senegal,2008,0.221
+excl_place,SEN,Senegal,2009,0.221
+excl_place,SEN,Senegal,2010,0.221
+excl_place,SEN,Senegal,2011,0.221
+excl_place,SEN,Senegal,2012,0.221
+excl_place,SEN,Senegal,2013,0.221
+excl_place,SEN,Senegal,2014,0.221
+excl_place,SEN,Senegal,2015,0.221
+excl_place,SEN,Senegal,2016,0.221
+excl_place,SEN,Senegal,2017,0.221
+excl_place,SEN,Senegal,2018,0.221
+excl_place,SEN,Senegal,2019,0.234
+excl_place,SEN,Senegal,2020,0.281
+excl_place,SEN,Senegal,2021,0.281
+excl_place,SEN,Senegal,2022,0.298
+excl_place,SEN,Senegal,2023,0.298
+excl_place,SLV,El Salvador,2000,0.732
+excl_place,SLV,El Salvador,2001,0.732
+excl_place,SLV,El Salvador,2002,0.732
+excl_place,SLV,El Salvador,2003,0.732
+excl_place,SLV,El Salvador,2004,0.732
+excl_place,SLV,El Salvador,2005,0.732
+excl_place,SLV,El Salvador,2006,0.732
+excl_place,SLV,El Salvador,2007,0.732
+excl_place,SLV,El Salvador,2008,0.732
+excl_place,SLV,El Salvador,2009,0.713
+excl_place,SLV,El Salvador,2010,0.713
+excl_place,SLV,El Salvador,2011,0.713
+excl_place,SLV,El Salvador,2012,0.713
+excl_place,SLV,El Salvador,2013,0.713
+excl_place,SLV,El Salvador,2014,0.713
+excl_place,SLV,El Salvador,2015,0.713
+excl_place,SLV,El Salvador,2016,0.7
+excl_place,SLV,El Salvador,2017,0.7
+excl_place,SLV,El Salvador,2018,0.7
+excl_place,SLV,El Salvador,2019,0.723
+excl_place,SLV,El Salvador,2020,0.718
+excl_place,SLV,El Salvador,2021,0.717
+excl_place,SLV,El Salvador,2022,0.717
+excl_place,SLV,El Salvador,2023,0.76
+excl_place,TUR,Turkiye,2000,0.32
+excl_place,TUR,Turkiye,2001,0.32
+excl_place,TUR,Turkiye,2002,0.307
+excl_place,TUR,Turkiye,2003,0.3
+excl_place,TUR,Turkiye,2004,0.3
+excl_place,TUR,Turkiye,2005,0.3
+excl_place,TUR,Turkiye,2006,0.3
+excl_place,TUR,Turkiye,2007,0.3
+excl_place,TUR,Turkiye,2008,0.306
+excl_place,TUR,Turkiye,2009,0.306
+excl_place,TUR,Turkiye,2010,0.235
+excl_place,TUR,Turkiye,2011,0.235
+excl_place,TUR,Turkiye,2012,0.235
+excl_place,TUR,Turkiye,2013,0.235
+excl_place,TUR,Turkiye,2014,0.235
+excl_place,TUR,Turkiye,2015,0.235
+excl_place,TUR,Turkiye,2016,0.235
+excl_place,TUR,Turkiye,2017,0.235
+excl_place,TUR,Turkiye,2018,0.235
+excl_place,TUR,Turkiye,2019,0.272
+excl_place,TUR,Turkiye,2020,0.294
+excl_place,TUR,Turkiye,2021,0.327
+excl_place,TUR,Turkiye,2022,0.3
+excl_place,TUR,Turkiye,2023,0.309
+excl_place,TZA,Tanzania,2000,0.436
+excl_place,TZA,Tanzania,2001,0.436
+excl_place,TZA,Tanzania,2002,0.436
+excl_place,TZA,Tanzania,2003,0.436
+excl_place,TZA,Tanzania,2004,0.436
+excl_place,TZA,Tanzania,2005,0.436
+excl_place,TZA,Tanzania,2006,0.436
+excl_place,TZA,Tanzania,2007,0.436
+excl_place,TZA,Tanzania,2008,0.436
+excl_place,TZA,Tanzania,2009,0.436
+excl_place,TZA,Tanzania,2010,0.436
+excl_place,TZA,Tanzania,2011,0.438
+excl_place,TZA,Tanzania,2012,0.438
+excl_place,TZA,Tanzania,2013,0.444
+excl_place,TZA,Tanzania,2014,0.444
+excl_place,TZA,Tanzania,2015,0.444
+excl_place,TZA,Tanzania,2016,0.407
+excl_place,TZA,Tanzania,2017,0.403
+excl_place,TZA,Tanzania,2018,0.403
+excl_place,TZA,Tanzania,2019,0.403
+excl_place,TZA,Tanzania,2020,0.403
+excl_place,TZA,Tanzania,2021,0.403
+excl_place,TZA,Tanzania,2022,0.386
+excl_place,TZA,Tanzania,2023,0.348
+excl_place,UGA,Uganda,2000,0.625
+excl_place,UGA,Uganda,2001,0.625
+excl_place,UGA,Uganda,2002,0.624
+excl_place,UGA,Uganda,2003,0.624
+excl_place,UGA,Uganda,2004,0.624
+excl_place,UGA,Uganda,2005,0.587
+excl_place,UGA,Uganda,2006,0.569
+excl_place,UGA,Uganda,2007,0.569
+excl_place,UGA,Uganda,2008,0.569
+excl_place,UGA,Uganda,2009,0.569
+excl_place,UGA,Uganda,2010,0.569
+excl_place,UGA,Uganda,2011,0.569
+excl_place,UGA,Uganda,2012,0.569
+excl_place,UGA,Uganda,2013,0.57
+excl_place,UGA,Uganda,2014,0.569
+excl_place,UGA,Uganda,2015,0.569
+excl_place,UGA,Uganda,2016,0.57
+excl_place,UGA,Uganda,2017,0.57
+excl_place,UGA,Uganda,2018,0.57
+excl_place,UGA,Uganda,2019,0.57
+excl_place,UGA,Uganda,2020,0.584
+excl_place,UGA,Uganda,2021,0.579
+excl_place,UGA,Uganda,2022,0.548
+excl_place,UGA,Uganda,2023,0.616
+excl_place,UKR,Ukraine,2000,0.152
+excl_place,UKR,Ukraine,2001,0.152
+excl_place,UKR,Ukraine,2002,0.138
+excl_place,UKR,Ukraine,2003,0.138
+excl_place,UKR,Ukraine,2004,0.152
+excl_place,UKR,Ukraine,2005,0.154
+excl_place,UKR,Ukraine,2006,0.154
+excl_place,UKR,Ukraine,2007,0.142
+excl_place,UKR,Ukraine,2008,0.148
+excl_place,UKR,Ukraine,2009,0.143
+excl_place,UKR,Ukraine,2010,0.139
+excl_place,UKR,Ukraine,2011,0.144
+excl_place,UKR,Ukraine,2012,0.144
+excl_place,UKR,Ukraine,2013,0.144
+excl_place,UKR,Ukraine,2014,0.153
+excl_place,UKR,Ukraine,2015,0.158
+excl_place,UKR,Ukraine,2016,0.153
+excl_place,UKR,Ukraine,2017,0.153
+excl_place,UKR,Ukraine,2018,0.145
+excl_place,UKR,Ukraine,2019,0.147
+excl_place,UKR,Ukraine,2020,0.182
+excl_place,UKR,Ukraine,2021,0.17
+excl_place,UKR,Ukraine,2022,0.167
+excl_place,UKR,Ukraine,2023,0.205
+excl_place,USA,United States,2000,0.07
+excl_place,USA,United States,2001,0.07
+excl_place,USA,United States,2002,0.07
+excl_place,USA,United States,2003,0.07
+excl_place,USA,United States,2004,0.07
+excl_place,USA,United States,2005,0.07
+excl_place,USA,United States,2006,0.07
+excl_place,USA,United States,2007,0.07
+excl_place,USA,United States,2008,0.07
+excl_place,USA,United States,2009,0.07
+excl_place,USA,United States,2010,0.063
+excl_place,USA,United States,2011,0.063
+excl_place,USA,United States,2012,0.063
+excl_place,USA,United States,2013,0.063
+excl_place,USA,United States,2014,0.063
+excl_place,USA,United States,2015,0.063
+excl_place,USA,United States,2016,0.06
+excl_place,USA,United States,2017,0.06
+excl_place,USA,United States,2018,0.064
+excl_place,USA,United States,2019,0.064
+excl_place,USA,United States,2020,0.066
+excl_place,USA,United States,2021,0.097
+excl_place,USA,United States,2022,0.111
+excl_place,USA,United States,2023,0.09
+excl_social,ARE,United Arab Emirates,2000,0.717
+excl_social,ARE,United Arab Emirates,2001,0.717
+excl_social,ARE,United Arab Emirates,2002,0.717
+excl_social,ARE,United Arab Emirates,2003,0.717
+excl_social,ARE,United Arab Emirates,2004,0.744
+excl_social,ARE,United Arab Emirates,2005,0.691
+excl_social,ARE,United Arab Emirates,2006,0.691
+excl_social,ARE,United Arab Emirates,2007,0.691
+excl_social,ARE,United Arab Emirates,2008,0.691
+excl_social,ARE,United Arab Emirates,2009,0.691
+excl_social,ARE,United Arab Emirates,2010,0.673
+excl_social,ARE,United Arab Emirates,2011,0.66
+excl_social,ARE,United Arab Emirates,2012,0.66
+excl_social,ARE,United Arab Emirates,2013,0.66
+excl_social,ARE,United Arab Emirates,2014,0.66
+excl_social,ARE,United Arab Emirates,2015,0.66
+excl_social,ARE,United Arab Emirates,2016,0.66
+excl_social,ARE,United Arab Emirates,2017,0.66
+excl_social,ARE,United Arab Emirates,2018,0.66
+excl_social,ARE,United Arab Emirates,2019,0.66
+excl_social,ARE,United Arab Emirates,2020,0.705
+excl_social,ARE,United Arab Emirates,2021,0.703
+excl_social,ARE,United Arab Emirates,2022,0.704
+excl_social,ARE,United Arab Emirates,2023,0.704
+excl_social,ARG,Argentina,2000,0.09
+excl_social,ARG,Argentina,2001,0.09
+excl_social,ARG,Argentina,2002,0.1
+excl_social,ARG,Argentina,2003,0.109
+excl_social,ARG,Argentina,2004,0.109
+excl_social,ARG,Argentina,2005,0.102
+excl_social,ARG,Argentina,2006,0.102
+excl_social,ARG,Argentina,2007,0.102
+excl_social,ARG,Argentina,2008,0.102
+excl_social,ARG,Argentina,2009,0.102
+excl_social,ARG,Argentina,2010,0.102
+excl_social,ARG,Argentina,2011,0.102
+excl_social,ARG,Argentina,2012,0.117
+excl_social,ARG,Argentina,2013,0.117
+excl_social,ARG,Argentina,2014,0.117
+excl_social,ARG,Argentina,2015,0.117
+excl_social,ARG,Argentina,2016,0.119
+excl_social,ARG,Argentina,2017,0.124
+excl_social,ARG,Argentina,2018,0.129
+excl_social,ARG,Argentina,2019,0.118
+excl_social,ARG,Argentina,2020,0.124
+excl_social,ARG,Argentina,2021,0.137
+excl_social,ARG,Argentina,2022,0.133
+excl_social,ARG,Argentina,2023,0.126
+excl_social,BRA,Brazil,2000,0.235
+excl_social,BRA,Brazil,2001,0.232
+excl_social,BRA,Brazil,2002,0.178
+excl_social,BRA,Brazil,2003,0.178
+excl_social,BRA,Brazil,2004,0.178
+excl_social,BRA,Brazil,2005,0.186
+excl_social,BRA,Brazil,2006,0.186
+excl_social,BRA,Brazil,2007,0.182
+excl_social,BRA,Brazil,2008,0.182
+excl_social,BRA,Brazil,2009,0.182
+excl_social,BRA,Brazil,2010,0.162
+excl_social,BRA,Brazil,2011,0.162
+excl_social,BRA,Brazil,2012,0.162
+excl_social,BRA,Brazil,2013,0.162
+excl_social,BRA,Brazil,2014,0.162
+excl_social,BRA,Brazil,2015,0.162
+excl_social,BRA,Brazil,2016,0.203
+excl_social,BRA,Brazil,2017,0.201
+excl_social,BRA,Brazil,2018,0.207
+excl_social,BRA,Brazil,2019,0.22
+excl_social,BRA,Brazil,2020,0.21
+excl_social,BRA,Brazil,2021,0.254
+excl_social,BRA,Brazil,2022,0.274
+excl_social,BRA,Brazil,2023,0.197
+excl_social,CIV,Cote d'Ivoire,2000,0.352
+excl_social,CIV,Cote d'Ivoire,2001,0.352
+excl_social,CIV,Cote d'Ivoire,2002,0.337
+excl_social,CIV,Cote d'Ivoire,2003,0.326
+excl_social,CIV,Cote d'Ivoire,2004,0.325
+excl_social,CIV,Cote d'Ivoire,2005,0.325
+excl_social,CIV,Cote d'Ivoire,2006,0.325
+excl_social,CIV,Cote d'Ivoire,2007,0.321
+excl_social,CIV,Cote d'Ivoire,2008,0.321
+excl_social,CIV,Cote d'Ivoire,2009,0.313
+excl_social,CIV,Cote d'Ivoire,2010,0.317
+excl_social,CIV,Cote d'Ivoire,2011,0.289
+excl_social,CIV,Cote d'Ivoire,2012,0.289
+excl_social,CIV,Cote d'Ivoire,2013,0.294
+excl_social,CIV,Cote d'Ivoire,2014,0.283
+excl_social,CIV,Cote d'Ivoire,2015,0.288
+excl_social,CIV,Cote d'Ivoire,2016,0.274
+excl_social,CIV,Cote d'Ivoire,2017,0.275
+excl_social,CIV,Cote d'Ivoire,2018,0.283
+excl_social,CIV,Cote d'Ivoire,2019,0.283
+excl_social,CIV,Cote d'Ivoire,2020,0.364
+excl_social,CIV,Cote d'Ivoire,2021,0.368
+excl_social,CIV,Cote d'Ivoire,2022,0.388
+excl_social,CIV,Cote d'Ivoire,2023,0.388
+excl_social,COL,Colombia,2000,0.408
+excl_social,COL,Colombia,2001,0.408
+excl_social,COL,Colombia,2002,0.449
+excl_social,COL,Colombia,2003,0.449
+excl_social,COL,Colombia,2004,0.449
+excl_social,COL,Colombia,2005,0.449
+excl_social,COL,Colombia,2006,0.449
+excl_social,COL,Colombia,2007,0.446
+excl_social,COL,Colombia,2008,0.445
+excl_social,COL,Colombia,2009,0.433
+excl_social,COL,Colombia,2010,0.422
+excl_social,COL,Colombia,2011,0.413
+excl_social,COL,Colombia,2012,0.413
+excl_social,COL,Colombia,2013,0.401
+excl_social,COL,Colombia,2014,0.401
+excl_social,COL,Colombia,2015,0.401
+excl_social,COL,Colombia,2016,0.408
+excl_social,COL,Colombia,2017,0.408
+excl_social,COL,Colombia,2018,0.422
+excl_social,COL,Colombia,2019,0.45
+excl_social,COL,Colombia,2020,0.488
+excl_social,COL,Colombia,2021,0.494
+excl_social,COL,Colombia,2022,0.46
+excl_social,COL,Colombia,2023,0.479
+excl_social,CRI,Costa Rica,2000,0.051
+excl_social,CRI,Costa Rica,2001,0.051
+excl_social,CRI,Costa Rica,2002,0.051
+excl_social,CRI,Costa Rica,2003,0.051
+excl_social,CRI,Costa Rica,2004,0.051
+excl_social,CRI,Costa Rica,2005,0.051
+excl_social,CRI,Costa Rica,2006,0.051
+excl_social,CRI,Costa Rica,2007,0.051
+excl_social,CRI,Costa Rica,2008,0.051
+excl_social,CRI,Costa Rica,2009,0.051
+excl_social,CRI,Costa Rica,2010,0.051
+excl_social,CRI,Costa Rica,2011,0.051
+excl_social,CRI,Costa Rica,2012,0.052
+excl_social,CRI,Costa Rica,2013,0.052
+excl_social,CRI,Costa Rica,2014,0.052
+excl_social,CRI,Costa Rica,2015,0.046
+excl_social,CRI,Costa Rica,2016,0.046
+excl_social,CRI,Costa Rica,2017,0.046
+excl_social,CRI,Costa Rica,2018,0.048
+excl_social,CRI,Costa Rica,2019,0.048
+excl_social,CRI,Costa Rica,2020,0.048
+excl_social,CRI,Costa Rica,2021,0.049
+excl_social,CRI,Costa Rica,2022,0.049
+excl_social,CRI,Costa Rica,2023,0.058
+excl_social,DEU,Germany,2000,0.022
+excl_social,DEU,Germany,2001,0.022
+excl_social,DEU,Germany,2002,0.022
+excl_social,DEU,Germany,2003,0.022
+excl_social,DEU,Germany,2004,0.022
+excl_social,DEU,Germany,2005,0.022
+excl_social,DEU,Germany,2006,0.022
+excl_social,DEU,Germany,2007,0.022
+excl_social,DEU,Germany,2008,0.022
+excl_social,DEU,Germany,2009,0.022
+excl_social,DEU,Germany,2010,0.022
+excl_social,DEU,Germany,2011,0.022
+excl_social,DEU,Germany,2012,0.022
+excl_social,DEU,Germany,2013,0.022
+excl_social,DEU,Germany,2014,0.022
+excl_social,DEU,Germany,2015,0.022
+excl_social,DEU,Germany,2016,0.022
+excl_social,DEU,Germany,2017,0.022
+excl_social,DEU,Germany,2018,0.022
+excl_social,DEU,Germany,2019,0.018
+excl_social,DEU,Germany,2020,0.022
+excl_social,DEU,Germany,2021,0.022
+excl_social,DEU,Germany,2022,0.022
+excl_social,DEU,Germany,2023,0.022
+excl_social,ETH,Ethiopia,2000,0.886
+excl_social,ETH,Ethiopia,2001,0.886
+excl_social,ETH,Ethiopia,2002,0.886
+excl_social,ETH,Ethiopia,2003,0.886
+excl_social,ETH,Ethiopia,2004,0.886
+excl_social,ETH,Ethiopia,2005,0.886
+excl_social,ETH,Ethiopia,2006,0.886
+excl_social,ETH,Ethiopia,2007,0.886
+excl_social,ETH,Ethiopia,2008,0.886
+excl_social,ETH,Ethiopia,2009,0.886
+excl_social,ETH,Ethiopia,2010,0.885
+excl_social,ETH,Ethiopia,2011,0.885
+excl_social,ETH,Ethiopia,2012,0.891
+excl_social,ETH,Ethiopia,2013,0.883
+excl_social,ETH,Ethiopia,2014,0.887
+excl_social,ETH,Ethiopia,2015,0.884
+excl_social,ETH,Ethiopia,2016,0.888
+excl_social,ETH,Ethiopia,2017,0.891
+excl_social,ETH,Ethiopia,2018,0.868
+excl_social,ETH,Ethiopia,2019,0.807
+excl_social,ETH,Ethiopia,2020,0.791
+excl_social,ETH,Ethiopia,2021,0.784
+excl_social,ETH,Ethiopia,2022,0.816
+excl_social,ETH,Ethiopia,2023,0.788
+excl_social,GBR,United Kingdom,2000,0.094
+excl_social,GBR,United Kingdom,2001,0.094
+excl_social,GBR,United Kingdom,2002,0.094
+excl_social,GBR,United Kingdom,2003,0.094
+excl_social,GBR,United Kingdom,2004,0.094
+excl_social,GBR,United Kingdom,2005,0.094
+excl_social,GBR,United Kingdom,2006,0.094
+excl_social,GBR,United Kingdom,2007,0.094
+excl_social,GBR,United Kingdom,2008,0.094
+excl_social,GBR,United Kingdom,2009,0.094
+excl_social,GBR,United Kingdom,2010,0.094
+excl_social,GBR,United Kingdom,2011,0.094
+excl_social,GBR,United Kingdom,2012,0.095
+excl_social,GBR,United Kingdom,2013,0.101
+excl_social,GBR,United Kingdom,2014,0.101
+excl_social,GBR,United Kingdom,2015,0.101
+excl_social,GBR,United Kingdom,2016,0.101
+excl_social,GBR,United Kingdom,2017,0.092
+excl_social,GBR,United Kingdom,2018,0.105
+excl_social,GBR,United Kingdom,2019,0.131
+excl_social,GBR,United Kingdom,2020,0.125
+excl_social,GBR,United Kingdom,2021,0.128
+excl_social,GBR,United Kingdom,2022,0.151
+excl_social,GBR,United Kingdom,2023,0.135
+excl_social,GHA,Ghana,2000,0.222
+excl_social,GHA,Ghana,2001,0.221
+excl_social,GHA,Ghana,2002,0.221
+excl_social,GHA,Ghana,2003,0.221
+excl_social,GHA,Ghana,2004,0.221
+excl_social,GHA,Ghana,2005,0.221
+excl_social,GHA,Ghana,2006,0.221
+excl_social,GHA,Ghana,2007,0.221
+excl_social,GHA,Ghana,2008,0.221
+excl_social,GHA,Ghana,2009,0.221
+excl_social,GHA,Ghana,2010,0.221
+excl_social,GHA,Ghana,2011,0.221
+excl_social,GHA,Ghana,2012,0.221
+excl_social,GHA,Ghana,2013,0.243
+excl_social,GHA,Ghana,2014,0.243
+excl_social,GHA,Ghana,2015,0.263
+excl_social,GHA,Ghana,2016,0.246
+excl_social,GHA,Ghana,2017,0.246
+excl_social,GHA,Ghana,2018,0.248
+excl_social,GHA,Ghana,2019,0.222
+excl_social,GHA,Ghana,2020,0.26
+excl_social,GHA,Ghana,2021,0.26
+excl_social,GHA,Ghana,2022,0.254
+excl_social,GHA,Ghana,2023,0.253
+excl_social,GTM,Guatemala,2000,0.822
+excl_social,GTM,Guatemala,2001,0.822
+excl_social,GTM,Guatemala,2002,0.822
+excl_social,GTM,Guatemala,2003,0.822
+excl_social,GTM,Guatemala,2004,0.822
+excl_social,GTM,Guatemala,2005,0.82
+excl_social,GTM,Guatemala,2006,0.82
+excl_social,GTM,Guatemala,2007,0.82
+excl_social,GTM,Guatemala,2008,0.808
+excl_social,GTM,Guatemala,2009,0.808
+excl_social,GTM,Guatemala,2010,0.814
+excl_social,GTM,Guatemala,2011,0.814
+excl_social,GTM,Guatemala,2012,0.814
+excl_social,GTM,Guatemala,2013,0.803
+excl_social,GTM,Guatemala,2014,0.798
+excl_social,GTM,Guatemala,2015,0.807
+excl_social,GTM,Guatemala,2016,0.807
+excl_social,GTM,Guatemala,2017,0.813
+excl_social,GTM,Guatemala,2018,0.809
+excl_social,GTM,Guatemala,2019,0.732
+excl_social,GTM,Guatemala,2020,0.746
+excl_social,GTM,Guatemala,2021,0.761
+excl_social,GTM,Guatemala,2022,0.765
+excl_social,GTM,Guatemala,2023,0.738
+excl_social,HND,Honduras,2000,0.423
+excl_social,HND,Honduras,2001,0.423
+excl_social,HND,Honduras,2002,0.423
+excl_social,HND,Honduras,2003,0.423
+excl_social,HND,Honduras,2004,0.423
+excl_social,HND,Honduras,2005,0.423
+excl_social,HND,Honduras,2006,0.429
+excl_social,HND,Honduras,2007,0.429
+excl_social,HND,Honduras,2008,0.429
+excl_social,HND,Honduras,2009,0.453
+excl_social,HND,Honduras,2010,0.446
+excl_social,HND,Honduras,2011,0.44
+excl_social,HND,Honduras,2012,0.44
+excl_social,HND,Honduras,2013,0.44
+excl_social,HND,Honduras,2014,0.44
+excl_social,HND,Honduras,2015,0.44
+excl_social,HND,Honduras,2016,0.44
+excl_social,HND,Honduras,2017,0.442
+excl_social,HND,Honduras,2018,0.442
+excl_social,HND,Honduras,2019,0.449
+excl_social,HND,Honduras,2020,0.449
+excl_social,HND,Honduras,2021,0.438
+excl_social,HND,Honduras,2022,0.372
+excl_social,HND,Honduras,2023,0.426
+excl_social,HUN,Hungary,2000,0.138
+excl_social,HUN,Hungary,2001,0.138
+excl_social,HUN,Hungary,2002,0.138
+excl_social,HUN,Hungary,2003,0.138
+excl_social,HUN,Hungary,2004,0.138
+excl_social,HUN,Hungary,2005,0.138
+excl_social,HUN,Hungary,2006,0.138
+excl_social,HUN,Hungary,2007,0.138
+excl_social,HUN,Hungary,2008,0.138
+excl_social,HUN,Hungary,2009,0.138
+excl_social,HUN,Hungary,2010,0.179
+excl_social,HUN,Hungary,2011,0.179
+excl_social,HUN,Hungary,2012,0.179
+excl_social,HUN,Hungary,2013,0.177
+excl_social,HUN,Hungary,2014,0.184
+excl_social,HUN,Hungary,2015,0.184
+excl_social,HUN,Hungary,2016,0.186
+excl_social,HUN,Hungary,2017,0.184
+excl_social,HUN,Hungary,2018,0.195
+excl_social,HUN,Hungary,2019,0.216
+excl_social,HUN,Hungary,2020,0.216
+excl_social,HUN,Hungary,2021,0.275
+excl_social,HUN,Hungary,2022,0.271
+excl_social,HUN,Hungary,2023,0.307
+excl_social,JOR,Jordan,2000,0.49
+excl_social,JOR,Jordan,2001,0.49
+excl_social,JOR,Jordan,2002,0.49
+excl_social,JOR,Jordan,2003,0.49
+excl_social,JOR,Jordan,2004,0.49
+excl_social,JOR,Jordan,2005,0.49
+excl_social,JOR,Jordan,2006,0.49
+excl_social,JOR,Jordan,2007,0.49
+excl_social,JOR,Jordan,2008,0.49
+excl_social,JOR,Jordan,2009,0.49
+excl_social,JOR,Jordan,2010,0.49
+excl_social,JOR,Jordan,2011,0.49
+excl_social,JOR,Jordan,2012,0.48
+excl_social,JOR,Jordan,2013,0.494
+excl_social,JOR,Jordan,2014,0.494
+excl_social,JOR,Jordan,2015,0.494
+excl_social,JOR,Jordan,2016,0.476
+excl_social,JOR,Jordan,2017,0.469
+excl_social,JOR,Jordan,2018,0.469
+excl_social,JOR,Jordan,2019,0.453
+excl_social,JOR,Jordan,2020,0.489
+excl_social,JOR,Jordan,2021,0.449
+excl_social,JOR,Jordan,2022,0.5
+excl_social,JOR,Jordan,2023,0.397
+excl_social,KEN,Kenya,2000,0.657
+excl_social,KEN,Kenya,2001,0.657
+excl_social,KEN,Kenya,2002,0.657
+excl_social,KEN,Kenya,2003,0.503
+excl_social,KEN,Kenya,2004,0.503
+excl_social,KEN,Kenya,2005,0.503
+excl_social,KEN,Kenya,2006,0.503
+excl_social,KEN,Kenya,2007,0.503
+excl_social,KEN,Kenya,2008,0.503
+excl_social,KEN,Kenya,2009,0.505
+excl_social,KEN,Kenya,2010,0.496
+excl_social,KEN,Kenya,2011,0.496
+excl_social,KEN,Kenya,2012,0.496
+excl_social,KEN,Kenya,2013,0.486
+excl_social,KEN,Kenya,2014,0.486
+excl_social,KEN,Kenya,2015,0.486
+excl_social,KEN,Kenya,2016,0.487
+excl_social,KEN,Kenya,2017,0.491
+excl_social,KEN,Kenya,2018,0.481
+excl_social,KEN,Kenya,2019,0.41
+excl_social,KEN,Kenya,2020,0.416
+excl_social,KEN,Kenya,2021,0.406
+excl_social,KEN,Kenya,2022,0.392
+excl_social,KEN,Kenya,2023,0.402
+excl_social,MEX,Mexico,2000,0.572
+excl_social,MEX,Mexico,2001,0.572
+excl_social,MEX,Mexico,2002,0.572
+excl_social,MEX,Mexico,2003,0.542
+excl_social,MEX,Mexico,2004,0.542
+excl_social,MEX,Mexico,2005,0.542
+excl_social,MEX,Mexico,2006,0.542
+excl_social,MEX,Mexico,2007,0.542
+excl_social,MEX,Mexico,2008,0.542
+excl_social,MEX,Mexico,2009,0.542
+excl_social,MEX,Mexico,2010,0.532
+excl_social,MEX,Mexico,2011,0.532
+excl_social,MEX,Mexico,2012,0.518
+excl_social,MEX,Mexico,2013,0.522
+excl_social,MEX,Mexico,2014,0.509
+excl_social,MEX,Mexico,2015,0.507
+excl_social,MEX,Mexico,2016,0.507
+excl_social,MEX,Mexico,2017,0.503
+excl_social,MEX,Mexico,2018,0.506
+excl_social,MEX,Mexico,2019,0.485
+excl_social,MEX,Mexico,2020,0.486
+excl_social,MEX,Mexico,2021,0.498
+excl_social,MEX,Mexico,2022,0.518
+excl_social,MEX,Mexico,2023,0.515
+excl_social,NGA,Nigeria,2000,0.551
+excl_social,NGA,Nigeria,2001,0.551
+excl_social,NGA,Nigeria,2002,0.551
+excl_social,NGA,Nigeria,2003,0.551
+excl_social,NGA,Nigeria,2004,0.551
+excl_social,NGA,Nigeria,2005,0.551
+excl_social,NGA,Nigeria,2006,0.551
+excl_social,NGA,Nigeria,2007,0.551
+excl_social,NGA,Nigeria,2008,0.551
+excl_social,NGA,Nigeria,2009,0.551
+excl_social,NGA,Nigeria,2010,0.56
+excl_social,NGA,Nigeria,2011,0.56
+excl_social,NGA,Nigeria,2012,0.56
+excl_social,NGA,Nigeria,2013,0.542
+excl_social,NGA,Nigeria,2014,0.542
+excl_social,NGA,Nigeria,2015,0.552
+excl_social,NGA,Nigeria,2016,0.552
+excl_social,NGA,Nigeria,2017,0.552
+excl_social,NGA,Nigeria,2018,0.552
+excl_social,NGA,Nigeria,2019,0.555
+excl_social,NGA,Nigeria,2020,0.538
+excl_social,NGA,Nigeria,2021,0.554
+excl_social,NGA,Nigeria,2022,0.551
+excl_social,NGA,Nigeria,2023,0.52
+excl_social,POL,Poland,2000,0.061
+excl_social,POL,Poland,2001,0.061
+excl_social,POL,Poland,2002,0.061
+excl_social,POL,Poland,2003,0.061
+excl_social,POL,Poland,2004,0.061
+excl_social,POL,Poland,2005,0.061
+excl_social,POL,Poland,2006,0.061
+excl_social,POL,Poland,2007,0.061
+excl_social,POL,Poland,2008,0.061
+excl_social,POL,Poland,2009,0.061
+excl_social,POL,Poland,2010,0.061
+excl_social,POL,Poland,2011,0.061
+excl_social,POL,Poland,2012,0.061
+excl_social,POL,Poland,2013,0.06
+excl_social,POL,Poland,2014,0.06
+excl_social,POL,Poland,2015,0.06
+excl_social,POL,Poland,2016,0.07
+excl_social,POL,Poland,2017,0.064
+excl_social,POL,Poland,2018,0.064
+excl_social,POL,Poland,2019,0.085
+excl_social,POL,Poland,2020,0.093
+excl_social,POL,Poland,2021,0.111
+excl_social,POL,Poland,2022,0.111
+excl_social,POL,Poland,2023,0.09
+excl_social,ROU,Romania,2000,0.125
+excl_social,ROU,Romania,2001,0.118
+excl_social,ROU,Romania,2002,0.118
+excl_social,ROU,Romania,2003,0.118
+excl_social,ROU,Romania,2004,0.118
+excl_social,ROU,Romania,2005,0.144
+excl_social,ROU,Romania,2006,0.144
+excl_social,ROU,Romania,2007,0.142
+excl_social,ROU,Romania,2008,0.137
+excl_social,ROU,Romania,2009,0.137
+excl_social,ROU,Romania,2010,0.137
+excl_social,ROU,Romania,2011,0.137
+excl_social,ROU,Romania,2012,0.137
+excl_social,ROU,Romania,2013,0.137
+excl_social,ROU,Romania,2014,0.137
+excl_social,ROU,Romania,2015,0.137
+excl_social,ROU,Romania,2016,0.13
+excl_social,ROU,Romania,2017,0.136
+excl_social,ROU,Romania,2018,0.128
+excl_social,ROU,Romania,2019,0.135
+excl_social,ROU,Romania,2020,0.123
+excl_social,ROU,Romania,2021,0.128
+excl_social,ROU,Romania,2022,0.208
+excl_social,ROU,Romania,2023,0.25
+excl_social,SAU,Saudi Arabia,2000,0.775
+excl_social,SAU,Saudi Arabia,2001,0.775
+excl_social,SAU,Saudi Arabia,2002,0.775
+excl_social,SAU,Saudi Arabia,2003,0.775
+excl_social,SAU,Saudi Arabia,2004,0.778
+excl_social,SAU,Saudi Arabia,2005,0.744
+excl_social,SAU,Saudi Arabia,2006,0.744
+excl_social,SAU,Saudi Arabia,2007,0.744
+excl_social,SAU,Saudi Arabia,2008,0.734
+excl_social,SAU,Saudi Arabia,2009,0.734
+excl_social,SAU,Saudi Arabia,2010,0.734
+excl_social,SAU,Saudi Arabia,2011,0.734
+excl_social,SAU,Saudi Arabia,2012,0.734
+excl_social,SAU,Saudi Arabia,2013,0.734
+excl_social,SAU,Saudi Arabia,2014,0.734
+excl_social,SAU,Saudi Arabia,2015,0.737
+excl_social,SAU,Saudi Arabia,2016,0.71
+excl_social,SAU,Saudi Arabia,2017,0.71
+excl_social,SAU,Saudi Arabia,2018,0.674
+excl_social,SAU,Saudi Arabia,2019,0.638
+excl_social,SAU,Saudi Arabia,2020,0.672
+excl_social,SAU,Saudi Arabia,2021,0.672
+excl_social,SAU,Saudi Arabia,2022,0.662
+excl_social,SAU,Saudi Arabia,2023,0.611
+excl_social,SEN,Senegal,2000,0.221
+excl_social,SEN,Senegal,2001,0.221
+excl_social,SEN,Senegal,2002,0.221
+excl_social,SEN,Senegal,2003,0.221
+excl_social,SEN,Senegal,2004,0.221
+excl_social,SEN,Senegal,2005,0.221
+excl_social,SEN,Senegal,2006,0.221
+excl_social,SEN,Senegal,2007,0.221
+excl_social,SEN,Senegal,2008,0.221
+excl_social,SEN,Senegal,2009,0.221
+excl_social,SEN,Senegal,2010,0.221
+excl_social,SEN,Senegal,2011,0.221
+excl_social,SEN,Senegal,2012,0.221
+excl_social,SEN,Senegal,2013,0.225
+excl_social,SEN,Senegal,2014,0.225
+excl_social,SEN,Senegal,2015,0.225
+excl_social,SEN,Senegal,2016,0.232
+excl_social,SEN,Senegal,2017,0.215
+excl_social,SEN,Senegal,2018,0.241
+excl_social,SEN,Senegal,2019,0.237
+excl_social,SEN,Senegal,2020,0.237
+excl_social,SEN,Senegal,2021,0.23
+excl_social,SEN,Senegal,2022,0.273
+excl_social,SEN,Senegal,2023,0.289
+excl_social,SLV,El Salvador,2000,0.51
+excl_social,SLV,El Salvador,2001,0.51
+excl_social,SLV,El Salvador,2002,0.51
+excl_social,SLV,El Salvador,2003,0.51
+excl_social,SLV,El Salvador,2004,0.51
+excl_social,SLV,El Salvador,2005,0.51
+excl_social,SLV,El Salvador,2006,0.51
+excl_social,SLV,El Salvador,2007,0.51
+excl_social,SLV,El Salvador,2008,0.51
+excl_social,SLV,El Salvador,2009,0.503
+excl_social,SLV,El Salvador,2010,0.503
+excl_social,SLV,El Salvador,2011,0.503
+excl_social,SLV,El Salvador,2012,0.503
+excl_social,SLV,El Salvador,2013,0.519
+excl_social,SLV,El Salvador,2014,0.519
+excl_social,SLV,El Salvador,2015,0.519
+excl_social,SLV,El Salvador,2016,0.522
+excl_social,SLV,El Salvador,2017,0.522
+excl_social,SLV,El Salvador,2018,0.513
+excl_social,SLV,El Salvador,2019,0.536
+excl_social,SLV,El Salvador,2020,0.567
+excl_social,SLV,El Salvador,2021,0.557
+excl_social,SLV,El Salvador,2022,0.65
+excl_social,SLV,El Salvador,2023,0.659
+excl_social,TUR,Turkiye,2000,0.469
+excl_social,TUR,Turkiye,2001,0.469
+excl_social,TUR,Turkiye,2002,0.439
+excl_social,TUR,Turkiye,2003,0.4
+excl_social,TUR,Turkiye,2004,0.366
+excl_social,TUR,Turkiye,2005,0.366
+excl_social,TUR,Turkiye,2006,0.366
+excl_social,TUR,Turkiye,2007,0.364
+excl_social,TUR,Turkiye,2008,0.468
+excl_social,TUR,Turkiye,2009,0.482
+excl_social,TUR,Turkiye,2010,0.587
+excl_social,TUR,Turkiye,2011,0.574
+excl_social,TUR,Turkiye,2012,0.585
+excl_social,TUR,Turkiye,2013,0.589
+excl_social,TUR,Turkiye,2014,0.605
+excl_social,TUR,Turkiye,2015,0.611
+excl_social,TUR,Turkiye,2016,0.676
+excl_social,TUR,Turkiye,2017,0.685
+excl_social,TUR,Turkiye,2018,0.681
+excl_social,TUR,Turkiye,2019,0.733
+excl_social,TUR,Turkiye,2020,0.781
+excl_social,TUR,Turkiye,2021,0.708
+excl_social,TUR,Turkiye,2022,0.718
+excl_social,TUR,Turkiye,2023,0.713
+excl_social,TZA,Tanzania,2000,0.252
+excl_social,TZA,Tanzania,2001,0.252
+excl_social,TZA,Tanzania,2002,0.226
+excl_social,TZA,Tanzania,2003,0.226
+excl_social,TZA,Tanzania,2004,0.226
+excl_social,TZA,Tanzania,2005,0.226
+excl_social,TZA,Tanzania,2006,0.225
+excl_social,TZA,Tanzania,2007,0.225
+excl_social,TZA,Tanzania,2008,0.225
+excl_social,TZA,Tanzania,2009,0.225
+excl_social,TZA,Tanzania,2010,0.225
+excl_social,TZA,Tanzania,2011,0.225
+excl_social,TZA,Tanzania,2012,0.225
+excl_social,TZA,Tanzania,2013,0.236
+excl_social,TZA,Tanzania,2014,0.236
+excl_social,TZA,Tanzania,2015,0.223
+excl_social,TZA,Tanzania,2016,0.215
+excl_social,TZA,Tanzania,2017,0.2
+excl_social,TZA,Tanzania,2018,0.2
+excl_social,TZA,Tanzania,2019,0.198
+excl_social,TZA,Tanzania,2020,0.198
+excl_social,TZA,Tanzania,2021,0.183
+excl_social,TZA,Tanzania,2022,0.175
+excl_social,TZA,Tanzania,2023,0.304
+excl_social,UGA,Uganda,2000,0.7
+excl_social,UGA,Uganda,2001,0.7
+excl_social,UGA,Uganda,2002,0.7
+excl_social,UGA,Uganda,2003,0.7
+excl_social,UGA,Uganda,2004,0.7
+excl_social,UGA,Uganda,2005,0.69
+excl_social,UGA,Uganda,2006,0.687
+excl_social,UGA,Uganda,2007,0.687
+excl_social,UGA,Uganda,2008,0.687
+excl_social,UGA,Uganda,2009,0.687
+excl_social,UGA,Uganda,2010,0.694
+excl_social,UGA,Uganda,2011,0.694
+excl_social,UGA,Uganda,2012,0.694
+excl_social,UGA,Uganda,2013,0.694
+excl_social,UGA,Uganda,2014,0.7
+excl_social,UGA,Uganda,2015,0.7
+excl_social,UGA,Uganda,2016,0.709
+excl_social,UGA,Uganda,2017,0.709
+excl_social,UGA,Uganda,2018,0.709
+excl_social,UGA,Uganda,2019,0.723
+excl_social,UGA,Uganda,2020,0.739
+excl_social,UGA,Uganda,2021,0.742
+excl_social,UGA,Uganda,2022,0.761
+excl_social,UGA,Uganda,2023,0.751
+excl_social,UKR,Ukraine,2000,0.175
+excl_social,UKR,Ukraine,2001,0.175
+excl_social,UKR,Ukraine,2002,0.174
+excl_social,UKR,Ukraine,2003,0.175
+excl_social,UKR,Ukraine,2004,0.184
+excl_social,UKR,Ukraine,2005,0.211
+excl_social,UKR,Ukraine,2006,0.211
+excl_social,UKR,Ukraine,2007,0.198
+excl_social,UKR,Ukraine,2008,0.209
+excl_social,UKR,Ukraine,2009,0.196
+excl_social,UKR,Ukraine,2010,0.193
+excl_social,UKR,Ukraine,2011,0.196
+excl_social,UKR,Ukraine,2012,0.188
+excl_social,UKR,Ukraine,2013,0.192
+excl_social,UKR,Ukraine,2014,0.261
+excl_social,UKR,Ukraine,2015,0.261
+excl_social,UKR,Ukraine,2016,0.258
+excl_social,UKR,Ukraine,2017,0.26
+excl_social,UKR,Ukraine,2018,0.26
+excl_social,UKR,Ukraine,2019,0.243
+excl_social,UKR,Ukraine,2020,0.276
+excl_social,UKR,Ukraine,2021,0.278
+excl_social,UKR,Ukraine,2022,0.288
+excl_social,UKR,Ukraine,2023,0.283
+excl_social,USA,United States,2000,0.09
+excl_social,USA,United States,2001,0.091
+excl_social,USA,United States,2002,0.091
+excl_social,USA,United States,2003,0.091
+excl_social,USA,United States,2004,0.091
+excl_social,USA,United States,2005,0.091
+excl_social,USA,United States,2006,0.091
+excl_social,USA,United States,2007,0.091
+excl_social,USA,United States,2008,0.091
+excl_social,USA,United States,2009,0.09
+excl_social,USA,United States,2010,0.09
+excl_social,USA,United States,2011,0.09
+excl_social,USA,United States,2012,0.09
+excl_social,USA,United States,2013,0.09
+excl_social,USA,United States,2014,0.094
+excl_social,USA,United States,2015,0.094
+excl_social,USA,United States,2016,0.094
+excl_social,USA,United States,2017,0.095
+excl_social,USA,United States,2018,0.095
+excl_social,USA,United States,2019,0.143
+excl_social,USA,United States,2020,0.146
+excl_social,USA,United States,2021,0.166
+excl_social,USA,United States,2022,0.176
+excl_social,USA,United States,2023,0.169
 fdi,ARE,United Arab Emirates,2000,-0.485281107953177
 fdi,ARE,United Arab Emirates,2001,1.14589226731254
 fdi,ARE,United Arab Emirates,2002,0.0867814534864356
@@ -14487,3 +17079,1364 @@ unemployment,USA,United States,2022,3.65
 unemployment,USA,United States,2023,3.638
 unemployment,USA,United States,2024,4.022
 unemployment,USA,United States,2025,4.198
+voice,ARE,United Arab Emirates,2000,-1.1758675
+voice,ARE,United Arab Emirates,2002,-1.1939318
+voice,ARE,United Arab Emirates,2003,-1.1668137
+voice,ARE,United Arab Emirates,2004,-1.1851937
+voice,ARE,United Arab Emirates,2005,-1.1268018
+voice,ARE,United Arab Emirates,2006,-0.8530808
+voice,ARE,United Arab Emirates,2007,-0.822775
+voice,ARE,United Arab Emirates,2008,-0.7819936
+voice,ARE,United Arab Emirates,2009,-0.7067773
+voice,ARE,United Arab Emirates,2010,-0.7625877
+voice,ARE,United Arab Emirates,2011,-0.6382695
+voice,ARE,United Arab Emirates,2012,-0.7649345
+voice,ARE,United Arab Emirates,2013,-0.9036072
+voice,ARE,United Arab Emirates,2014,-0.8550333
+voice,ARE,United Arab Emirates,2015,-0.873193
+voice,ARE,United Arab Emirates,2016,-0.8542588
+voice,ARE,United Arab Emirates,2017,-0.8849678
+voice,ARE,United Arab Emirates,2018,-1.0368303
+voice,ARE,United Arab Emirates,2019,-1.0172078
+voice,ARE,United Arab Emirates,2020,-1.02218
+voice,ARE,United Arab Emirates,2021,-1.0479083
+voice,ARE,United Arab Emirates,2022,-1.0406492
+voice,ARE,United Arab Emirates,2023,-1.111723
+voice,ARE,United Arab Emirates,2024,-1.0797117
+voice,ARE,United Arab Emirates,2025,-1.0702406
+voice,ARG,Argentina,2000,0.3105986
+voice,ARG,Argentina,2002,0.3443184
+voice,ARG,Argentina,2003,0.4352994
+voice,ARG,Argentina,2004,0.4921394
+voice,ARG,Argentina,2005,0.5399215
+voice,ARG,Argentina,2006,0.5341526
+voice,ARG,Argentina,2007,0.5340209
+voice,ARG,Argentina,2008,0.460876
+voice,ARG,Argentina,2009,0.4501891
+voice,ARG,Argentina,2010,0.5112091
+voice,ARG,Argentina,2011,0.4383538
+voice,ARG,Argentina,2012,0.4291095
+voice,ARG,Argentina,2013,0.3415709
+voice,ARG,Argentina,2014,0.3785035
+voice,ARG,Argentina,2015,0.4312963
+voice,ARG,Argentina,2016,0.4995183
+voice,ARG,Argentina,2017,0.6014504
+voice,ARG,Argentina,2018,0.6537489
+voice,ARG,Argentina,2019,0.6284291
+voice,ARG,Argentina,2020,0.6300506
+voice,ARG,Argentina,2021,0.578893
+voice,ARG,Argentina,2022,0.5418299
+voice,ARG,Argentina,2023,0.5327879
+voice,ARG,Argentina,2024,0.4273618
+voice,ARG,Argentina,2025,0.4476404
+voice,BRA,Brazil,2000,0.2441917
+voice,BRA,Brazil,2002,0.4117245
+voice,BRA,Brazil,2003,0.4159082
+voice,BRA,Brazil,2004,0.4995826
+voice,BRA,Brazil,2005,0.6718742
+voice,BRA,Brazil,2006,0.6695413
+voice,BRA,Brazil,2007,0.6543369
+voice,BRA,Brazil,2008,0.7558684
+voice,BRA,Brazil,2009,0.6840381
+voice,BRA,Brazil,2010,0.7252045
+voice,BRA,Brazil,2011,0.6314093
+voice,BRA,Brazil,2012,0.710812
+voice,BRA,Brazil,2013,0.591705
+voice,BRA,Brazil,2014,0.5655299
+voice,BRA,Brazil,2015,0.5837251
+voice,BRA,Brazil,2016,0.5425851
+voice,BRA,Brazil,2017,0.5214075
+voice,BRA,Brazil,2018,0.3952101
+voice,BRA,Brazil,2019,0.3209495
+voice,BRA,Brazil,2020,0.2862822
+voice,BRA,Brazil,2021,0.1629575
+voice,BRA,Brazil,2022,0.1158359
+voice,BRA,Brazil,2023,0.2848618
+voice,BRA,Brazil,2024,0.4018924
+voice,BRA,Brazil,2025,0.4223661
+voice,CIV,Cote d'Ivoire,2000,-1.2220858
+voice,CIV,Cote d'Ivoire,2002,-1.2014555
+voice,CIV,Cote d'Ivoire,2003,-1.2123355
+voice,CIV,Cote d'Ivoire,2004,-1.3693671
+voice,CIV,Cote d'Ivoire,2005,-1.3266852
+voice,CIV,Cote d'Ivoire,2006,-1.1195763
+voice,CIV,Cote d'Ivoire,2007,-1.0830309
+voice,CIV,Cote d'Ivoire,2008,-1.0653348
+voice,CIV,Cote d'Ivoire,2009,-1.0342909
+voice,CIV,Cote d'Ivoire,2010,-0.9939555
+voice,CIV,Cote d'Ivoire,2011,-0.9871712
+voice,CIV,Cote d'Ivoire,2012,-0.7468013
+voice,CIV,Cote d'Ivoire,2013,-0.6943573
+voice,CIV,Cote d'Ivoire,2014,-0.6240689
+voice,CIV,Cote d'Ivoire,2015,-0.5517862
+voice,CIV,Cote d'Ivoire,2016,-0.544593
+voice,CIV,Cote d'Ivoire,2017,-0.5012923
+voice,CIV,Cote d'Ivoire,2018,-0.3765847
+voice,CIV,Cote d'Ivoire,2019,-0.3733168
+voice,CIV,Cote d'Ivoire,2020,-0.5518192
+voice,CIV,Cote d'Ivoire,2021,-0.6024849
+voice,CIV,Cote d'Ivoire,2022,-0.5530451
+voice,CIV,Cote d'Ivoire,2023,-0.5389561
+voice,CIV,Cote d'Ivoire,2024,-0.5199531
+voice,CIV,Cote d'Ivoire,2025,-0.5427053
+voice,COL,Colombia,2000,-0.538555
+voice,COL,Colombia,2002,-0.5080933
+voice,COL,Colombia,2003,-0.5150729
+voice,COL,Colombia,2004,-0.281523
+voice,COL,Colombia,2005,-0.2753205
+voice,COL,Colombia,2006,-0.2249477
+voice,COL,Colombia,2007,-0.1800005
+voice,COL,Colombia,2008,-0.1032219
+voice,COL,Colombia,2009,-0.1214052
+voice,COL,Colombia,2010,-0.1191783
+voice,COL,Colombia,2011,-0.0019345
+voice,COL,Colombia,2012,-0.0099224
+voice,COL,Colombia,2013,-0.0674505
+voice,COL,Colombia,2014,-0.0225365
+voice,COL,Colombia,2015,0.045082
+voice,COL,Colombia,2016,0.0836893
+voice,COL,Colombia,2017,0.0695066
+voice,COL,Colombia,2018,0.1163068
+voice,COL,Colombia,2019,0.1262896
+voice,COL,Colombia,2020,0.1148704
+voice,COL,Colombia,2021,0.0182683
+voice,COL,Colombia,2022,0.1182491
+voice,COL,Colombia,2023,0.1188095
+voice,COL,Colombia,2024,0.1243577
+voice,COL,Colombia,2025,0.0425768
+voice,CRI,Costa Rica,2000,1.0270378
+voice,CRI,Costa Rica,2002,1.1400728
+voice,CRI,Costa Rica,2003,1.0970944
+voice,CRI,Costa Rica,2004,1.0236872
+voice,CRI,Costa Rica,2005,1.0030951
+voice,CRI,Costa Rica,2006,1.0267832
+voice,CRI,Costa Rica,2007,1.0322062
+voice,CRI,Costa Rica,2008,1.0191541
+voice,CRI,Costa Rica,2009,1.050706
+voice,CRI,Costa Rica,2010,1.0936109
+voice,CRI,Costa Rica,2011,1.0888928
+voice,CRI,Costa Rica,2012,1.0853462
+voice,CRI,Costa Rica,2013,1.0787025
+voice,CRI,Costa Rica,2014,1.1228772
+voice,CRI,Costa Rica,2015,1.1381362
+voice,CRI,Costa Rica,2016,1.1188522
+voice,CRI,Costa Rica,2017,1.1491143
+voice,CRI,Costa Rica,2018,1.1742231
+voice,CRI,Costa Rica,2019,1.1704302
+voice,CRI,Costa Rica,2020,1.1844901
+voice,CRI,Costa Rica,2021,1.1420585
+voice,CRI,Costa Rica,2022,1.1192596
+voice,CRI,Costa Rica,2023,1.1061931
+voice,CRI,Costa Rica,2024,1.0068982
+voice,CRI,Costa Rica,2025,1.037466
+voice,DEU,Germany,2000,1.2382982
+voice,DEU,Germany,2002,1.477717
+voice,DEU,Germany,2003,1.4310704
+voice,DEU,Germany,2004,1.4318668
+voice,DEU,Germany,2005,1.5140559
+voice,DEU,Germany,2006,1.5156335
+voice,DEU,Germany,2007,1.5102944
+voice,DEU,Germany,2008,1.4842636
+voice,DEU,Germany,2009,1.5213343
+voice,DEU,Germany,2010,1.4470088
+voice,DEU,Germany,2011,1.458894
+voice,DEU,Germany,2012,1.4680281
+voice,DEU,Germany,2013,1.4813801
+voice,DEU,Germany,2014,1.4989629
+voice,DEU,Germany,2015,1.5275306
+voice,DEU,Germany,2016,1.479124
+voice,DEU,Germany,2017,1.4892491
+voice,DEU,Germany,2018,1.5140915
+voice,DEU,Germany,2019,1.5031809
+voice,DEU,Germany,2020,1.4913196
+voice,DEU,Germany,2021,1.5487135
+voice,DEU,Germany,2022,1.5355656
+voice,DEU,Germany,2023,1.5542349
+voice,DEU,Germany,2024,1.5359631
+voice,DEU,Germany,2025,1.5424524
+voice,ETH,Ethiopia,2000,-1.2429067
+voice,ETH,Ethiopia,2002,-1.3914765
+voice,ETH,Ethiopia,2003,-1.4077231
+voice,ETH,Ethiopia,2004,-1.1976715
+voice,ETH,Ethiopia,2005,-1.158095
+voice,ETH,Ethiopia,2006,-1.0919392
+voice,ETH,Ethiopia,2007,-1.0895923
+voice,ETH,Ethiopia,2008,-1.2182704
+voice,ETH,Ethiopia,2009,-1.254742
+voice,ETH,Ethiopia,2010,-1.304499
+voice,ETH,Ethiopia,2011,-1.3056594
+voice,ETH,Ethiopia,2012,-1.2896733
+voice,ETH,Ethiopia,2013,-1.3659763
+voice,ETH,Ethiopia,2014,-1.3475431
+voice,ETH,Ethiopia,2015,-1.3450902
+voice,ETH,Ethiopia,2016,-1.3796222
+voice,ETH,Ethiopia,2017,-1.4195564
+voice,ETH,Ethiopia,2018,-1.1738875
+voice,ETH,Ethiopia,2019,-1.0075838
+voice,ETH,Ethiopia,2020,-1.0322806
+voice,ETH,Ethiopia,2021,-1.0574482
+voice,ETH,Ethiopia,2022,-1.0947932
+voice,ETH,Ethiopia,2023,-1.1733207
+voice,ETH,Ethiopia,2024,-1.2454747
+voice,ETH,Ethiopia,2025,-1.2757816
+voice,GBR,United Kingdom,2000,0.9935995
+voice,GBR,United Kingdom,2002,1.0974615
+voice,GBR,United Kingdom,2003,1.1010326
+voice,GBR,United Kingdom,2004,1.4110241
+voice,GBR,United Kingdom,2005,1.4349057
+voice,GBR,United Kingdom,2006,1.4273547
+voice,GBR,United Kingdom,2007,1.3850162
+voice,GBR,United Kingdom,2008,1.3484106
+voice,GBR,United Kingdom,2009,1.3624209
+voice,GBR,United Kingdom,2010,1.3599451
+voice,GBR,United Kingdom,2011,1.415481
+voice,GBR,United Kingdom,2012,1.3928806
+voice,GBR,United Kingdom,2013,1.3940341
+voice,GBR,United Kingdom,2014,1.3684553
+voice,GBR,United Kingdom,2015,1.4285291
+voice,GBR,United Kingdom,2016,1.4350571
+voice,GBR,United Kingdom,2017,1.4142514
+voice,GBR,United Kingdom,2018,1.3651898
+voice,GBR,United Kingdom,2019,1.303491
+voice,GBR,United Kingdom,2020,1.3016849
+voice,GBR,United Kingdom,2021,1.2741055
+voice,GBR,United Kingdom,2022,1.2973785
+voice,GBR,United Kingdom,2023,1.2472875
+voice,GBR,United Kingdom,2024,1.285609
+voice,GBR,United Kingdom,2025,1.2841432
+voice,GHA,Ghana,2000,-0.2317918
+voice,GHA,Ghana,2002,-0.1756228
+voice,GHA,Ghana,2003,-0.0767411
+voice,GHA,Ghana,2004,0.1382624
+voice,GHA,Ghana,2005,0.2516079
+voice,GHA,Ghana,2006,0.5415217
+voice,GHA,Ghana,2007,0.5941815
+voice,GHA,Ghana,2008,0.5031586
+voice,GHA,Ghana,2009,0.5674333
+voice,GHA,Ghana,2010,0.5701756
+voice,GHA,Ghana,2011,0.5493876
+voice,GHA,Ghana,2012,0.5404245
+voice,GHA,Ghana,2013,0.4980847
+voice,GHA,Ghana,2014,0.4755893
+voice,GHA,Ghana,2015,0.4790252
+voice,GHA,Ghana,2016,0.4635872
+voice,GHA,Ghana,2017,0.5263268
+voice,GHA,Ghana,2018,0.4702573
+voice,GHA,Ghana,2019,0.4318902
+voice,GHA,Ghana,2020,0.397118
+voice,GHA,Ghana,2021,0.3063598
+voice,GHA,Ghana,2022,0.2825839
+voice,GHA,Ghana,2023,0.297729
+voice,GHA,Ghana,2024,0.3374184
+voice,GHA,Ghana,2025,0.3602878
+voice,GTM,Guatemala,2000,-0.4930492
+voice,GTM,Guatemala,2002,-0.4946305
+voice,GTM,Guatemala,2003,-0.4783937
+voice,GTM,Guatemala,2004,-0.2350924
+voice,GTM,Guatemala,2005,-0.2056726
+voice,GTM,Guatemala,2006,-0.0550946
+voice,GTM,Guatemala,2007,-0.0966547
+voice,GTM,Guatemala,2008,-0.0485557
+voice,GTM,Guatemala,2009,-0.0686885
+voice,GTM,Guatemala,2010,-0.1665043
+voice,GTM,Guatemala,2011,-0.2345517
+voice,GTM,Guatemala,2012,-0.2050306
+voice,GTM,Guatemala,2013,-0.2399211
+voice,GTM,Guatemala,2014,-0.2294734
+voice,GTM,Guatemala,2015,-0.2095399
+voice,GTM,Guatemala,2016,-0.1845681
+voice,GTM,Guatemala,2017,-0.1632661
+voice,GTM,Guatemala,2018,-0.2527601
+voice,GTM,Guatemala,2019,-0.2817797
+voice,GTM,Guatemala,2020,-0.2891294
+voice,GTM,Guatemala,2021,-0.3949658
+voice,GTM,Guatemala,2022,-0.4313131
+voice,GTM,Guatemala,2023,-0.4515767
+voice,GTM,Guatemala,2024,-0.3575582
+voice,GTM,Guatemala,2025,-0.3366872
+voice,HND,Honduras,2000,-0.3697748
+voice,HND,Honduras,2002,-0.3809668
+voice,HND,Honduras,2003,-0.3097149
+voice,HND,Honduras,2004,-0.267701
+voice,HND,Honduras,2005,-0.2164442
+voice,HND,Honduras,2006,-0.1353803
+voice,HND,Honduras,2007,-0.2112608
+voice,HND,Honduras,2008,-0.2390528
+voice,HND,Honduras,2009,-0.4178579
+voice,HND,Honduras,2010,-0.4393248
+voice,HND,Honduras,2011,-0.3935651
+voice,HND,Honduras,2012,-0.2977256
+voice,HND,Honduras,2013,-0.2910395
+voice,HND,Honduras,2014,-0.3826538
+voice,HND,Honduras,2015,-0.4464496
+voice,HND,Honduras,2016,-0.512061
+voice,HND,Honduras,2017,-0.5755354
+voice,HND,Honduras,2018,-0.6542005
+voice,HND,Honduras,2019,-0.6905093
+voice,HND,Honduras,2020,-0.672004
+voice,HND,Honduras,2021,-0.6401174
+voice,HND,Honduras,2022,-0.5239273
+voice,HND,Honduras,2023,-0.5049531
+voice,HND,Honduras,2024,-0.54565
+voice,HND,Honduras,2025,-0.594792
+voice,HUN,Hungary,2000,0.9793109
+voice,HUN,Hungary,2002,1.0348659
+voice,HUN,Hungary,2003,1.076522
+voice,HUN,Hungary,2004,0.9781846
+voice,HUN,Hungary,2005,1.1337777
+voice,HUN,Hungary,2006,1.044759
+voice,HUN,Hungary,2007,1.021866
+voice,HUN,Hungary,2008,0.9444366
+voice,HUN,Hungary,2009,0.9474744
+voice,HUN,Hungary,2010,0.894939
+voice,HUN,Hungary,2011,0.8312466
+voice,HUN,Hungary,2012,0.6946863
+voice,HUN,Hungary,2013,0.6524166
+voice,HUN,Hungary,2014,0.4964376
+voice,HUN,Hungary,2015,0.4511836
+voice,HUN,Hungary,2016,0.3633017
+voice,HUN,Hungary,2017,0.3363367
+voice,HUN,Hungary,2018,0.1706694
+voice,HUN,Hungary,2019,0.1860354
+voice,HUN,Hungary,2020,0.1658977
+voice,HUN,Hungary,2021,0.1337022
+voice,HUN,Hungary,2022,0.0946798
+voice,HUN,Hungary,2023,0.0373141
+voice,HUN,Hungary,2024,0.0167732
+voice,HUN,Hungary,2025,-0.0356826
+voice,JOR,Jordan,2000,-0.5078562
+voice,JOR,Jordan,2002,-0.7451143
+voice,JOR,Jordan,2003,-0.6978845
+voice,JOR,Jordan,2004,-0.6631406
+voice,JOR,Jordan,2005,-0.5817264
+voice,JOR,Jordan,2006,-0.5899401
+voice,JOR,Jordan,2007,-0.5674676
+voice,JOR,Jordan,2008,-0.6094829
+voice,JOR,Jordan,2009,-0.6796448
+voice,JOR,Jordan,2010,-0.7246995
+voice,JOR,Jordan,2011,-0.7083113
+voice,JOR,Jordan,2012,-0.663481
+voice,JOR,Jordan,2013,-0.7222313
+voice,JOR,Jordan,2014,-0.6611106
+voice,JOR,Jordan,2015,-0.6634403
+voice,JOR,Jordan,2016,-0.6455951
+voice,JOR,Jordan,2017,-0.6579518
+voice,JOR,Jordan,2018,-0.6977358
+voice,JOR,Jordan,2019,-0.6961107
+voice,JOR,Jordan,2020,-0.7536232
+voice,JOR,Jordan,2021,-0.7836218
+voice,JOR,Jordan,2022,-0.808965
+voice,JOR,Jordan,2023,-0.7852022
+voice,JOR,Jordan,2024,-0.7503454
+voice,JOR,Jordan,2025,-0.74572
+voice,KEN,Kenya,2000,-1.1373501
+voice,KEN,Kenya,2002,-0.8523421
+voice,KEN,Kenya,2003,-0.450132
+voice,KEN,Kenya,2004,-0.1878198
+voice,KEN,Kenya,2005,-0.1295264
+voice,KEN,Kenya,2006,-0.1071235
+voice,KEN,Kenya,2007,-0.2073315
+voice,KEN,Kenya,2008,-0.2755925
+voice,KEN,Kenya,2009,-0.323659
+voice,KEN,Kenya,2010,-0.2360945
+voice,KEN,Kenya,2011,-0.3386281
+voice,KEN,Kenya,2012,-0.3471242
+voice,KEN,Kenya,2013,-0.2415742
+voice,KEN,Kenya,2014,-0.2091903
+voice,KEN,Kenya,2015,-0.2269565
+voice,KEN,Kenya,2016,-0.2361502
+voice,KEN,Kenya,2017,-0.3630856
+voice,KEN,Kenya,2018,-0.4893442
+voice,KEN,Kenya,2019,-0.4648009
+voice,KEN,Kenya,2020,-0.4134895
+voice,KEN,Kenya,2021,-0.4181429
+voice,KEN,Kenya,2022,-0.2413581
+voice,KEN,Kenya,2023,-0.2580686
+voice,KEN,Kenya,2024,-0.3346949
+voice,KEN,Kenya,2025,-0.3342435
+voice,MEX,Mexico,2000,0.1345719
+voice,MEX,Mexico,2002,0.2894813
+voice,MEX,Mexico,2003,0.3255652
+voice,MEX,Mexico,2004,0.3681779
+voice,MEX,Mexico,2005,0.3799328
+voice,MEX,Mexico,2006,0.265563
+voice,MEX,Mexico,2007,0.2260815
+voice,MEX,Mexico,2008,0.2410901
+voice,MEX,Mexico,2009,0.3478562
+voice,MEX,Mexico,2010,0.3688509
+voice,MEX,Mexico,2011,0.2279356
+voice,MEX,Mexico,2012,0.1673895
+voice,MEX,Mexico,2013,0.1502347
+voice,MEX,Mexico,2014,0.0571894
+voice,MEX,Mexico,2015,-0.008149
+voice,MEX,Mexico,2016,-0.0277664
+voice,MEX,Mexico,2017,-0.082801
+voice,MEX,Mexico,2018,0.0181155
+voice,MEX,Mexico,2019,0.0146049
+voice,MEX,Mexico,2020,-0.0153884
+voice,MEX,Mexico,2021,-0.1225986
+voice,MEX,Mexico,2022,-0.1404157
+voice,MEX,Mexico,2023,-0.1632709
+voice,MEX,Mexico,2024,-0.2410541
+voice,MEX,Mexico,2025,-0.2820937
+voice,NGA,Nigeria,2000,-0.691255
+voice,NGA,Nigeria,2002,-0.8071219
+voice,NGA,Nigeria,2003,-0.7783532
+voice,NGA,Nigeria,2004,-0.7486057
+voice,NGA,Nigeria,2005,-0.6799944
+voice,NGA,Nigeria,2006,-0.5963669
+voice,NGA,Nigeria,2007,-0.637727
+voice,NGA,Nigeria,2008,-0.6809554
+voice,NGA,Nigeria,2009,-0.7634356
+voice,NGA,Nigeria,2010,-0.838408
+voice,NGA,Nigeria,2011,-0.7398231
+voice,NGA,Nigeria,2012,-0.6218459
+voice,NGA,Nigeria,2013,-0.6160738
+voice,NGA,Nigeria,2014,-0.5913696
+voice,NGA,Nigeria,2015,-0.4364617
+voice,NGA,Nigeria,2016,-0.491104
+voice,NGA,Nigeria,2017,-0.465825
+voice,NGA,Nigeria,2018,-0.4357962
+voice,NGA,Nigeria,2019,-0.5410182
+voice,NGA,Nigeria,2020,-0.55931
+voice,NGA,Nigeria,2021,-0.7014495
+voice,NGA,Nigeria,2022,-0.6889614
+voice,NGA,Nigeria,2023,-0.6414371
+voice,NGA,Nigeria,2024,-0.6717384
+voice,NGA,Nigeria,2025,-0.6608352
+voice,POL,Poland,2000,1.0479926
+voice,POL,Poland,2002,0.9796904
+voice,POL,Poland,2003,0.985425
+voice,POL,Poland,2004,0.8526178
+voice,POL,Poland,2005,1.0149527
+voice,POL,Poland,2006,0.8429928
+voice,POL,Poland,2007,0.8492373
+voice,POL,Poland,2008,1.0407861
+voice,POL,Poland,2009,1.0313737
+voice,POL,Poland,2010,1.1014296
+voice,POL,Poland,2011,1.0630707
+voice,POL,Poland,2012,1.0891837
+voice,POL,Poland,2013,0.9594718
+voice,POL,Poland,2014,1.0504135
+voice,POL,Poland,2015,0.9924374
+voice,POL,Poland,2016,0.8516247
+voice,POL,Poland,2017,0.6837149
+voice,POL,Poland,2018,0.5700187
+voice,POL,Poland,2019,0.5880904
+voice,POL,Poland,2020,0.5194126
+voice,POL,Poland,2021,0.3926901
+voice,POL,Poland,2022,0.4008528
+voice,POL,Poland,2023,0.4413045
+voice,POL,Poland,2024,0.7730191
+voice,POL,Poland,2025,0.8187193
+voice,ROU,Romania,2000,0.1512006
+voice,ROU,Romania,2002,0.2538297
+voice,ROU,Romania,2003,0.2381928
+voice,ROU,Romania,2004,0.2951006
+voice,ROU,Romania,2005,0.4372822
+voice,ROU,Romania,2006,0.5495597
+voice,ROU,Romania,2007,0.4929749
+voice,ROU,Romania,2008,0.5539036
+voice,ROU,Romania,2009,0.5199331
+voice,ROU,Romania,2010,0.4815507
+voice,ROU,Romania,2011,0.3823509
+voice,ROU,Romania,2012,0.3897365
+voice,ROU,Romania,2013,0.3476295
+voice,ROU,Romania,2014,0.4750062
+voice,ROU,Romania,2015,0.5507443
+voice,ROU,Romania,2016,0.5524717
+voice,ROU,Romania,2017,0.5232615
+voice,ROU,Romania,2018,0.4342521
+voice,ROU,Romania,2019,0.5235003
+voice,ROU,Romania,2020,0.5291496
+voice,ROU,Romania,2021,0.6015173
+voice,ROU,Romania,2022,0.5739366
+voice,ROU,Romania,2023,0.56928
+voice,ROU,Romania,2024,0.428803
+voice,ROU,Romania,2025,0.4408636
+voice,SAU,Saudi Arabia,2000,-2.0868014
+voice,SAU,Saudi Arabia,2002,-1.9691428
+voice,SAU,Saudi Arabia,2003,-1.9833257
+voice,SAU,Saudi Arabia,2004,-1.6845468
+voice,SAU,Saudi Arabia,2005,-1.7240838
+voice,SAU,Saudi Arabia,2006,-1.7187575
+voice,SAU,Saudi Arabia,2007,-1.6741323
+voice,SAU,Saudi Arabia,2008,-1.6911222
+voice,SAU,Saudi Arabia,2009,-1.8043367
+voice,SAU,Saudi Arabia,2010,-1.7792971
+voice,SAU,Saudi Arabia,2011,-1.810789
+voice,SAU,Saudi Arabia,2012,-1.7143655
+voice,SAU,Saudi Arabia,2013,-1.765798
+voice,SAU,Saudi Arabia,2014,-1.7815147
+voice,SAU,Saudi Arabia,2015,-1.7244195
+voice,SAU,Saudi Arabia,2016,-1.7381138
+voice,SAU,Saudi Arabia,2017,-1.7602613
+voice,SAU,Saudi Arabia,2018,-1.7768989
+voice,SAU,Saudi Arabia,2019,-1.7085779
+voice,SAU,Saudi Arabia,2020,-1.7178817
+voice,SAU,Saudi Arabia,2021,-1.7050588
+voice,SAU,Saudi Arabia,2022,-1.6989587
+voice,SAU,Saudi Arabia,2023,-1.7439008
+voice,SAU,Saudi Arabia,2024,-1.7055322
+voice,SAU,Saudi Arabia,2025,-1.7289262
+voice,SEN,Senegal,2000,-0.0571566
+voice,SEN,Senegal,2002,0.2158517
+voice,SEN,Senegal,2003,0.17499
+voice,SEN,Senegal,2004,0.1652812
+voice,SEN,Senegal,2005,0.159614
+voice,SEN,Senegal,2006,0.1514544
+voice,SEN,Senegal,2007,-0.0562225
+voice,SEN,Senegal,2008,-0.1111108
+voice,SEN,Senegal,2009,-0.1272474
+voice,SEN,Senegal,2010,-0.1702539
+voice,SEN,Senegal,2011,-0.1991039
+voice,SEN,Senegal,2012,0.0954503
+voice,SEN,Senegal,2013,0.1502692
+voice,SEN,Senegal,2014,0.2108545
+voice,SEN,Senegal,2015,0.201253
+voice,SEN,Senegal,2016,0.2506491
+voice,SEN,Senegal,2017,0.1553364
+voice,SEN,Senegal,2018,0.1757641
+voice,SEN,Senegal,2019,0.142173
+voice,SEN,Senegal,2020,0.1365577
+voice,SEN,Senegal,2021,0.0910228
+voice,SEN,Senegal,2022,0.0771958
+voice,SEN,Senegal,2023,0.0569083
+voice,SEN,Senegal,2024,0.1048363
+voice,SEN,Senegal,2025,0.1606938
+voice,SLV,El Salvador,2000,-0.2724269
+voice,SLV,El Salvador,2002,-0.0380154
+voice,SLV,El Salvador,2003,-0.0258354
+voice,SLV,El Salvador,2004,-0.0664373
+voice,SLV,El Salvador,2005,-0.0611136
+voice,SLV,El Salvador,2006,0.0474553
+voice,SLV,El Salvador,2007,0.0011727
+voice,SLV,El Salvador,2008,0.1071431
+voice,SLV,El Salvador,2009,0.0698579
+voice,SLV,El Salvador,2010,0.1355773
+voice,SLV,El Salvador,2011,0.0843819
+voice,SLV,El Salvador,2012,0.0460908
+voice,SLV,El Salvador,2013,0.0672241
+voice,SLV,El Salvador,2014,0.1574056
+voice,SLV,El Salvador,2015,0.0772597
+voice,SLV,El Salvador,2016,0.0863533
+voice,SLV,El Salvador,2017,0.0701002
+voice,SLV,El Salvador,2018,0.0329973
+voice,SLV,El Salvador,2019,0.0956449
+voice,SLV,El Salvador,2020,0.0342398
+voice,SLV,El Salvador,2021,-0.2286024
+voice,SLV,El Salvador,2022,-0.4843085
+voice,SLV,El Salvador,2023,-0.5261343
+voice,SLV,El Salvador,2024,-0.6931645
+voice,SLV,El Salvador,2025,-0.7479326
+voice,TUR,Turkiye,2000,-0.3599439
+voice,TUR,Turkiye,2002,-0.3054854
+voice,TUR,Turkiye,2003,-0.108827
+voice,TUR,Turkiye,2004,0.0418908
+voice,TUR,Turkiye,2005,0.0772419
+voice,TUR,Turkiye,2006,0.0926645
+voice,TUR,Turkiye,2007,-0.0249374
+voice,TUR,Turkiye,2008,0.0287066
+voice,TUR,Turkiye,2009,0.069949
+voice,TUR,Turkiye,2010,-0.0129692
+voice,TUR,Turkiye,2011,-0.1318028
+voice,TUR,Turkiye,2012,-0.1445046
+voice,TUR,Turkiye,2013,-0.2571887
+voice,TUR,Turkiye,2014,-0.4204318
+voice,TUR,Turkiye,2015,-0.4967626
+voice,TUR,Turkiye,2016,-0.7041727
+voice,TUR,Turkiye,2017,-0.7680436
+voice,TUR,Turkiye,2018,-0.968913
+voice,TUR,Turkiye,2019,-0.938388
+voice,TUR,Turkiye,2020,-0.9757723
+voice,TUR,Turkiye,2021,-1.0254295
+voice,TUR,Turkiye,2022,-1.1081963
+voice,TUR,Turkiye,2023,-1.088349
+voice,TUR,Turkiye,2024,-1.0989088
+voice,TUR,Turkiye,2025,-1.1138391
+voice,TZA,Tanzania,2000,-0.7496853
+voice,TZA,Tanzania,2002,-0.5742835
+voice,TZA,Tanzania,2003,-0.5452539
+voice,TZA,Tanzania,2004,-0.432501
+voice,TZA,Tanzania,2005,-0.2938508
+voice,TZA,Tanzania,2006,-0.1020994
+voice,TZA,Tanzania,2007,-0.0368113
+voice,TZA,Tanzania,2008,-0.0818169
+voice,TZA,Tanzania,2009,-0.0787176
+voice,TZA,Tanzania,2010,-0.1019675
+voice,TZA,Tanzania,2011,-0.0706387
+voice,TZA,Tanzania,2012,-0.1170113
+voice,TZA,Tanzania,2013,-0.1726737
+voice,TZA,Tanzania,2014,-0.1592124
+voice,TZA,Tanzania,2015,-0.2065655
+voice,TZA,Tanzania,2016,-0.2948929
+voice,TZA,Tanzania,2017,-0.3440651
+voice,TZA,Tanzania,2018,-0.5042087
+voice,TZA,Tanzania,2019,-0.5704511
+voice,TZA,Tanzania,2020,-0.6863458
+voice,TZA,Tanzania,2021,-0.7662779
+voice,TZA,Tanzania,2022,-0.7167618
+voice,TZA,Tanzania,2023,-0.6563494
+voice,TZA,Tanzania,2024,-0.6952947
+voice,TZA,Tanzania,2025,-0.7856796
+voice,UGA,Uganda,2000,-1.1741207
+voice,UGA,Uganda,2002,-1.0945016
+voice,UGA,Uganda,2003,-0.8454579
+voice,UGA,Uganda,2004,-0.6965282
+voice,UGA,Uganda,2005,-0.5669703
+voice,UGA,Uganda,2006,-0.3756278
+voice,UGA,Uganda,2007,-0.4352138
+voice,UGA,Uganda,2008,-0.4669412
+voice,UGA,Uganda,2009,-0.4777443
+voice,UGA,Uganda,2010,-0.5175307
+voice,UGA,Uganda,2011,-0.5714385
+voice,UGA,Uganda,2012,-0.5736609
+voice,UGA,Uganda,2013,-0.6417696
+voice,UGA,Uganda,2014,-0.62194
+voice,UGA,Uganda,2015,-0.5997987
+voice,UGA,Uganda,2016,-0.7491058
+voice,UGA,Uganda,2017,-0.7392563
+voice,UGA,Uganda,2018,-0.7751959
+voice,UGA,Uganda,2019,-0.796536
+voice,UGA,Uganda,2020,-0.7873219
+voice,UGA,Uganda,2021,-0.9169625
+voice,UGA,Uganda,2022,-0.9545041
+voice,UGA,Uganda,2023,-0.9203571
+voice,UGA,Uganda,2024,-0.9826122
+voice,UGA,Uganda,2025,-1.0094596
+voice,UKR,Ukraine,2000,-0.8517845
+voice,UKR,Ukraine,2002,-0.6143157
+voice,UKR,Ukraine,2003,-0.6421061
+voice,UKR,Ukraine,2004,-0.6020365
+voice,UKR,Ukraine,2005,-0.1758513
+voice,UKR,Ukraine,2006,0.0699553
+voice,UKR,Ukraine,2007,0.1008568
+voice,UKR,Ukraine,2008,0.1826432
+voice,UKR,Ukraine,2009,0.1596303
+voice,UKR,Ukraine,2010,-0.0459862
+voice,UKR,Ukraine,2011,-0.2620322
+voice,UKR,Ukraine,2012,-0.2359816
+voice,UKR,Ukraine,2013,-0.299198
+voice,UKR,Ukraine,2014,-0.1540941
+voice,UKR,Ukraine,2015,-0.1152019
+voice,UKR,Ukraine,2016,-0.0649423
+voice,UKR,Ukraine,2017,-0.0674322
+voice,UKR,Ukraine,2018,4.49e-05
+voice,UKR,Ukraine,2019,0.1417723
+voice,UKR,Ukraine,2020,0.1991355
+voice,UKR,Ukraine,2021,0.1699528
+voice,UKR,Ukraine,2022,0.0149968
+voice,UKR,Ukraine,2023,-0.0495545
+voice,UKR,Ukraine,2024,-0.0569511
+voice,UKR,Ukraine,2025,-0.0835022
+voice,USA,United States,2000,1.0930063
+voice,USA,United States,2002,1.2722338
+voice,USA,United States,2003,1.2226906
+voice,USA,United States,2004,1.1502023
+voice,USA,United States,2005,1.224789
+voice,USA,United States,2006,1.1894761
+voice,USA,United States,2007,1.2099906
+voice,USA,United States,2008,1.2592852
+voice,USA,United States,2009,1.2337772
+voice,USA,United States,2010,1.2380506
+voice,USA,United States,2011,1.1880745
+voice,USA,United States,2012,1.2202102
+voice,USA,United States,2013,1.1370245
+voice,USA,United States,2014,1.1617709
+voice,USA,United States,2015,1.229956
+voice,USA,United States,2016,1.1754114
+voice,USA,United States,2017,1.0756924
+voice,USA,United States,2018,1.0418532
+voice,USA,United States,2019,1.0154058
+voice,USA,United States,2020,0.9441279
+voice,USA,United States,2021,0.9125569
+voice,USA,United States,2022,0.933183
+voice,USA,United States,2023,0.8975826
+voice,USA,United States,2024,0.9093275
+voice,USA,United States,2025,0.6447555
+women_parl,ARE,United Arab Emirates,2000,0.0
+women_parl,ARE,United Arab Emirates,2001,0.0
+women_parl,ARE,United Arab Emirates,2002,0.0
+women_parl,ARE,United Arab Emirates,2003,0.0
+women_parl,ARE,United Arab Emirates,2004,0.0
+women_parl,ARE,United Arab Emirates,2005,0.0
+women_parl,ARE,United Arab Emirates,2006,5.0
+women_parl,ARE,United Arab Emirates,2007,22.5
+women_parl,ARE,United Arab Emirates,2008,22.5
+women_parl,ARE,United Arab Emirates,2009,22.5
+women_parl,ARE,United Arab Emirates,2010,22.5
+women_parl,ARE,United Arab Emirates,2011,17.5
+women_parl,ARE,United Arab Emirates,2012,17.5
+women_parl,ARE,United Arab Emirates,2013,17.5
+women_parl,ARE,United Arab Emirates,2014,17.5
+women_parl,ARE,United Arab Emirates,2015,22.5
+women_parl,ARE,United Arab Emirates,2016,22.5
+women_parl,ARE,United Arab Emirates,2017,22.5
+women_parl,ARE,United Arab Emirates,2018,22.5
+women_parl,ARE,United Arab Emirates,2019,50.0
+women_parl,ARE,United Arab Emirates,2020,50.0
+women_parl,ARE,United Arab Emirates,2021,50.0
+women_parl,ARE,United Arab Emirates,2022,50.0
+women_parl,ARE,United Arab Emirates,2023,50.0
+women_parl,ARE,United Arab Emirates,2024,50.0
+women_parl,ARE,United Arab Emirates,2025,50.0
+women_parl,ARG,Argentina,2000,26.4591439688716
+women_parl,ARG,Argentina,2002,30.7392996108949
+women_parl,ARG,Argentina,2003,30.7392996108949
+women_parl,ARG,Argentina,2004,33.7254901960784
+women_parl,ARG,Argentina,2005,36.1867704280156
+women_parl,ARG,Argentina,2006,35.0194552529183
+women_parl,ARG,Argentina,2007,40.0
+women_parl,ARG,Argentina,2008,40.0
+women_parl,ARG,Argentina,2009,38.5214007782101
+women_parl,ARG,Argentina,2010,38.5214007782101
+women_parl,ARG,Argentina,2011,37.3540856031128
+women_parl,ARG,Argentina,2012,37.3540856031128
+women_parl,ARG,Argentina,2013,36.5758754863813
+women_parl,ARG,Argentina,2014,36.5758754863813
+women_parl,ARG,Argentina,2016,35.7976653696498
+women_parl,ARG,Argentina,2017,38.1322957198444
+women_parl,ARG,Argentina,2018,38.9105058365759
+women_parl,ARG,Argentina,2019,40.1574803149606
+women_parl,ARG,Argentina,2020,40.8560311284047
+women_parl,ARG,Argentina,2021,44.7470817120623
+women_parl,ARG,Argentina,2022,44.7470817120623
+women_parl,ARG,Argentina,2023,43.1906614785992
+women_parl,ARG,Argentina,2024,42.4124513618677
+women_parl,ARG,Argentina,2025,41.2451361867704
+women_parl,BRA,Brazil,2000,5.65302144249513
+women_parl,BRA,Brazil,2001,6.82261208576998
+women_parl,BRA,Brazil,2002,6.23781676413255
+women_parl,BRA,Brazil,2003,8.57699805068226
+women_parl,BRA,Brazil,2004,8.57699805068226
+women_parl,BRA,Brazil,2005,8.57699805068226
+women_parl,BRA,Brazil,2006,8.7719298245614
+women_parl,BRA,Brazil,2007,8.96686159844054
+women_parl,BRA,Brazil,2008,8.96686159844054
+women_parl,BRA,Brazil,2009,8.7719298245614
+women_parl,BRA,Brazil,2010,8.57699805068226
+women_parl,BRA,Brazil,2011,8.57699805068226
+women_parl,BRA,Brazil,2012,8.57699805068226
+women_parl,BRA,Brazil,2013,8.57699805068226
+women_parl,BRA,Brazil,2014,9.94152046783626
+women_parl,BRA,Brazil,2015,9.94152046783626
+women_parl,BRA,Brazil,2016,9.94152046783626
+women_parl,BRA,Brazil,2017,10.7212475633528
+women_parl,BRA,Brazil,2018,15.009746588694
+women_parl,BRA,Brazil,2019,15.009746588694
+women_parl,BRA,Brazil,2020,14.6198830409357
+women_parl,BRA,Brazil,2021,15.2046783625731
+women_parl,BRA,Brazil,2022,17.7387914230019
+women_parl,BRA,Brazil,2023,17.5438596491228
+women_parl,BRA,Brazil,2024,17.5438596491228
+women_parl,BRA,Brazil,2025,18.1286549707602
+women_parl,CIV,Cote d'Ivoire,2001,8.52017937219731
+women_parl,CIV,Cote d'Ivoire,2002,8.52017937219731
+women_parl,CIV,Cote d'Ivoire,2003,8.52017937219731
+women_parl,CIV,Cote d'Ivoire,2004,8.52017937219731
+women_parl,CIV,Cote d'Ivoire,2005,8.52017937219731
+women_parl,CIV,Cote d'Ivoire,2006,8.52017937219731
+women_parl,CIV,Cote d'Ivoire,2007,8.86699507389163
+women_parl,CIV,Cote d'Ivoire,2008,8.86699507389163
+women_parl,CIV,Cote d'Ivoire,2009,8.86699507389163
+women_parl,CIV,Cote d'Ivoire,2010,8.86699507389163
+women_parl,CIV,Cote d'Ivoire,2011,11.0236220472441
+women_parl,CIV,Cote d'Ivoire,2012,10.4417670682731
+women_parl,CIV,Cote d'Ivoire,2013,10.4417670682731
+women_parl,CIV,Cote d'Ivoire,2014,9.44881889763779
+women_parl,CIV,Cote d'Ivoire,2015,9.16334661354582
+women_parl,CIV,Cote d'Ivoire,2016,9.16334661354582
+women_parl,CIV,Cote d'Ivoire,2017,10.5882352941176
+women_parl,CIV,Cote d'Ivoire,2018,10.5882352941176
+women_parl,CIV,Cote d'Ivoire,2019,10.9803921568627
+women_parl,CIV,Cote d'Ivoire,2020,11.3725490196078
+women_parl,CIV,Cote d'Ivoire,2021,14.1732283464567
+women_parl,CIV,Cote d'Ivoire,2022,14.1732283464567
+women_parl,CIV,Cote d'Ivoire,2023,13.7254901960784
+women_parl,CIV,Cote d'Ivoire,2024,13.3858267716535
+women_parl,CIV,Cote d'Ivoire,2025,13.3858267716535
+women_parl,COL,Colombia,2000,11.8012422360248
+women_parl,COL,Colombia,2001,11.8012422360248
+women_parl,COL,Colombia,2002,12.0481927710843
+women_parl,COL,Colombia,2003,12.0481927710843
+women_parl,COL,Colombia,2004,12.0481927710843
+women_parl,COL,Colombia,2005,12.1212121212121
+women_parl,COL,Colombia,2006,8.43373493975904
+women_parl,COL,Colombia,2007,8.43373493975904
+women_parl,COL,Colombia,2008,8.43373493975904
+women_parl,COL,Colombia,2009,8.43373493975904
+women_parl,COL,Colombia,2010,12.6506024096386
+women_parl,COL,Colombia,2011,12.1212121212121
+women_parl,COL,Colombia,2012,12.1212121212121
+women_parl,COL,Colombia,2013,12.1212121212121
+women_parl,COL,Colombia,2014,19.8795180722892
+women_parl,COL,Colombia,2015,19.8795180722892
+women_parl,COL,Colombia,2016,19.8795180722892
+women_parl,COL,Colombia,2017,18.6746987951807
+women_parl,COL,Colombia,2018,18.1286549707602
+women_parl,COL,Colombia,2019,18.7134502923977
+women_parl,COL,Colombia,2020,18.3431952662722
+women_parl,COL,Colombia,2021,18.8235294117647
+women_parl,COL,Colombia,2022,28.8770053475936
+women_parl,COL,Colombia,2023,28.8770053475936
+women_parl,COL,Colombia,2024,29.4117647058824
+women_parl,COL,Colombia,2025,29.4117647058824
+women_parl,CRI,Costa Rica,2000,19.2982456140351
+women_parl,CRI,Costa Rica,2001,19.2982456140351
+women_parl,CRI,Costa Rica,2002,35.0877192982456
+women_parl,CRI,Costa Rica,2003,35.0877192982456
+women_parl,CRI,Costa Rica,2004,35.0877192982456
+women_parl,CRI,Costa Rica,2005,35.0877192982456
+women_parl,CRI,Costa Rica,2006,38.5964912280702
+women_parl,CRI,Costa Rica,2007,36.8421052631579
+women_parl,CRI,Costa Rica,2008,36.8421052631579
+women_parl,CRI,Costa Rica,2009,36.8421052631579
+women_parl,CRI,Costa Rica,2010,38.5964912280702
+women_parl,CRI,Costa Rica,2011,38.5964912280702
+women_parl,CRI,Costa Rica,2012,38.5964912280702
+women_parl,CRI,Costa Rica,2013,38.5964912280702
+women_parl,CRI,Costa Rica,2014,33.3333333333333
+women_parl,CRI,Costa Rica,2015,33.3333333333333
+women_parl,CRI,Costa Rica,2016,33.3333333333333
+women_parl,CRI,Costa Rica,2017,35.0877192982456
+women_parl,CRI,Costa Rica,2018,45.6140350877193
+women_parl,CRI,Costa Rica,2019,45.6140350877193
+women_parl,CRI,Costa Rica,2020,45.6140350877193
+women_parl,CRI,Costa Rica,2021,45.6140350877193
+women_parl,CRI,Costa Rica,2022,47.3684210526316
+women_parl,CRI,Costa Rica,2023,47.3684210526316
+women_parl,CRI,Costa Rica,2024,49.1228070175439
+women_parl,CRI,Costa Rica,2025,49.1228070175439
+women_parl,DEU,Germany,2000,30.9417040358744
+women_parl,DEU,Germany,2001,31.0810810810811
+women_parl,DEU,Germany,2002,32.1724709784411
+women_parl,DEU,Germany,2003,32.1724709784411
+women_parl,DEU,Germany,2004,32.75
+women_parl,DEU,Germany,2005,31.7589576547231
+women_parl,DEU,Germany,2006,31.5960912052117
+women_parl,DEU,Germany,2007,31.6476345840131
+women_parl,DEU,Germany,2008,32.1895424836601
+women_parl,DEU,Germany,2009,32.7974276527331
+women_parl,DEU,Germany,2010,32.7974276527331
+women_parl,DEU,Germany,2011,32.9032258064516
+women_parl,DEU,Germany,2012,32.9032258064516
+women_parl,DEU,Germany,2013,36.4500792393027
+women_parl,DEU,Germany,2014,36.4500792393027
+women_parl,DEU,Germany,2015,36.4500792393027
+women_parl,DEU,Germany,2016,36.4500792393027
+women_parl,DEU,Germany,2017,30.7475317348378
+women_parl,DEU,Germany,2018,30.7475317348378
+women_parl,DEU,Germany,2019,30.8885754583921
+women_parl,DEU,Germany,2020,31.1706629055007
+women_parl,DEU,Germany,2021,34.9184782608696
+women_parl,DEU,Germany,2022,34.9184782608696
+women_parl,DEU,Germany,2023,35.1902173913043
+women_parl,DEU,Germany,2024,35.3260869565217
+women_parl,DEU,Germany,2025,32.3809523809524
+women_parl,ETH,Ethiopia,2000,7.69230769230769
+women_parl,ETH,Ethiopia,2001,7.6782449725777
+women_parl,ETH,Ethiopia,2002,7.6782449725777
+women_parl,ETH,Ethiopia,2003,7.6782449725777
+women_parl,ETH,Ethiopia,2004,7.6782449725777
+women_parl,ETH,Ethiopia,2005,21.4285714285714
+women_parl,ETH,Ethiopia,2006,21.9281663516068
+women_parl,ETH,Ethiopia,2007,21.9281663516068
+women_parl,ETH,Ethiopia,2008,21.9281663516068
+women_parl,ETH,Ethiopia,2009,21.9281663516068
+women_parl,ETH,Ethiopia,2010,27.7879341864717
+women_parl,ETH,Ethiopia,2011,27.7879341864717
+women_parl,ETH,Ethiopia,2012,27.7879341864717
+women_parl,ETH,Ethiopia,2013,27.7879341864717
+women_parl,ETH,Ethiopia,2014,27.7879341864717
+women_parl,ETH,Ethiopia,2015,38.7568555758684
+women_parl,ETH,Ethiopia,2016,38.7568555758684
+women_parl,ETH,Ethiopia,2017,38.7568555758684
+women_parl,ETH,Ethiopia,2018,38.7568555758684
+women_parl,ETH,Ethiopia,2019,38.7568555758684
+women_parl,ETH,Ethiopia,2020,38.7568555758684
+women_parl,ETH,Ethiopia,2021,42.5882352941177
+women_parl,ETH,Ethiopia,2022,41.4893617021277
+women_parl,ETH,Ethiopia,2023,41.3135593220339
+women_parl,ETH,Ethiopia,2024,41.3135593220339
+women_parl,ETH,Ethiopia,2025,41.9087136929461
+women_parl,GBR,United Kingdom,2000,18.361153262519
+women_parl,GBR,United Kingdom,2001,17.9059180576631
+women_parl,GBR,United Kingdom,2002,17.9059180576631
+women_parl,GBR,United Kingdom,2003,17.9059180576631
+women_parl,GBR,United Kingdom,2004,18.0576631259484
+women_parl,GBR,United Kingdom,2005,19.6594427244582
+women_parl,GBR,United Kingdom,2006,19.6594427244582
+women_parl,GBR,United Kingdom,2007,19.5046439628483
+women_parl,GBR,United Kingdom,2008,19.5046439628483
+women_parl,GBR,United Kingdom,2009,19.5046439628483
+women_parl,GBR,United Kingdom,2010,22.0
+women_parl,GBR,United Kingdom,2011,22.3076923076923
+women_parl,GBR,United Kingdom,2012,22.4615384615385
+women_parl,GBR,United Kingdom,2013,22.4615384615385
+women_parl,GBR,United Kingdom,2014,22.6153846153846
+women_parl,GBR,United Kingdom,2015,29.3846153846154
+women_parl,GBR,United Kingdom,2016,29.5839753466872
+women_parl,GBR,United Kingdom,2017,32.0
+women_parl,GBR,United Kingdom,2018,32.1538461538462
+women_parl,GBR,United Kingdom,2019,32.0
+women_parl,GBR,United Kingdom,2020,33.8461538461538
+women_parl,GBR,United Kingdom,2021,34.2592592592593
+women_parl,GBR,United Kingdom,2022,34.5679012345679
+women_parl,GBR,United Kingdom,2023,34.6153846153846
+women_parl,GBR,United Kingdom,2024,40.4615384615385
+women_parl,GBR,United Kingdom,2025,40.4615384615385
+women_parl,GHA,Ghana,2001,9.0
+women_parl,GHA,Ghana,2002,9.0
+women_parl,GHA,Ghana,2003,9.0
+women_parl,GHA,Ghana,2004,10.8695652173913
+women_parl,GHA,Ghana,2005,10.8695652173913
+women_parl,GHA,Ghana,2006,10.8695652173913
+women_parl,GHA,Ghana,2007,10.8695652173913
+women_parl,GHA,Ghana,2008,7.89473684210526
+women_parl,GHA,Ghana,2009,8.26086956521739
+women_parl,GHA,Ghana,2010,8.26086956521739
+women_parl,GHA,Ghana,2011,8.26086956521739
+women_parl,GHA,Ghana,2013,10.9090909090909
+women_parl,GHA,Ghana,2014,10.9090909090909
+women_parl,GHA,Ghana,2015,10.9090909090909
+women_parl,GHA,Ghana,2016,10.9090909090909
+women_parl,GHA,Ghana,2017,12.7272727272727
+women_parl,GHA,Ghana,2018,12.7272727272727
+women_parl,GHA,Ghana,2019,13.0909090909091
+women_parl,GHA,Ghana,2020,13.0909090909091
+women_parl,GHA,Ghana,2021,14.5454545454545
+women_parl,GHA,Ghana,2022,14.5454545454545
+women_parl,GHA,Ghana,2023,14.5454545454545
+women_parl,GHA,Ghana,2024,14.5454545454545
+women_parl,GHA,Ghana,2025,14.5454545454545
+women_parl,GTM,Guatemala,2000,8.84955752212389
+women_parl,GTM,Guatemala,2001,8.84955752212389
+women_parl,GTM,Guatemala,2002,8.84955752212389
+women_parl,GTM,Guatemala,2003,8.22784810126582
+women_parl,GTM,Guatemala,2004,8.22784810126582
+women_parl,GTM,Guatemala,2005,8.22784810126582
+women_parl,GTM,Guatemala,2006,8.22784810126582
+women_parl,GTM,Guatemala,2007,12.0253164556962
+women_parl,GTM,Guatemala,2008,12.0253164556962
+women_parl,GTM,Guatemala,2009,12.0253164556962
+women_parl,GTM,Guatemala,2010,12.0253164556962
+women_parl,GTM,Guatemala,2011,13.2911392405063
+women_parl,GTM,Guatemala,2012,13.2911392405063
+women_parl,GTM,Guatemala,2013,13.2911392405063
+women_parl,GTM,Guatemala,2014,13.2911392405063
+women_parl,GTM,Guatemala,2015,13.9240506329114
+women_parl,GTM,Guatemala,2016,13.9240506329114
+women_parl,GTM,Guatemala,2017,12.6582278481013
+women_parl,GTM,Guatemala,2018,12.6582278481013
+women_parl,GTM,Guatemala,2019,19.375
+women_parl,GTM,Guatemala,2020,19.375
+women_parl,GTM,Guatemala,2021,19.375
+women_parl,GTM,Guatemala,2022,19.375
+women_parl,GTM,Guatemala,2023,20.0
+women_parl,GTM,Guatemala,2024,20.0
+women_parl,GTM,Guatemala,2025,20.0
+women_parl,HND,Honduras,2000,9.375
+women_parl,HND,Honduras,2001,9.375
+women_parl,HND,Honduras,2002,5.46875
+women_parl,HND,Honduras,2003,5.46875
+women_parl,HND,Honduras,2004,5.46875
+women_parl,HND,Honduras,2005,23.4375
+women_parl,HND,Honduras,2006,23.4375
+women_parl,HND,Honduras,2007,23.4375
+women_parl,HND,Honduras,2008,23.4375
+women_parl,HND,Honduras,2009,17.96875
+women_parl,HND,Honduras,2010,17.96875
+women_parl,HND,Honduras,2011,19.53125
+women_parl,HND,Honduras,2012,19.53125
+women_parl,HND,Honduras,2014,25.78125
+women_parl,HND,Honduras,2015,25.78125
+women_parl,HND,Honduras,2016,25.78125
+women_parl,HND,Honduras,2018,21.09375
+women_parl,HND,Honduras,2019,21.09375
+women_parl,HND,Honduras,2020,21.09375
+women_parl,HND,Honduras,2021,27.34375
+women_parl,HND,Honduras,2022,27.34375
+women_parl,HND,Honduras,2023,27.34375
+women_parl,HND,Honduras,2024,27.34375
+women_parl,HND,Honduras,2025,29.6875
+women_parl,HUN,Hungary,2000,8.29015544041451
+women_parl,HUN,Hungary,2001,8.29015544041451
+women_parl,HUN,Hungary,2002,9.06735751295337
+women_parl,HUN,Hungary,2003,9.84455958549223
+women_parl,HUN,Hungary,2004,9.09090909090909
+women_parl,HUN,Hungary,2005,9.09090909090909
+women_parl,HUN,Hungary,2006,10.3626943005181
+women_parl,HUN,Hungary,2007,11.139896373057
+women_parl,HUN,Hungary,2008,11.139896373057
+women_parl,HUN,Hungary,2009,11.139896373057
+women_parl,HUN,Hungary,2010,9.06735751295337
+women_parl,HUN,Hungary,2011,8.80829015544041
+women_parl,HUN,Hungary,2012,8.80829015544041
+women_parl,HUN,Hungary,2013,8.80829015544041
+women_parl,HUN,Hungary,2014,10.0502512562814
+women_parl,HUN,Hungary,2015,10.1010101010101
+women_parl,HUN,Hungary,2016,10.1010101010101
+women_parl,HUN,Hungary,2017,10.0502512562814
+women_parl,HUN,Hungary,2018,12.5628140703518
+women_parl,HUN,Hungary,2019,12.5628140703518
+women_parl,HUN,Hungary,2020,12.0603015075377
+women_parl,HUN,Hungary,2021,13.0653266331658
+women_parl,HUN,Hungary,2022,14.070351758794
+women_parl,HUN,Hungary,2023,14.070351758794
+women_parl,HUN,Hungary,2024,14.572864321608
+women_parl,HUN,Hungary,2025,15.5778894472362
+women_parl,JOR,Jordan,2000,0.0
+women_parl,JOR,Jordan,2001,1.25
+women_parl,JOR,Jordan,2002,1.25
+women_parl,JOR,Jordan,2003,5.45454545454545
+women_parl,JOR,Jordan,2004,5.45454545454545
+women_parl,JOR,Jordan,2005,5.45454545454545
+women_parl,JOR,Jordan,2006,5.45454545454545
+women_parl,JOR,Jordan,2007,6.36363636363636
+women_parl,JOR,Jordan,2008,6.36363636363636
+women_parl,JOR,Jordan,2009,6.36363636363636
+women_parl,JOR,Jordan,2010,10.8333333333333
+women_parl,JOR,Jordan,2011,10.8333333333333
+women_parl,JOR,Jordan,2012,10.8333333333333
+women_parl,JOR,Jordan,2013,12.1621621621622
+women_parl,JOR,Jordan,2014,12.0
+women_parl,JOR,Jordan,2015,12.0
+women_parl,JOR,Jordan,2016,15.3846153846154
+women_parl,JOR,Jordan,2017,15.3846153846154
+women_parl,JOR,Jordan,2018,15.3846153846154
+women_parl,JOR,Jordan,2019,15.3846153846154
+women_parl,JOR,Jordan,2020,11.5384615384615
+women_parl,JOR,Jordan,2021,11.5384615384615
+women_parl,JOR,Jordan,2022,12.3076923076923
+women_parl,JOR,Jordan,2023,12.3076923076923
+women_parl,JOR,Jordan,2024,19.5652173913043
+women_parl,JOR,Jordan,2025,19.5652173913043
+women_parl,KEN,Kenya,2000,3.57142857142857
+women_parl,KEN,Kenya,2001,3.57142857142857
+women_parl,KEN,Kenya,2002,3.57142857142857
+women_parl,KEN,Kenya,2003,7.14285714285714
+women_parl,KEN,Kenya,2004,7.14285714285714
+women_parl,KEN,Kenya,2005,7.14285714285714
+women_parl,KEN,Kenya,2006,7.30593607305936
+women_parl,KEN,Kenya,2007,7.2463768115942
+women_parl,KEN,Kenya,2008,9.82142857142857
+women_parl,KEN,Kenya,2009,9.82142857142857
+women_parl,KEN,Kenya,2010,9.82142857142857
+women_parl,KEN,Kenya,2011,9.82142857142857
+women_parl,KEN,Kenya,2012,9.82142857142857
+women_parl,KEN,Kenya,2013,18.5714285714286
+women_parl,KEN,Kenya,2014,19.1428571428571
+women_parl,KEN,Kenya,2015,19.7142857142857
+women_parl,KEN,Kenya,2016,19.7142857142857
+women_parl,KEN,Kenya,2017,21.7765042979943
+women_parl,KEN,Kenya,2018,21.7765042979943
+women_parl,KEN,Kenya,2019,21.7765042979943
+women_parl,KEN,Kenya,2020,21.7765042979943
+women_parl,KEN,Kenya,2021,21.6138328530259
+women_parl,KEN,Kenya,2022,23.4285714285714
+women_parl,KEN,Kenya,2023,23.2758620689655
+women_parl,KEN,Kenya,2024,23.2758620689655
+women_parl,KEN,Kenya,2025,23.3918128654971
+women_parl,MEX,Mexico,2000,16.0
+women_parl,MEX,Mexico,2001,16.0
+women_parl,MEX,Mexico,2002,16.0
+women_parl,MEX,Mexico,2003,22.6
+women_parl,MEX,Mexico,2004,22.6
+women_parl,MEX,Mexico,2005,24.2
+women_parl,MEX,Mexico,2006,22.6
+women_parl,MEX,Mexico,2007,23.2
+women_parl,MEX,Mexico,2008,23.2
+women_parl,MEX,Mexico,2009,27.6
+women_parl,MEX,Mexico,2010,26.2
+women_parl,MEX,Mexico,2011,26.2
+women_parl,MEX,Mexico,2012,36.8
+women_parl,MEX,Mexico,2013,36.8
+women_parl,MEX,Mexico,2014,37.4
+women_parl,MEX,Mexico,2015,42.3694779116466
+women_parl,MEX,Mexico,2016,42.4
+women_parl,MEX,Mexico,2017,42.6
+women_parl,MEX,Mexico,2018,48.2
+women_parl,MEX,Mexico,2019,48.2
+women_parl,MEX,Mexico,2020,48.2
+women_parl,MEX,Mexico,2021,50.0
+women_parl,MEX,Mexico,2022,50.0
+women_parl,MEX,Mexico,2023,50.0
+women_parl,MEX,Mexico,2024,50.2
+women_parl,MEX,Mexico,2025,50.2
+women_parl,NGA,Nigeria,2000,3.41880341880342
+women_parl,NGA,Nigeria,2001,3.41880341880342
+women_parl,NGA,Nigeria,2002,3.41880341880342
+women_parl,NGA,Nigeria,2003,4.72222222222222
+women_parl,NGA,Nigeria,2004,4.72222222222222
+women_parl,NGA,Nigeria,2005,6.38888888888889
+women_parl,NGA,Nigeria,2006,6.11111111111111
+women_parl,NGA,Nigeria,2007,6.98324022346369
+women_parl,NGA,Nigeria,2008,6.98324022346369
+women_parl,NGA,Nigeria,2009,6.98324022346369
+women_parl,NGA,Nigeria,2010,6.98324022346369
+women_parl,NGA,Nigeria,2011,6.81818181818182
+women_parl,NGA,Nigeria,2012,6.66666666666667
+women_parl,NGA,Nigeria,2013,6.66666666666667
+women_parl,NGA,Nigeria,2014,6.66666666666667
+women_parl,NGA,Nigeria,2015,5.55555555555556
+women_parl,NGA,Nigeria,2016,5.55555555555556
+women_parl,NGA,Nigeria,2017,5.55555555555556
+women_parl,NGA,Nigeria,2018,5.55555555555556
+women_parl,NGA,Nigeria,2019,3.38028169014084
+women_parl,NGA,Nigeria,2020,7.22222222222222
+women_parl,NGA,Nigeria,2021,3.61111111111111
+women_parl,NGA,Nigeria,2022,3.61111111111111
+women_parl,NGA,Nigeria,2023,3.91061452513966
+women_parl,NGA,Nigeria,2024,3.91061452513966
+women_parl,NGA,Nigeria,2025,4.21348314606742
+women_parl,POL,Poland,2000,13.0434782608696
+women_parl,POL,Poland,2001,20.2173913043478
+women_parl,POL,Poland,2002,20.2173913043478
+women_parl,POL,Poland,2003,20.2173913043478
+women_parl,POL,Poland,2004,20.2173913043478
+women_parl,POL,Poland,2005,20.4347826086957
+women_parl,POL,Poland,2006,20.4347826086957
+women_parl,POL,Poland,2007,20.4347826086957
+women_parl,POL,Poland,2008,20.2173913043478
+women_parl,POL,Poland,2009,20.0
+women_parl,POL,Poland,2010,20.0
+women_parl,POL,Poland,2011,23.695652173913
+women_parl,POL,Poland,2012,23.695652173913
+women_parl,POL,Poland,2013,23.695652173913
+women_parl,POL,Poland,2014,24.3478260869565
+women_parl,POL,Poland,2015,27.3913043478261
+women_parl,POL,Poland,2016,27.3913043478261
+women_parl,POL,Poland,2017,28.0434782608696
+women_parl,POL,Poland,2018,28.0434782608696
+women_parl,POL,Poland,2019,28.695652173913
+women_parl,POL,Poland,2020,28.695652173913
+women_parl,POL,Poland,2021,28.322440087146
+women_parl,POL,Poland,2022,28.2608695652174
+women_parl,POL,Poland,2023,29.3478260869565
+women_parl,POL,Poland,2024,29.5652173913043
+women_parl,POL,Poland,2025,31.304347826087
+women_parl,ROU,Romania,2001,10.7246376811594
+women_parl,ROU,Romania,2002,10.7246376811594
+women_parl,ROU,Romania,2003,10.7246376811594
+women_parl,ROU,Romania,2004,11.4457831325301
+women_parl,ROU,Romania,2005,11.178247734139
+women_parl,ROU,Romania,2006,11.178247734139
+women_parl,ROU,Romania,2007,9.39393939393939
+women_parl,ROU,Romania,2008,11.377245508982
+women_parl,ROU,Romania,2009,11.377245508982
+women_parl,ROU,Romania,2010,11.377245508982
+women_parl,ROU,Romania,2011,11.2121212121212
+women_parl,ROU,Romania,2012,13.3495145631068
+women_parl,ROU,Romania,2013,13.3495145631068
+women_parl,ROU,Romania,2014,13.5135135135135
+women_parl,ROU,Romania,2015,13.715710723192
+women_parl,ROU,Romania,2016,13.715710723192
+women_parl,ROU,Romania,2017,20.6686930091185
+women_parl,ROU,Romania,2018,20.6686930091185
+women_parl,ROU,Romania,2019,21.8844984802432
+women_parl,ROU,Romania,2020,21.8844984802432
+women_parl,ROU,Romania,2021,18.5410334346505
+women_parl,ROU,Romania,2022,19.0909090909091
+women_parl,ROU,Romania,2023,19.0909090909091
+women_parl,ROU,Romania,2024,19.2073170731707
+women_parl,ROU,Romania,2025,22.3564954682779
+women_parl,SAU,Saudi Arabia,2003,0.0
+women_parl,SAU,Saudi Arabia,2004,0.0
+women_parl,SAU,Saudi Arabia,2005,0.0
+women_parl,SAU,Saudi Arabia,2006,0.0
+women_parl,SAU,Saudi Arabia,2007,0.0
+women_parl,SAU,Saudi Arabia,2008,0.0
+women_parl,SAU,Saudi Arabia,2009,0.0
+women_parl,SAU,Saudi Arabia,2010,0.0
+women_parl,SAU,Saudi Arabia,2011,0.0
+women_parl,SAU,Saudi Arabia,2012,0.0
+women_parl,SAU,Saudi Arabia,2013,19.8675496688742
+women_parl,SAU,Saudi Arabia,2014,19.8675496688742
+women_parl,SAU,Saudi Arabia,2015,19.8675496688742
+women_parl,SAU,Saudi Arabia,2016,19.8675496688742
+women_parl,SAU,Saudi Arabia,2017,19.8675496688742
+women_parl,SAU,Saudi Arabia,2018,19.8675496688742
+women_parl,SAU,Saudi Arabia,2019,19.8675496688742
+women_parl,SAU,Saudi Arabia,2020,19.8675496688742
+women_parl,SAU,Saudi Arabia,2021,19.8675496688742
+women_parl,SAU,Saudi Arabia,2022,19.8675496688742
+women_parl,SAU,Saudi Arabia,2023,19.8675496688742
+women_parl,SAU,Saudi Arabia,2024,19.8675496688742
+women_parl,SAU,Saudi Arabia,2025,19.8675496688742
+women_parl,SEN,Senegal,2000,12.1428571428571
+women_parl,SEN,Senegal,2001,16.6666666666667
+women_parl,SEN,Senegal,2002,19.1666666666667
+women_parl,SEN,Senegal,2003,19.1666666666667
+women_parl,SEN,Senegal,2004,19.1666666666667
+women_parl,SEN,Senegal,2005,19.1666666666667
+women_parl,SEN,Senegal,2006,19.1666666666667
+women_parl,SEN,Senegal,2007,22.0
+women_parl,SEN,Senegal,2008,22.0
+women_parl,SEN,Senegal,2009,22.6666666666667
+women_parl,SEN,Senegal,2010,22.6666666666667
+women_parl,SEN,Senegal,2011,22.6666666666667
+women_parl,SEN,Senegal,2012,42.6666666666667
+women_parl,SEN,Senegal,2013,42.6666666666667
+women_parl,SEN,Senegal,2014,43.3333333333333
+women_parl,SEN,Senegal,2015,42.6666666666667
+women_parl,SEN,Senegal,2016,42.6666666666667
+women_parl,SEN,Senegal,2017,41.8181818181818
+women_parl,SEN,Senegal,2018,41.8181818181818
+women_parl,SEN,Senegal,2019,41.8181818181818
+women_parl,SEN,Senegal,2020,43.030303030303
+women_parl,SEN,Senegal,2021,43.030303030303
+women_parl,SEN,Senegal,2022,44.2424242424242
+women_parl,SEN,Senegal,2023,46.0606060606061
+women_parl,SEN,Senegal,2024,41.2121212121212
+women_parl,SEN,Senegal,2025,41.2121212121212
+women_parl,SLV,El Salvador,2000,9.52380952380952
+women_parl,SLV,El Salvador,2001,9.52380952380952
+women_parl,SLV,El Salvador,2002,9.52380952380952
+women_parl,SLV,El Salvador,2003,10.7142857142857
+women_parl,SLV,El Salvador,2004,10.7142857142857
+women_parl,SLV,El Salvador,2005,10.7142857142857
+women_parl,SLV,El Salvador,2006,16.6666666666667
+women_parl,SLV,El Salvador,2007,16.6666666666667
+women_parl,SLV,El Salvador,2008,16.6666666666667
+women_parl,SLV,El Salvador,2009,19.047619047619
+women_parl,SLV,El Salvador,2010,19.047619047619
+women_parl,SLV,El Salvador,2011,19.047619047619
+women_parl,SLV,El Salvador,2012,26.1904761904762
+women_parl,SLV,El Salvador,2013,26.1904761904762
+women_parl,SLV,El Salvador,2014,27.3809523809524
+women_parl,SLV,El Salvador,2015,32.1428571428571
+women_parl,SLV,El Salvador,2016,32.1428571428571
+women_parl,SLV,El Salvador,2017,32.1428571428571
+women_parl,SLV,El Salvador,2018,30.952380952381
+women_parl,SLV,El Salvador,2019,30.952380952381
+women_parl,SLV,El Salvador,2020,33.3333333333333
+women_parl,SLV,El Salvador,2021,27.3809523809524
+women_parl,SLV,El Salvador,2022,27.3809523809524
+women_parl,SLV,El Salvador,2023,27.3809523809524
+women_parl,SLV,El Salvador,2024,31.6666666666667
+women_parl,SLV,El Salvador,2025,31.6666666666667
+women_parl,TUR,Turkiye,2000,4.18181818181818
+women_parl,TUR,Turkiye,2001,4.18181818181818
+women_parl,TUR,Turkiye,2003,4.36363636363636
+women_parl,TUR,Turkiye,2004,4.36363636363636
+women_parl,TUR,Turkiye,2005,4.36363636363636
+women_parl,TUR,Turkiye,2006,4.36363636363636
+women_parl,TUR,Turkiye,2007,9.10746812386157
+women_parl,TUR,Turkiye,2008,9.10746812386157
+women_parl,TUR,Turkiye,2009,9.10746812386157
+women_parl,TUR,Turkiye,2010,9.10746812386157
+women_parl,TUR,Turkiye,2011,14.1818181818182
+women_parl,TUR,Turkiye,2012,14.1818181818182
+women_parl,TUR,Turkiye,2013,14.4160583941606
+women_parl,TUR,Turkiye,2014,14.4160583941606
+women_parl,TUR,Turkiye,2015,14.9090909090909
+women_parl,TUR,Turkiye,2016,14.9090909090909
+women_parl,TUR,Turkiye,2017,14.5719489981785
+women_parl,TUR,Turkiye,2018,17.4496644295302
+women_parl,TUR,Turkiye,2019,17.4496644295302
+women_parl,TUR,Turkiye,2020,17.3174872665535
+women_parl,TUR,Turkiye,2021,17.3333333333333
+women_parl,TUR,Turkiye,2022,17.3539518900344
+women_parl,TUR,Turkiye,2023,19.8333333333333
+women_parl,TUR,Turkiye,2024,19.8664440734558
+women_parl,TUR,Turkiye,2025,19.8988195615514
+women_parl,TZA,Tanzania,2001,22.2627737226277
+women_parl,TZA,Tanzania,2002,22.2627737226277
+women_parl,TZA,Tanzania,2003,21.3559322033898
+women_parl,TZA,Tanzania,2004,21.3559322033898
+women_parl,TZA,Tanzania,2005,30.4075235109718
+women_parl,TZA,Tanzania,2006,30.4075235109718
+women_parl,TZA,Tanzania,2007,30.4075235109718
+women_parl,TZA,Tanzania,2008,30.4075235109718
+women_parl,TZA,Tanzania,2009,30.6501547987616
+women_parl,TZA,Tanzania,2011,36.0
+women_parl,TZA,Tanzania,2012,36.0
+women_parl,TZA,Tanzania,2013,36.0
+women_parl,TZA,Tanzania,2014,36.0
+women_parl,TZA,Tanzania,2015,36.0
+women_parl,TZA,Tanzania,2016,36.5591397849462
+women_parl,TZA,Tanzania,2017,37.1794871794872
+women_parl,TZA,Tanzania,2018,37.1794871794872
+women_parl,TZA,Tanzania,2019,36.8956743002545
+women_parl,TZA,Tanzania,2020,36.71875
+women_parl,TZA,Tanzania,2021,36.8556701030928
+women_parl,TZA,Tanzania,2022,36.8556701030928
+women_parl,TZA,Tanzania,2023,37.4045801526718
+women_parl,TZA,Tanzania,2024,37.4045801526718
+women_parl,TZA,Tanzania,2025,39.5348837209302
+women_parl,UGA,Uganda,2000,17.7935943060498
+women_parl,UGA,Uganda,2001,24.6710526315789
+women_parl,UGA,Uganda,2002,24.6710526315789
+women_parl,UGA,Uganda,2003,24.6710526315789
+women_parl,UGA,Uganda,2004,23.9344262295082
+women_parl,UGA,Uganda,2005,23.9344262295082
+women_parl,UGA,Uganda,2006,29.8192771084337
+women_parl,UGA,Uganda,2007,30.7228915662651
+women_parl,UGA,Uganda,2008,30.7228915662651
+women_parl,UGA,Uganda,2009,31.4814814814815
+women_parl,UGA,Uganda,2010,31.2883435582822
+women_parl,UGA,Uganda,2011,34.9740932642487
+women_parl,UGA,Uganda,2012,34.9740932642487
+women_parl,UGA,Uganda,2013,34.9740932642487
+women_parl,UGA,Uganda,2014,34.9740932642487
+women_parl,UGA,Uganda,2015,34.9740932642487
+women_parl,UGA,Uganda,2016,33.4894613583138
+women_parl,UGA,Uganda,2017,34.2984409799555
+women_parl,UGA,Uganda,2018,34.2984409799555
+women_parl,UGA,Uganda,2019,34.8583877995643
+women_parl,UGA,Uganda,2020,34.8583877995643
+women_parl,UGA,Uganda,2021,33.8129496402878
+women_parl,UGA,Uganda,2022,33.8129496402878
+women_parl,UGA,Uganda,2023,33.8129496402878
+women_parl,UGA,Uganda,2024,33.9317773788151
+women_parl,UGA,Uganda,2025,34.0540540540541
+women_parl,UKR,Ukraine,2000,7.77777777777778
+women_parl,UKR,Ukraine,2001,7.77777777777778
+women_parl,UKR,Ukraine,2003,5.33333333333333
+women_parl,UKR,Ukraine,2004,5.33333333333333
+women_parl,UKR,Ukraine,2005,5.33333333333333
+women_parl,UKR,Ukraine,2006,8.66666666666667
+women_parl,UKR,Ukraine,2007,8.22222222222222
+women_parl,UKR,Ukraine,2008,8.22222222222222
+women_parl,UKR,Ukraine,2009,8.0
+women_parl,UKR,Ukraine,2010,8.0
+women_parl,UKR,Ukraine,2011,8.0
+women_parl,UKR,Ukraine,2012,9.43820224719101
+women_parl,UKR,Ukraine,2013,9.43820224719101
+women_parl,UKR,Ukraine,2014,11.6666666666667
+women_parl,UKR,Ukraine,2015,12.085308056872
+women_parl,UKR,Ukraine,2016,12.0192307692308
+women_parl,UKR,Ukraine,2017,12.2931442080378
+women_parl,UKR,Ukraine,2018,12.2931442080378
+women_parl,UKR,Ukraine,2019,20.5188679245283
+women_parl,UKR,Ukraine,2020,20.8037825059102
+women_parl,UKR,Ukraine,2021,20.8037825059102
+women_parl,UKR,Ukraine,2022,20.3309692671395
+women_parl,UKR,Ukraine,2023,20.4326923076923
+women_parl,UKR,Ukraine,2024,21.0918114143921
+women_parl,UKR,Ukraine,2025,21.1970074812968
+women_parl,USA,United States,2001,14.0229885057471
+women_parl,USA,United States,2002,13.7931034482759
+women_parl,USA,United States,2003,14.2528735632184
+women_parl,USA,United States,2004,14.9425287356322
+women_parl,USA,United States,2005,15.1724137931034
+women_parl,USA,United States,2006,16.3218390804598
+women_parl,USA,United States,2007,16.7816091954023
+women_parl,USA,United States,2008,17.0114942528736
+women_parl,USA,United States,2009,16.7816091954023
+women_parl,USA,United States,2010,16.7816091954023
+women_parl,USA,United States,2011,16.8202764976959
+women_parl,USA,United States,2012,17.9723502304147
+women_parl,USA,United States,2013,17.8240740740741
+women_parl,USA,United States,2014,19.3103448275862
+women_parl,USA,United States,2015,19.3548387096774
+women_parl,USA,United States,2016,19.1685912240185
+women_parl,USA,United States,2017,19.3548387096774
+women_parl,USA,United States,2018,23.5023041474654
+women_parl,USA,United States,2019,23.4338747099768
+women_parl,USA,United States,2020,27.4647887323944
+women_parl,USA,United States,2021,27.6497695852535
+women_parl,USA,United States,2022,28.7037037037037
+women_parl,USA,United States,2023,28.9655172413793
+women_parl,USA,United States,2024,28.735632183908
+women_parl,USA,United States,2025,28.9351851851852
