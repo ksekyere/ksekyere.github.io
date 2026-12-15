@@ -615,7 +615,7 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
   </section>
   <section>
     <h3>Patent viability screen</h3>
-    <p>A third view rates each country on three necessary conditions for patent-protected operations: whether a patent can be obtained, whether it can be enforced, and whether the environment is stable enough to operate. It combines treaty membership, the US Special 301 Report and World Bank governance estimates, with every threshold published. It is a first filter for investors and lenders, not legal advice.</p>
+    <p>A third view rates each country on three necessary conditions for patent-protected operations: whether a patent can be obtained, whether it can be enforced, and whether the environment is stable enough to operate. It combines treaty membership, the US Special 301 Report and World Bank governance estimates, including political inclusion through voice and accountability, with every threshold published. It is a first filter for investors and lenders, not legal advice.</p>
   </section>
   <section>
     <h3>Indicators</h3>
@@ -1188,11 +1188,14 @@ function screenFor(iso){
     else e.why.push(`Civil justice ${wj.score.toFixed(2)} (World Justice Project, ${wj.year})`)}
   out.enforce=e;
   // 3. Is the environment stable enough to operate?
-  let t={level:null,why:[]};const pv=latestOf("stability",iso),rq=latestOf("regulatory",iso);
+  let t={level:null,why:[]};const pv=latestOf("stability",iso),rq=latestOf("regulatory",iso),va=DB.indicators.voice?latestOf("voice",iso):null;
   if(pv){t.level=pv.v>=0?2:pv.v>=-1?1:0;t.why.push(`Political stability ${fmtV("stability",pv.v)} in ${pv.y} (supportive at 0 or above, weak below −1.00)`)}
   else t.why.push("No recent political stability data");
-  if(rq&&t.level!=null){if(rq.v<-.5){t.level=Math.min(t.level,1);t.why.push(`Regulatory quality ${fmtV("regulatory",rq.v)}, below −0.50, which caps the rating at Mixed`)}
-    else t.why.push(`Regulatory quality ${fmtV("regulatory",rq.v)}`)}
+  if(rq&&t.level!=null){if(rq.v<-.5){t.level=Math.min(t.level,1);t.why.push(`Regulatory quality ${fmtV("regulatory",rq.v)} in ${rq.y}, below −0.50, which caps the rating at Mixed`)}
+    else t.why.push(`Regulatory quality ${fmtV("regulatory",rq.v)} in ${rq.y} (caps the rating at Mixed below −0.50)`)}
+  /* political inclusion: citizens' say in government, free expression and free media */
+  if(va&&t.level!=null){if(va.v<-.5){t.level=Math.min(t.level,1);t.why.push(`Voice and accountability ${fmtV("voice",va.v)} in ${va.y}, below −0.50, which caps the rating at Mixed`)}
+    else t.why.push(`Voice and accountability ${fmtV("voice",va.v)} in ${va.y} (caps the rating at Mixed below −0.50)`)}
   out.stability=t;
   const lv=[o.level,e.level,t.level];out.overall=lv.includes(null)?null:Math.min(...lv);
   out.note=ref?.note||"";return out;
@@ -1223,7 +1226,7 @@ function drawScreen(body){
       <ul>
         <li><b>Can a patent be obtained?</b> Supportive if the country is in both the PCT international filing system and the Paris Convention. Mixed if it is in the Paris Convention only, or if foreigners filed fewer than 100 patent applications there in the latest year. Weak if it is in neither.</li>
         <li><b>Can it be enforced?</b> Based on the World Bank's rule of law estimate: supportive at 0.50 or above, mixed from −0.50 to 0.50, weak below −0.50. Being on the US Special 301 Watch List caps the rating at mixed; the Priority Watch List lowers it one level.${DB.wjp_civil_justice&&Object.keys(DB.wjp_civil_justice).length?" A World Justice Project civil justice score below 0.45 also caps it at mixed.":""}</li>
-        <li><b>Stable enough to operate?</b> Based on the World Bank's political stability estimate: supportive at 0 or above, mixed from −1.00 to 0, weak below −1.00. Regulatory quality below −0.50 caps it at mixed.</li>
+        <li><b>Stable enough to operate?</b> Based on the World Bank's political stability estimate: supportive at 0 or above, mixed from −1.00 to 0, weak below −1.00. Regulatory quality below −0.50 caps it at mixed, and so does voice and accountability below −0.50: where citizens have little say, free expression or free media, policy can change without warning or public debate, so stability today is a weaker guide to stability tomorrow.</li>
         <li><b>Overall</b> is the lowest of the three, since each is a necessary condition.</li>
       </ul>
       <h3>What it can't tell you</h3>
