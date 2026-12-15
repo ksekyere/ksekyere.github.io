@@ -325,7 +325,8 @@ def fetch_vdem(column: str, countries: list[str]) -> tuple[pd.DataFrame, str]:
 
 
 def fetch_fh(slug: str, lo: float, hi: float, countries: list[str]) -> pd.DataFrame:
-    """Freedom House scores from Our World in Data's copy (columns Entity, Code, Year, value)."""
+    """Freedom House scores from Our World in Data's copy (columns entity, code, year, one score
+    column and owid_region)."""
     empty = pd.DataFrame(columns=["iso3", "year", "value"])
     try:
         resp = requests.get(OWID_CSV.format(slug=slug), timeout=60,
@@ -335,12 +336,15 @@ def fetch_fh(slug: str, lo: float, hi: float, countries: list[str]) -> pd.DataFr
     except Exception as err:
         print(f"  ! could not download {slug}: {err}", file=sys.stderr)
         return empty
-    keys = {"entity", "code", "year"}
-    value_cols = [c for c in raw.columns if c.lower() not in keys]
-    if "Code" not in raw.columns or "Year" not in raw.columns or len(value_cols) != 1:
+    # Column names vary in case, and Our World in Data adds its own region column (owid_region)
+    raw.columns = [str(c).strip().lower() for c in raw.columns]
+    value_cols = [c for c in raw.columns
+                  if c not in ("entity", "code", "year") and not c.startswith("owid_")
+                  and pd.api.types.is_numeric_dtype(raw[c])]
+    if "code" not in raw.columns or "year" not in raw.columns or len(value_cols) != 1:
         print(f"  ! unexpected columns in {slug}: {list(raw.columns)}", file=sys.stderr)
         return empty
-    out = raw.rename(columns={"Code": "iso3", "Year": "year", value_cols[0]: "value"})[["iso3", "year", "value"]]
+    out = raw.rename(columns={"code": "iso3", value_cols[0]: "value"})[["iso3", "year", "value"]]
     out = out[out["iso3"].isin(countries) & out["year"].between(START_YEAR, END_YEAR)].dropna(subset=["value"])
     if not out["value"].between(lo, hi).all():
         print(f"  ! {slug} has values outside {lo}-{hi}; the scale may have changed, so it was not used",
