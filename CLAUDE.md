@@ -29,7 +29,7 @@ Project pages present results; the work itself lives in its own repository. Figu
 |---|---|---|
 | The Single Mom Index | `ksekyere/single_mom_index` | Publishes conditions groups, not a score or rank. The policy checklist is never totaled. Not political: it describes conditions and policies, not parties. "Easier" means easier than elsewhere, not easy. |
 | Country Conditions dashboard | this repository (`pipeline/`, `data/`) | 27 countries chosen by a stated rule (see `DATA.md`). Indicators are reported side by side, not combined into an index. |
-| USCIS Capacity Scenarios | `ksekyere/uscis-capacity-scenarios` | Neutral terms (migrant, immigrant, applicant, asylum seeker). Scenarios are arithmetic, not forecasts. |
+| Waiting on USCIS (USCIS Capacity Scenarios) | `ksekyere/uscis-capacity-scenarios` | Neutral terms (migrant, immigrant, applicant, asylum seeker). Scenarios are arithmetic, not forecasts. |
 | Cost of Exclusion animations | `ksekyere/cost-of-exclusion` | No country is named in an animation's narrative; countries appear only in source lists. No politicians or lawmakers are named. Each piece says whether it uses real data or is illustrative. Videos and posters are served from that repository's Pages site, not copied here. |
 
 Each project repository has its own CLAUDE.md; follow it for that project's content.
