@@ -45,6 +45,7 @@ Each project repository has its own CLAUDE.md; follow it for that project's cont
 ## Code
 
 - `index.html` is the whole site, with no build step. Projects are entries in the `WORKS` array; each project page is at `#work/<slug>`, with its long text in a `<template>`. The home page shows the first four entries of `WORKS`; the work page shows all of them.
+- **Share pages.** Link previews (LinkedIn and others) ignore everything after `#`, so each project also has a small page at `work/<slug>/index.html` with its own title, description and preview image, which sends visitors on to `/#work/<slug>`. Share links use that address (`https://ksekyere.github.io/work/<slug>/`). When a project is added or renamed, add or update its share page to match its `WORKS` entry. Preview images are 1200 × 627 and live in `media/og/`.
 - Test changes by serving a copy (`python3 -m http.server`) and checking the pages at desktop width and at phone width (390 px): no script errors and no sideways scrolling. Mobile view is essential.
 - Say what was and was not tested. A cloud session may not reach github.io, so videos served from other repositories may not play in its tests.
 
