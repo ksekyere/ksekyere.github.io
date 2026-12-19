@@ -4,7 +4,7 @@ Read this before working in the repository. It records the site's purpose and th
 
 ## Intention
 
-This is the personal site of Kofi Forkuo-Sekyere: economic and policy research, live at <https://ksekyere.github.io>. It presents finished work from other repositories and hosts one tool of its own, the Country Conditions dashboard. Its readers are employers, collaborators, researchers and a general audience. Every figure on it should hold up to a reader who checks it.
+This is the site of Kofi Forkuo-Sekyere's economic and policy research, live at <https://ksekyere.github.io>. It presents finished work from other repositories and hosts one tool of its own, the Country Conditions dashboard. Its readers are researchers, advocates, policymakers, collaborators and a general audience. Every figure on it should hold up to a reader who checks it.
 
 Before adding a project, page, chart or text, check it against these questions:
 
