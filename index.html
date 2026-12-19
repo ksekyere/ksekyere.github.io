@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- When your custom domain is live, replace https://ksekyere.github.io/ below (3 places) with it -->
 <title>Kofi Forkuo-Sekyere | Economic and Policy Research</title>
-<meta name="description" content="Kofi Forkuo-Sekyere is a quantitative social researcher trained in economics and public policy, researching the economic, legal and social conditions behind decisions. Includes a live Country Conditions Dashboard covering 27 countries. Projects include the Single Mom Index.">
+<meta name="description" content="Economic and policy research by Kofi Forkuo-Sekyere, with open data and methods, meant to help build tools for the people it is about. Projects include the Single Mom Index, a live Country Conditions Dashboard covering 27 countries, USCIS Capacity Scenarios and animations on the cost of exclusion.">
 <meta name="author" content="Kofi Forkuo-Sekyere">
 <link rel="canonical" href="https://ksekyere.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kofi Forkuo-Sekyere | Economic and Policy Research">
-<meta property="og:description" content="Research on the economic, legal and social conditions behind decisions, with a live dashboard of country conditions across 27 countries.">
+<meta property="og:description" content="Economic and policy research with open data and methods, meant to help build tools for the people it is about: single mothers, immigrants and people shut out by law.">
 <meta property="og:url" content="https://ksekyere.github.io/">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
@@ -156,12 +156,6 @@ a.piece{text-decoration:none}
 .yearhead small{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
 .empty{grid-column:1/-1;color:var(--ink-2);font-style:italic}
 
-.toolkit{background:var(--sheet);border:1px solid var(--rule);padding:22px;display:flex;flex-direction:column;gap:18px}
-.tk-group{display:flex;flex-direction:column;gap:8px}
-.tk-group b{font-family:var(--display);font-size:15px;font-weight:700}
-.tk-ed{font-size:17px;line-height:1.45}
-.toolkit .tags{padding-top:0}
-.links{display:flex;flex-wrap:wrap;gap:8px 22px}
 .rp-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-block:4px}
 .rp-stats div{background:var(--sheet);border:1px solid var(--rule);padding:14px 16px;display:flex;flex-direction:column;gap:6px}
 .rp-stats b{font-family:var(--display);font-size:clamp(24px,2.6vw,30px);font-weight:800;letter-spacing:-.02em;color:var(--accent);line-height:1.05}
@@ -270,15 +264,8 @@ a.piece{text-decoration:none}
 .rp-fig svg text{font-family:var(--display)}
 .rp-fig figcaption{font-family:var(--mono);font-size:12px;color:var(--ink-2);line-height:1.5}
 .rp-note{font-family:var(--mono);font-size:13px!important;color:var(--ink-2)}
-/* about / contact */
 .two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
 .prose{display:flex;flex-direction:column;gap:18px;max-width:64ch}
-.skillchart{background:var(--sheet);border:1px solid var(--rule);padding:20px;display:flex;flex-direction:column;gap:12px}
-.skill{display:grid;grid-template-columns:120px minmax(0,1fr) 40px;align-items:center;gap:12px;font-family:var(--display);font-size:14px}
-.skill .track{height:10px;background:var(--paper)}
-.skill .fill{height:100%;background:var(--muted-bar)}
-.skill.hi .fill{background:var(--accent)}
-.skill span:last-child{font-family:var(--mono);font-size:12px;color:var(--ink-2);text-align:right}
 .cvgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:48px 56px}
 .cvblock{display:flex;flex-direction:column}
 .cvblock h3{font-family:var(--mono);font-size:12.5px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);padding-bottom:10px;border-bottom:2px solid var(--ink)}
@@ -289,27 +276,18 @@ a.piece{text-decoration:none}
 .tags{display:flex;flex-wrap:wrap;gap:6px;padding-top:14px}
 .tags span{font-family:var(--display);font-size:14px;font-weight:600;padding:4px 10px;border:1px solid var(--rule);background:var(--sheet)}
 
-.mailopts{display:flex;flex-direction:column;gap:14px}
-#mailopts{display:flex;flex-direction:column;border-top:2px solid var(--ink)}
-.mo{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 20px;padding-block:16px;border-bottom:1px solid var(--rule);text-decoration:none;color:inherit}
-.mo b{font-family:var(--display);font-size:20px;font-weight:750;letter-spacing:-.015em}
-.mo p{grid-column:1;font-size:16px;color:var(--ink-2);line-height:1.45}
-.mo .subj{grid-column:1;font-family:var(--mono);font-size:12px;color:var(--ink-3)}
-.mo .go{grid-column:2;grid-row:1/span 3;font-family:var(--display);font-weight:650;font-size:15px;padding:9px 16px;border:1.5px solid var(--ink);border-radius:2px;white-space:nowrap}
-.mo:hover .go{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
-.mo:hover b{color:var(--accent)}
-@media (max-width:520px){.mo{grid-template-columns:1fr}.mo .go{grid-column:1;grid-row:auto;justify-self:start;margin-top:6px}}
-form{display:flex;flex-direction:column;gap:16px}
+@media (max-width:520px){form{display:flex;flex-direction:column;gap:16px}
 label.f{display:flex;flex-direction:column;gap:6px;font-family:var(--display);font-weight:650;font-size:14px}
 input,textarea,select{font:inherit;font-family:var(--body);font-weight:400;font-size:17px;color:var(--ink);background:var(--sheet);border:1px solid var(--rule);border-radius:2px;padding:10px 12px;width:100%}
 input:focus,textarea:focus,select:focus{border-color:var(--accent);outline:none}
 textarea{min-height:140px;resize:vertical}
-.copyline{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
-.addr{font-family:var(--display);font-weight:750;font-size:clamp(22px,2.6vw,30px);letter-spacing:-.02em;user-select:all;overflow-wrap:anywhere}
 .status{font-family:var(--display);font-weight:600;color:var(--accent);min-height:1.4em}
 .note{font-family:var(--mono);font-size:12px;color:var(--ink-2);border:1px dashed var(--rule);padding:8px 12px;display:inline-block}
 
 footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+footer .social{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer .social a{color:inherit;text-underline-offset:3px}
+footer .social a:hover{color:var(--accent)}
 
 /* case study viewer */
 .lb{position:fixed;inset:0;z-index:20;background:var(--paper);overflow:auto;
@@ -342,8 +320,7 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
   .method{grid-template-columns:1fr}
   .case-steps div,.row{grid-template-columns:1fr}
   .row .w{grid-column:1}
-  .skill{grid-template-columns:96px minmax(0,1fr) 36px}
-}
+  }
 @media (prefers-reduced-motion:reduce){.fig .bar-r{transition:none}}
 </style>
 
@@ -356,8 +333,6 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
       <a href="#home">Home</a>
       <a href="#dashboard">Dashboard</a>
       <a href="#work">Work</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -369,8 +344,8 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
     <div class="hero">
       <div class="hero-copy">
         <span class="kicker">Economic and policy research</span>
-        <h1>Know the conditions <em>before you commit.</em></h1>
-        <p class="lede">I research the economic, legal and social conditions behind a decision: a market to enter, a country to invest in, a case or a policy to argue. I work from primary data and official sources, and I build tools that keep the picture current.</p>
+        <h1>Evidence for the people <em>it's about.</em></h1>
+        <p class="lede">I'm Kofi Forkuo-Sekyere, a quantitative social researcher trained in economics and public policy. My research is a starting point: open data and methods that people with the skills to build tools, such as developers, designers and advocates, can use to help the people the research describes. If that's you, the work is here to build on.</p>
         <div class="cta"><a class="btn solid" href="#dashboard">Open the dashboard</a><a class="btn" href="#work">See the work</a></div>
       </div>
       <figure class="hero-fig" style="margin:0">
@@ -391,7 +366,7 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
     <div class="section" style="margin-top:24px">
       <div class="section-head"><h2>How I work</h2></div>
       <div class="method">
-        <div class="step"><span class="kicker">Question</span><b>Start with the decision</b><p>What are you deciding, and what evidence would change your mind?</p></div>
+        <div class="step"><span class="kicker">Question</span><b>Start with the people it serves</b><p>Who is the research meant to help, and what evidence would make a difference to them?</p></div>
         <div class="step"><span class="kicker">Sources</span><b>Go to the primary record</b><p>Official statistics, filings, statutes and court records, each checked against its source.</p></div>
         <div class="step"><span class="kicker">Analysis</span><b>Show the uncertainty</b><p>Trends, comparisons and margins of error, so you know how much weight a number can bear.</p></div>
         <div class="step"><span class="kicker">Delivery</span><b>Keep it current</b><p>A brief, a dashboard or a data file you can act on and update, not a slide that goes stale.</p></div>
@@ -461,53 +436,9 @@ footer{margin-top:80px;border-top:1px solid var(--rule);padding-block:20px 40px;
     </div>
   </section>
 
-  <!-- ABOUT -->
-  <section class="view" id="v-about" hidden>
-    <div class="section" style="margin-top:48px">
-      <span class="kicker">About</span>
-      <h1>Economics, policy <em>and the evidence between them.</em></h1>
-      <div class="two">
-        <div class="toolkit">
-          <span class="kicker">Toolkit</span>
-          <div class="tk-group"><b>Research and data</b><div class="tags"><span>R</span><span>tidyverse</span><span>sf and tidycensus</span><span>Python</span><span>pandas</span><span>GeoPandas</span><span>Survey data</span></div></div>
-          <div class="tk-group"><b>Data visualization</b><div class="tags"><span>Plotly</span><span>Dash</span><span>Folium</span></div></div>
-          <div class="tk-group"><b>Design</b><div class="tags"><span>Figma</span><span>Illustrator</span><span>InDesign</span><span>QGIS</span></div></div>
-          <div class="tk-group"><b>Video and sound</b><div class="tags"><span>After Effects</span><span>iMovie</span><span>GarageBand</span><span>Original music</span></div></div>
-          <div class="tk-group"><b>Education</b><p class="tk-ed">Quantitative economics (Business Administration) and public policy (Master of Public Policy)</p></div>
-        </div>
-        <div class="prose">
-          <p class="lede">I'm Kofi Forkuo-Sekyere, a quantitative social researcher trained in economics and public policy.</p>
-          <p>I research the conditions behind decisions: how a country's institutions, trade, health and environment are changing, what the law and the data actually say, and where the risks and openings are. My work is built for people who need that clarity, including founders, investors, attorneys, researchers and economists.</p>
-          <p>A finding only matters if it reaches people, and what reaches them is often an image, a voice or a sound, not just a number. That's why I also make video and sound pieces, for work meant to outlast a news cycle.</p>
-          <div class="cta"><a class="btn solid" href="#work">See the work</a><a class="btn" href="#contact">Get in touch</a></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACT -->
-  <section class="view" id="v-contact" hidden>
-    <div class="section" style="margin-top:48px">
-      <span class="kicker">Contact</span>
-      <h1>Have a decision <em>that needs evidence?</em></h1>
-      <div class="two">
-        <div class="prose">
-          <p class="lede">Market and country research, background for a case or policy, data work, or a collaboration. Pick a topic and your email app opens with the subject ready.</p>
-          <div class="copyline"><span class="addr" id="addr">workwithkofi@icloud.com</span><button class="btn" id="copy" type="button">Copy</button></div>
-          <p class="links"><a class="more" href="https://www.linkedin.com/in/kofi-f-91442a83/" rel="me">LinkedIn</a><a class="more" href="https://github.com/ksekyere" rel="me">GitHub</a><a class="more" href="https://www.youtube.com/channel/UCS4eXmllznbCO89xyyt_BHg" rel="me">YouTube</a></p>
-        </div>
-        <div class="mailopts">
-          <span class="kicker">What's it about? Pick one to start an email</span>
-          <div id="mailopts"></div>
-          <span class="note">Each link opens your email app with the subject filled in. If nothing opens, copy the address and paste the subject shown.</span>
-          <span class="note">I provide research and analysis, not legal, tax or investment advice.</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <footer>
     <span>Maintained by Kofi Forkuo-Sekyere</span>
+    <span class="social"><a href="https://www.linkedin.com/in/kofi-f-91442a83/" rel="me" target="_blank">LinkedIn</a><a href="https://github.com/ksekyere" rel="me" target="_blank">GitHub</a><a href="https://www.youtube.com/channel/UCS4eXmllznbCO89xyyt_BHg" rel="me" target="_blank">YouTube</a></span>
     <span>Made with Claude</span>
   </footer>
 </main>
@@ -1432,25 +1363,8 @@ function openProject(i){const w=WORKS[i];stopVid();
   document.getElementById("proj-nav").innerHTML=`<a href="#work/${prev.slug}"><span class="kicker">Previous</span><b>← ${prev.t}</b></a><a href="#work/${next.slug}" class="nx"><span class="kicker">Next</span><b>${next.t} →</b></a>`;
   document.title=`${w.t} · ${BASE_TITLE}`}
 
-/* contact */
-document.getElementById("copy").onclick=async()=>{const b=document.getElementById("copy"),a=document.getElementById("addr");
-  try{await navigator.clipboard.writeText(a.textContent);b.textContent="Copied"}catch{const r=document.createRange();r.selectNodeContents(a);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Selected"}
-  setTimeout(()=>b.textContent="Copy",1600)};
-/* email links: change EMAIL once and every link updates */
-const EMAIL=document.getElementById("addr").textContent.trim();
-const MAIL=[
-  {t:"Country or market research",d:"Conditions in a country, region or market you're considering: institutions, trade, people, health and environment.",s:"Country or market research",b:"Hi Kofi,\n\nWe're looking at "},
-  {t:"Background research for a case or policy",d:"Data, records and published research to support a legal matter, policy brief or advocacy project.",s:"Background research",b:"Hi Kofi,\n\nWe're working on a matter involving "},
-  {t:"Data and dashboards",d:"Building a dataset, an indicator, or a dashboard that stays current.",s:"Data and dashboards",b:"Hi Kofi,\n\nWe'd like help with "},
-  {t:"Research for a film or series",d:"Background research, data, images or sound for a documentary, film, series or long-form project.",s:"Research for a film or series",b:"Hi Kofi,\n\nWe're working on a project about "},
-  {t:"Just saying hi",d:"Questions, collaborations, or something worth reading.",s:"Hello",b:"Hi Kofi,\n\n"}
-];
-document.getElementById("mailopts").innerHTML=MAIL.map(o=>{
-  const href=`mailto:${EMAIL}?subject=${encodeURIComponent(o.s)}&body=${encodeURIComponent(o.b)}`;
-  return `<a class="mo" href="${href}"><b>${o.t}</b><p>${o.d}</p><span class="subj">Subject: ${o.s}</span><span class="go">Email →</span></a>`}).join("");
-
-/* routing: #home, #dashboard, #work, #work/<project>, #about, #contact */
-const VIEWS=["home","dashboard","work","project","about","contact"];
+/* routing: #home, #dashboard, #work, #work/<project> */
+const VIEWS=["home","dashboard","work","project"];
 function route(){const h=location.hash.slice(1);let v=VIEWS.includes(h)&&h!=="project"?h:"home";
   if(h.startsWith("work/")){const i=WORKS.findIndex(w=>w.slug===h.slice(5)&&!w.noPage);if(i>=0){v="project";openProject(i)}else v="work"}
   if(v!=="project"){stopVid();document.title=BASE_TITLE}
