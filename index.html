@@ -363,10 +363,10 @@ footer .social a:hover{color:var(--accent)}
           <h3>Meals you can afford and cook, with a shopping list that fits the week's food money.</h3>
           <div class="rb-shots">
             <img src="media/rich-belly/meals.webp" width="600" height="1200" alt="Rich Belly's first screen: pick what you want more of, such as energy and focus or heart and blood.">
-            <img src="media/rich-belly/list.webp" width="600" height="1200" alt="A shopping list grouped by store, with its total measured against a $90 week and where to keep each food.">
-            <img src="media/rich-belly/kitchen.webp" width="600" height="1200" alt="What I have: food at home, with meals to cook from it first.">
+            <img src="media/rich-belly/list.webp" width="600" height="1200" alt="A shopping list grouped by store, with its total measured against a $90 week, package sizes and where to keep each food.">
+            <img src="media/rich-belly/why.webp" width="600" height="1200" alt="Lentil soup at a national average of $3.27 for 4, with Strong evidence ratings for blood pressure and cholesterol, each with the foods, who was studied and its source.">
           </div>
-          <figcaption>Storage times come from USDA FoodKeeper, and online orders use Kroger's live stores, prices and cart. Meals, meal prices and most health ratings are samples while the research is done; the app labels them.</figcaption>
+          <figcaption>Health ratings come from published evidence reviews, nutrients from USDA FoodData Central, storage times from USDA FoodKeeper, and most prices from USDA and BLS national averages. Store names and the prices of 15 foods with no public price data are still samples, and the app labels them.</figcaption>
           <div class="cta"><a class="btn solid" href="/rich-belly/" target="_blank" rel="noopener">Open Rich Belly</a><a class="btn" href="#work/rich-belly">About the project</a></div>
         </div>
       </figure>
@@ -480,16 +480,16 @@ footer .social a:hover{color:var(--accent)}
     <div class="cta"><a class="btn solid" href="/rich-belly/" target="_blank" rel="noopener">Open Rich Belly</a></div>
     <div class="rb-shots">
       <figure><img src="media/rich-belly/meals.webp" width="600" height="1200" alt="Pick what you want more of: energy and focus, sleep, body and activity, heart and blood, digestion."><figcaption>Pick what you want more of.</figcaption></figure>
-      <figure><img src="media/rich-belly/list.webp" width="600" height="1200" alt="A shopping list grouped by store, its total measured against a $90 week, with SNAP marked and where to keep each food."><figcaption>The list, against the week's money.</figcaption></figure>
-      <figure><img src="media/rich-belly/kitchen.webp" width="600" height="1200" alt="What I have: food at home, a question about the chicken, and meals to cook from what is there."><figcaption>Cook from what you have first.</figcaption></figure>
+      <figure><img src="media/rich-belly/list.webp" width="600" height="1200" alt="A shopping list grouped by store, its total measured against a $90 week, with package sizes, SNAP marked and where to keep each food."><figcaption>The list, against the week's money.</figcaption></figure>
+      <figure><img src="media/rich-belly/why.webp" width="600" height="1200" alt="A meal's ratings opened: each names its need, the foods it rests on, who was studied and its source."><figcaption>Every rating shows its evidence.</figcaption></figure>
     </div>
   </section>
   <section>
     <h3>What's real and what's a sample</h3>
     <ul>
-      <li><b>Real now.</b> How long each food keeps, from USDA FoodKeeper; nearby Kroger stores, their prices and sending a list to a Kroger cart; the budget and ways-to-shop arithmetic.</li>
-      <li><b>Samples, labeled in the app.</b> The 25 meals, their prices, and most health ratings, which read "Evidence: not yet rated" until the research for that need is done.</li>
-      <li><b>Not yet.</b> Full recipes, Spanish, and other stores' ordering.</li>
+      <li><b>Real.</b> Health ratings from five evidence reviews, each naming the need it applies to and its source; "good source" and "high" nutrient labels from USDA FoodData Central, by the FDA's own rules; storage times from USDA FoodKeeper; recipes for every meal, with safe cooking temperatures from FoodSafety.gov; national average prices for 20 of 35 foods, from USDA ERS (2023) and BLS (Nov 2026); a shopping list that buys the packages the recipes need; and nearby Kroger stores, their prices and sending a list to a Kroger cart.</li>
+      <li><b>Still samples, labeled in the app.</b> Prices for the 15 foods no public source covers, and the store names, distances and fees used to compare ways to shop.</li>
+      <li><b>Not yet.</b> A dietitian's review of the recipes, Spanish, and other stores' ordering.</li>
     </ul>
   </section>
   <section>
@@ -499,7 +499,7 @@ footer .social a:hover{color:var(--accent)}
   <section>
     <h3>Privacy</h3>
     <p>There are no accounts and no tracking. Answers stay on the phone. The one exception is an order a person chooses to place: the ZIP code they type and the items on their list go to Kroger, through a small server that holds the API keys and keeps nothing.</p>
-    <p>© 2026 Rich Belly · Made with Claude. Screens and figures are from the app as published at commit 0ce6011.</p>
+    <p>© 2026 Rich Belly · Made with Claude. Screens and figures are from the app as published at commit 11affc6.</p>
   </section>
 </template>
 
@@ -1247,9 +1247,9 @@ document.addEventListener("click",e=>{
 
 /* ---------- projects ---------- */
 const WORKS=[
-  {t:"Rich Belly",slug:"rich-belly",y:2026,type:"Web app",k:"richbelly",thumb:"media/rich-belly/thumb.webp",noHero:true,stat:"Early preview · on any phone",client:"Self-initiated",body:"richbelly-tpl",tools:"JavaScript, Python, USDA FoodKeeper, Kroger API, Cloudflare Workers, GitHub Pages, Claude",
+  {t:"Rich Belly",slug:"rich-belly",y:2026,type:"Web app",k:"richbelly",thumb:"media/rich-belly/thumb.webp",noHero:true,stat:"Early preview · on any phone",client:"Self-initiated",body:"richbelly-tpl",tools:"JavaScript, Python, USDA FoodKeeper, USDA FoodData Central, USDA ERS, BLS, Kroger API, Cloudflare Workers, GitHub Pages, Claude",
    q:"How can someone on a tight budget eat well with the money, kitchen and time they actually have?",
-   data:"USDA FoodKeeper (version 128) for how long each food keeps in the pantry, fridge and freezer; Kroger's public API for nearby stores, product prices and online carts; and, for health guidance, only the points where the Dietary Guidelines for Americans, the American Heart Association and the American Diabetes Association agree. Meals, meal prices and most evidence ratings are samples while the research is done, and the app labels them.",
+   data:"USDA FoodKeeper (version 128) for how long each food keeps in the pantry, fridge and freezer; Kroger's public API for nearby stores, product prices and online carts; and, for health guidance, only the points where the Dietary Guidelines for Americans, the American Heart Association and the American Diabetes Association agree. Health ratings come from five evidence reviews; nutrient labels from USDA FoodData Central (SR Legacy); prices from USDA ERS Fruit and Vegetable Prices (2023) and BLS Average Price Data (Nov 2026) where they exist. Store names and the remaining prices are samples, and the app labels them.",
    design:"Built for a phone and for a person with seconds to spare. They pick what they want (more energy, better sleep, a healthy heart) and enter what they have: weekly food money, payday, kitchen equipment, cooking time and how many they cook for. Meals that need equipment they don't have are left out, with the reason. The shopping list is grouped by store, measured against the week's money, and compares shopping in store, pickup and delivery by cost and by time. Answers stay on the phone: no accounts and no tracking.",
    result:"Live as an early preview that anyone can open on a phone and save to the home screen. It grows out of the Single Mom Index, which found that a basic-needs budget costs more than the typical single mother's income in all 48 places with data. Rich Belly is for anyone with a tight food budget."},
   {t:"The Single Mom Index",slug:"single-mom-index",y:2026,type:"Data visualization",k:"smi",noHero:true,stat:"3,200 counties · 49 places",client:"Self-initiated",body:["smi-map-tpl","report-smi"],tools:"R, Census API, FRED API, NBER TAXSIM, QGIS, Illustrator, InDesign, Figma, Claude",
