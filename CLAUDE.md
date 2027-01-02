@@ -4,7 +4,7 @@ Read this before working in the repository. It records the site's purpose and th
 
 ## Intention
 
-This is the site of Kofi Forkuo-Sekyere's economic and policy research, live at <https://ksekyere.github.io>. It presents work from other repositories, led by the Rich Belly web app, and hosts one tool of its own, the Country Conditions dashboard. Its readers are researchers, advocates, policymakers, collaborators and a general audience. Every figure on it should hold up to a reader who checks it.
+This is the site of Kofi Forkuo-Sekyere's economic and policy research, live at <https://ksekyere.github.io>. It presents work from other repositories, led by the Rich Belly web app, and hosts one tool of its own, the Country Conditions dashboard, and shows the US news feed (UNN) in its own tab. Its readers are researchers, advocates, policymakers, collaborators and a general audience. Every figure on it should hold up to a reader who checks it.
 
 Before adding a project, page, chart or text, check it against these questions:
 
@@ -31,6 +31,7 @@ Project pages present results; the work itself lives in its own repository. Figu
 | Rich Belly | `ksekyere/rich-belly` (private) | The home page leads with it. An early preview: say what is real (health ratings, USDA nutrient and storage data, recipes, USDA and BLS prices, Kroger ordering) and what is still a sample (15 prices, store names, distances and fees). It is for anyone with a tight food budget and is never presented as an app for single mothers. Credit "© 2026 Rich Belly · Made with Claude"; no person's name in the app. No mention of a company or trademark until counsel advises. The repository is private, so pages link the app, not the code. |
 | Country Conditions dashboard | this repository (`pipeline/`, `data/`) | 27 countries chosen by a stated rule (see `DATA.md`). Indicators are reported side by side, not combined into an index. |
 | Waiting on USCIS (USCIS Capacity Scenarios) | `ksekyere/uscis-capacity-scenarios` | Neutral terms (migrant, immigrant, applicant, asylum seeker). Scenarios are arithmetic, not forecasts. |
+| US news feed (UNN) | `ksekyere/unn` (private) | Its own tab (`#news`) next to Country Conditions, not in `WORKS`. Shows the live app (https://ksekyere.github.io/unn/) in a phone-sized frame. Headlines only, from official sources; news, not forecasts. No artist who inspired a look is named on the site until counsel advises. The repository is private, so the page links the app, not the code. |
 | Cost of Exclusion animations | `ksekyere/cost-of-exclusion` | No country is named in an animation's narrative; countries appear only in source lists. No politicians or lawmakers are named. Each piece says whether it uses real data or is illustrative. Videos and posters are served from that repository's Pages site, not copied here. |
 
 Each project repository has its own CLAUDE.md; follow it for that project's content.

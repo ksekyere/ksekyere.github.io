@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- When your custom domain is live, replace https://ksekyere.github.io/ below (3 places) with it -->
 <title>Kofi Forkuo-Sekyere | Economic and Policy Research</title>
-<meta name="description" content="Economic and policy research by Kofi Forkuo-Sekyere, with open data and methods, meant to help build tools for the people it is about. Projects include the Single Mom Index, a live Country Conditions Dashboard covering 27 countries, Waiting on USCIS and animations on the cost of exclusion.">
+<meta name="description" content="Economic and policy research by Kofi Forkuo-Sekyere, with open data and methods, meant to help build tools for the people it is about. Projects include the Rich Belly app, the Single Mom Index, a live Country Conditions Dashboard covering 27 countries, a US news feed set among public-domain art, Waiting on USCIS and animations on the cost of exclusion.">
 <meta name="author" content="Kofi Forkuo-Sekyere">
 <link rel="canonical" href="https://ksekyere.github.io/">
 <meta property="og:type" content="website">
@@ -115,6 +115,10 @@ h2{font-size:clamp(26px,3vw,36px);font-weight:750;line-height:1.08;letter-spacin
 .fig text{font-family:var(--display);fill:var(--ink-2)}
 
 .section{margin-top:72px;display:flex;flex-direction:column;gap:26px}
+/* US news feed: the app shown at phone size */
+.news-frame{width:min(100%,420px);height:min(82vh,860px);border:2px solid var(--ink);border-radius:28px;overflow:hidden;background:var(--paper)}
+.news-frame iframe{width:100%;height:100%;border:0;display:block}
+.news-notes{max-width:62ch;padding-left:1.1em;color:var(--ink-2);display:grid;gap:8px;margin:0}
 .section-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px;border-top:2px solid var(--ink);padding-top:14px}
 .more{font-family:var(--display);font-weight:650;text-decoration:none;font-size:15px}
 .more::after{content:" →";color:var(--accent)}
@@ -338,6 +342,7 @@ footer .social a:hover{color:var(--accent)}
     <nav aria-label="Main">
       <a href="#home">Home</a>
       <a href="#dashboard">Country Conditions</a>
+      <a href="#news">US news feed</a>
       <a href="#work">Work</a>
     </nav>
   </div>
@@ -403,6 +408,22 @@ footer .social a:hover{color:var(--accent)}
       </div>
       <div id="db-body" aria-live="polite"><p class="db-msg">Loading country data…</p></div>
       <p class="db-foot" id="db-foot"></p>
+    </div>
+  </section>
+
+  <!-- US NEWS FEED (UNN) -->
+  <section class="view" id="v-news" hidden>
+    <div class="section" style="margin-top:48px">
+      <span class="kicker">US news feed · UNN · early preview</span>
+      <h1>US news feed</h1>
+      <p class="lede">Official US news beside art, on a phone. Headlines from the Federal Reserve, Treasury, BLS, BEA, the Department of Labor, USDA, CDC, FDA, USCIS and NASA, set among public-domain pictures from museums, libraries and NASA.</p>
+      <div class="cta"><a class="btn solid" href="https://ksekyere.github.io/unn/" target="_blank" rel="noopener">Open it full screen</a></div>
+      <div class="news-frame"><iframe id="news-frame" title="UNN, the US news feed" loading="lazy"></iframe></div>
+      <ul class="news-notes">
+        <li>Headlines refresh every three hours; each links to its source, with its date. UNN shows what was announced. It does not forecast rates or markets and is not investment advice.</li>
+        <li>Pictures are public domain or CC0, each credited on its card; the patterns are original. Two looks, the garden and the wall, take turns by week, or pick one at the top.</li>
+        <li>No account, no tracking. A look you pick is saved on your phone only.</li>
+      </ul>
     </div>
   </section>
 
@@ -1457,12 +1478,13 @@ function openProject(i){const w=WORKS[i];stopVid();
   document.getElementById("proj-nav").innerHTML=`<a href="#work/${prev.slug}"><span class="kicker">Previous</span><b>← ${prev.t}</b></a><a href="#work/${next.slug}" class="nx"><span class="kicker">Next</span><b>${next.t} →</b></a>`;
   document.title=`${w.t} · ${BASE_TITLE}`}
 
-/* routing: #home, #dashboard, #work, #work/<project> */
-const VIEWS=["home","dashboard","work","project"];
+/* routing: #home, #dashboard, #news, #work, #work/<project> */
+const VIEWS=["home","dashboard","news","work","project"];
 function route(){const h=location.hash.slice(1);let v=VIEWS.includes(h)&&h!=="project"?h:"home";
   if(h.startsWith("work/")){const i=WORKS.findIndex(w=>w.slug===h.slice(5)&&!w.noPage);if(i>=0){v="project";openProject(i)}else v="work"}
   if(v!=="project"){stopVid();document.title=BASE_TITLE}
   VIEWS.forEach(n=>document.getElementById("v-"+n).hidden=n!==v);
+  if(v==="news"){const f=document.getElementById("news-frame");if(!f.src)f.src="https://ksekyere.github.io/unn/"}
   const navv=v==="project"?"work":v;
   document.querySelectorAll("nav a").forEach(a=>{if(a.getAttribute("href")==="#"+navv)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   window.scrollTo(0,0)}
