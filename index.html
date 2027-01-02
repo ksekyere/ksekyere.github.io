@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <!-- When your custom domain is live, replace https://ksekyere.github.io/ below (3 places) with it -->
 <title>Kofi Forkuo-Sekyere | Economic and Policy Research</title>
-<meta name="description" content="Economic and policy research by Kofi Forkuo-Sekyere, with open data and methods, meant to help build tools for the people it is about. Projects include the Single Mom Index, a live Country Conditions Dashboard covering 27 countries, Waiting on USCIS and animations on the cost of exclusion.">
+<meta name="description" content="Economic and policy research by Kofi Forkuo-Sekyere, with open data and methods. Projects include the Rich Belly app, the Single Mom Index, a live Country Conditions Dashboard covering 27 countries, a US news feed set among public-domain art, Waiting on USCIS and animations on the cost of exclusion.">
 <meta name="author" content="Kofi Forkuo-Sekyere">
 <link rel="canonical" href="https://ksekyere.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kofi Forkuo-Sekyere | Economic and Policy Research">
-<meta property="og:description" content="Economic and policy research with open data and methods, meant to help build tools for the people it is about: single mothers, immigrants and people shut out by law.">
+<meta property="og:description" content="Economic and policy research with open data and methods: Rich Belly, the Single Mom Index, Country Conditions, a US news feed, Waiting on USCIS and the cost of exclusion.">
 <meta property="og:url" content="https://ksekyere.github.io/">
 <meta name="twitter:card" content="summary">
 <script type="application/ld+json">
@@ -115,16 +115,20 @@ h2{font-size:clamp(26px,3vw,36px);font-weight:750;line-height:1.08;letter-spacin
 .fig text{font-family:var(--display);fill:var(--ink-2)}
 
 .section{margin-top:72px;display:flex;flex-direction:column;gap:26px}
-.section-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px;border-top:2px solid var(--ink);padding-top:14px}
-.more{font-family:var(--display);font-weight:650;text-decoration:none;font-size:15px}
-.more::after{content:" →";color:var(--accent)}
-
-/* method strip */
 .method{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .step{display:flex;flex-direction:column;gap:8px;border-top:1px solid var(--rule);padding-top:14px}
 .step b{font-family:var(--display);font-size:19px;font-weight:750}
 .step p{font-size:16px;color:var(--ink-2);line-height:1.5}
 .step .kicker{color:var(--accent)}
+/* US news feed: the app shown at phone size */
+.news-frame{width:min(100%,420px);height:min(82vh,860px);border:2px solid var(--ink);border-radius:28px;overflow:hidden;background:var(--paper)}
+.news-frame iframe{width:100%;height:100%;border:0;display:block}
+.news-notes{max-width:62ch;padding-left:1.1em;color:var(--ink-2);display:grid;gap:8px;margin:0}
+.section-head{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:12px;border-top:2px solid var(--ink);padding-top:14px}
+.more{font-family:var(--display);font-weight:650;text-decoration:none;font-size:15px}
+.more::after{content:" →";color:var(--accent)}
+
+/* method strip */
 
 /* work grid */
 .filters{display:flex;flex-direction:column;gap:10px}
@@ -336,8 +340,8 @@ footer .social a:hover{color:var(--accent)}
   <div class="wrap bar">
     <a class="logo" href="#home">Kofi Forkuo-Sekyere <small>Economic and policy research</small></a>
     <nav aria-label="Main">
-      <a href="#home">Home</a>
       <a href="#dashboard">Country Conditions</a>
+      <a href="#news">US news feed</a>
       <a href="#work">Work</a>
     </nav>
   </div>
@@ -349,10 +353,9 @@ footer .social a:hover{color:var(--accent)}
   <section class="view" id="v-home">
     <div class="hero">
       <div class="hero-copy">
-        <span class="kicker">Economic and policy research</span>
-        <h1>Evidence for the people <em>it's about.</em></h1>
-        <p class="lede">I'm Kofi Forkuo-Sekyere, a quantitative social researcher trained in economics and public policy. My research is a starting point: open data and methods that people with the skills to build tools, such as developers, designers and advocates, can use to help the people the research describes. If that's you, the work is here to build on.</p>
-        <div class="cta"><a class="btn solid" href="/rich-belly/" target="_blank" rel="noopener">Try Rich Belly</a><a class="btn" href="#work">See the work</a></div>
+        <span class="kicker">Featured work</span>
+        <h1>Work you can <em>build on.</em></h1>
+        <div class="cta"><a class="btn solid" href="https://richbelly.com/" target="_blank" rel="noopener">Try Rich Belly</a><a class="btn" href="#work">All work</a></div>
       </div>
       <figure class="hero-fig" style="margin:0">
         <div class="fig">
@@ -367,25 +370,18 @@ footer .social a:hover{color:var(--accent)}
             <img src="media/rich-belly/why.webp" width="600" height="1200" alt="Lentil soup at a national average of $3.27 for 4, with Strong evidence ratings for blood pressure and cholesterol, each with the foods, who was studied and its source.">
           </div>
           <figcaption>Health ratings come from published evidence reviews, nutrients from USDA FoodData Central, storage times from USDA FoodKeeper, and most prices from USDA and BLS national averages. Store names and the prices of 15 foods with no public price data are still samples, and the app labels them.</figcaption>
-          <div class="cta"><a class="btn solid" href="/rich-belly/" target="_blank" rel="noopener">Open Rich Belly</a><a class="btn" href="#work/rich-belly">About the project</a></div>
+          <div class="cta"><a class="btn solid" href="https://richbelly.com/" target="_blank" rel="noopener">Open Rich Belly</a><a class="btn" href="#work/rich-belly">About the project</a></div>
         </div>
       </figure>
     </div>
 
     <div class="section" style="margin-top:24px">
-      <div class="section-head"><h2>How I work</h2></div>
       <div class="method">
         <div class="step"><span class="kicker">Question</span><b>Start with the people it serves</b><p>Who is the research meant to help, and what evidence would make a difference to them?</p></div>
         <div class="step"><span class="kicker">Sources</span><b>Go to the primary record</b><p>Official statistics, filings, statutes and court records, each checked against its source.</p></div>
         <div class="step"><span class="kicker">Analysis</span><b>Show the uncertainty</b><p>Trends, comparisons and margins of error, so you know how much weight a number can bear.</p></div>
         <div class="step"><span class="kicker">Delivery</span><b>Keep it current</b><p>A brief, a dashboard or a data file you can act on and update, not a slide that goes stale.</p></div>
-</div>
       </div>
-    </div>
-
-    <div class="section">
-      <div class="section-head"><h2>Selected projects</h2><a class="more" href="#work">All work</a></div>
-      <div class="grid" id="featured"></div>
     </div>
   </section>
 
@@ -403,6 +399,22 @@ footer .social a:hover{color:var(--accent)}
       </div>
       <div id="db-body" aria-live="polite"><p class="db-msg">Loading country data…</p></div>
       <p class="db-foot" id="db-foot"></p>
+    </div>
+  </section>
+
+  <!-- US NEWS FEED (UNN) -->
+  <section class="view" id="v-news" hidden>
+    <div class="section" style="margin-top:48px">
+      <span class="kicker">US news feed · UNN · early preview</span>
+      <h1>US news feed</h1>
+      <p class="lede">Official US news beside art, on a phone. Headlines from the Federal Reserve, Treasury, BLS, BEA, the Department of Labor, USDA, CDC, FDA, USCIS and NASA, set among public-domain pictures from museums, libraries and NASA.</p>
+      <div class="cta"><a class="btn solid" href="https://ksekyere.github.io/unn/" target="_blank" rel="noopener">Open it full screen</a></div>
+      <div class="news-frame"><iframe id="news-frame" title="UNN, the US news feed" loading="lazy"></iframe></div>
+      <ul class="news-notes">
+        <li>Headlines refresh every three hours; each links to its source, with its date. UNN shows what was announced. It does not forecast rates or markets and is not investment advice.</li>
+        <li>Pictures are public domain or CC0, each credited on its card; the patterns are original. Two looks, the garden and the wall, take turns by week, or pick one at the top.</li>
+        <li>No account, no tracking. A look you pick is saved on your phone only.</li>
+      </ul>
     </div>
   </section>
 
@@ -477,7 +489,7 @@ footer .social a:hover{color:var(--accent)}
   <div class="rp-head"><span class="kicker">Live · early preview</span><h2>Open the app</h2></div>
   <section>
     <p>Rich Belly works in any phone browser and can be saved to the home screen like an app. A person says what they want and what they have to work with, and gets meals they can afford and cook, a shopping list grouped by store, and where to keep each food.</p>
-    <div class="cta"><a class="btn solid" href="/rich-belly/" target="_blank" rel="noopener">Open Rich Belly</a></div>
+    <div class="cta"><a class="btn solid" href="https://richbelly.com/" target="_blank" rel="noopener">Open Rich Belly</a></div>
     <div class="rb-shots">
       <figure><img src="media/rich-belly/meals.webp" width="600" height="1200" alt="Pick what you want more of: energy and focus, sleep, body and activity, heart and blood, digestion."><figcaption>Pick what you want more of.</figcaption></figure>
       <figure><img src="media/rich-belly/list.webp" width="600" height="1200" alt="A shopping list grouped by store, its total measured against a $90 week, with package sizes, SNAP marked and where to keep each food."><figcaption>The list, against the week's money.</figcaption></figure>
@@ -1251,7 +1263,7 @@ const WORKS=[
    q:"How can someone on a tight budget eat well with the money, kitchen and time they actually have?",
    data:"USDA FoodKeeper (version 128) for how long each food keeps in the pantry, fridge and freezer; Kroger's public API for nearby stores, product prices and online carts; and, for health guidance, only the points where the Dietary Guidelines for Americans, the American Heart Association and the American Diabetes Association agree. Health ratings come from five evidence reviews; nutrient labels from USDA FoodData Central (SR Legacy); prices from USDA ERS Fruit and Vegetable Prices (2023) and BLS Average Price Data (Nov 2026) where they exist. Store names and the remaining prices are samples, and the app labels them.",
    design:"Built for a phone and for a person with seconds to spare. They pick what they want (more energy, better sleep, a healthy heart) and enter what they have: weekly food money, payday, kitchen equipment, cooking time and how many they cook for. Meals that need equipment they don't have are left out, with the reason. The shopping list is grouped by store, measured against the week's money, and compares shopping in store, pickup and delivery by cost and by time. Answers stay on the phone: no accounts and no tracking.",
-   result:"Live as an early preview that anyone can open on a phone and save to the home screen. It grows out of the Single Mom Index, which found that a basic-needs budget costs more than the typical single mother's income in all 48 places with data. Rich Belly is for anyone with a tight food budget."},
+   result:"Live as an early preview at richbelly.com, which anyone can open on a phone and save to the home screen. It grows out of the Single Mom Index, which found that a basic-needs budget costs more than the typical single mother's income in all 48 places with data. Rich Belly is for anyone with a tight food budget."},
   {t:"The Single Mom Index",slug:"single-mom-index",y:2026,type:"Data visualization",k:"smi",noHero:true,stat:"3,200 counties · 49 places",client:"Self-initiated",body:["smi-map-tpl","report-smi"],tools:"R, Census API, FRED API, NBER TAXSIM, QGIS, Illustrator, InDesign, Figma, Claude",
    q:"Where is it harder, and where easier, for single mothers to support a family?",
    data:"Public data on childcare prices (US Dept. of Labor), rents (HUD Fair Market Rents), single-mother income, poverty and tenure (Census ACS 2018–2022), and state, regional and city minimum wages, plus food (USDA), transportation (IRS), health care (KFF, Medical Expenditure Panel Survey) and tax (NBER TAXSIM) costs for the basic-needs budget, joined by county and summarized by state after excluding unreliable county estimates. Code and methods are on <a href=\"https://github.com/ksekyere/single_mom_index\" target=\"_blank\" rel=\"noopener\">GitHub</a>.",
@@ -1433,7 +1445,7 @@ function renderWork(){
   });
   if(!any){const p=document.createElement("p");p.className="empty";p.textContent="No projects match these filters. Try All.";list.append(p)}
 }
-function render(){const f=document.getElementById("featured");f.innerHTML="";WORKS.slice(0,4).forEach((w,i)=>f.append(card(w,i)));renderWork();drawSMI()}
+function render(){renderWork();drawSMI()}
 
 
 /* project pages: each project lives at #work/<slug> */
@@ -1457,12 +1469,13 @@ function openProject(i){const w=WORKS[i];stopVid();
   document.getElementById("proj-nav").innerHTML=`<a href="#work/${prev.slug}"><span class="kicker">Previous</span><b>← ${prev.t}</b></a><a href="#work/${next.slug}" class="nx"><span class="kicker">Next</span><b>${next.t} →</b></a>`;
   document.title=`${w.t} · ${BASE_TITLE}`}
 
-/* routing: #home, #dashboard, #work, #work/<project> */
-const VIEWS=["home","dashboard","work","project"];
+/* routing: #home, #dashboard, #news, #work, #work/<project> */
+const VIEWS=["home","dashboard","news","work","project"];
 function route(){const h=location.hash.slice(1);let v=VIEWS.includes(h)&&h!=="project"?h:"home";
   if(h.startsWith("work/")){const i=WORKS.findIndex(w=>w.slug===h.slice(5)&&!w.noPage);if(i>=0){v="project";openProject(i)}else v="work"}
   if(v!=="project"){stopVid();document.title=BASE_TITLE}
   VIEWS.forEach(n=>document.getElementById("v-"+n).hidden=n!==v);
+  if(v==="news"){const f=document.getElementById("news-frame");if(!f.src)f.src="https://ksekyere.github.io/unn/"}
   const navv=v==="project"?"work":v;
   document.querySelectorAll("nav a").forEach(a=>{if(a.getAttribute("href")==="#"+navv)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current")});
   window.scrollTo(0,0)}
